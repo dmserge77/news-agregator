@@ -1,4 +1,5 @@
 name: Сборка и деплой
+
 on:
   schedule:
     # Слоты по МСК: 02, 06, 10, 14, 18, 22 (= UTC 23, 3, 7, 11, 15, 19).
@@ -7,10 +8,14 @@ on:
     - cron: '0 3,7,11,15,19,23 * * *'
   push:
     branches: [main]
+    # Сборка сама коммитит обновлённый накопитель в data/. Такой коммит
+    # не должен запускать новый прогон — иначе получится бесконечный цикл.
+    paths-ignore:
+      - 'data/**'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -29,45 +34,30 @@ jobs:
         with:
           python-version: '3.11'
 
-      # Накопитель новостей живёт в кеше Actions, а не в репозитории.
-      # Ключ меняется каждый запуск, restore-keys подтягивает последний доступный кеш.
-      - name: Восстановление накопителя новостей
-        uses: actions/cache/restore@v4
-        with:
-          path: |
-            ai/news.json
-            vibe/news.json
-            agent/news.json
-            platform/news.json
-            design/news.json
-            misc/news.json
-            jobs/news.json
-            orders/news.json
-          key: news-store-${{ github.run_id }}
-          restore-keys: |
-            news-store-
+      - name: Тесты
+        run: python -m unittest discover -s tests -t .
 
-      - name: Сбор новостей и дистрибутива
-        run: python collector.py
+      - name: Сбор новостей и сайта
+        run: python collect.py
 
-      - name: Сохранение накопителя новостей
-        uses: actions/cache/save@v4
-        with:
-          path: |
-            ai/news.json
-            vibe/news.json
-            agent/news.json
-            platform/news.json
-            design/news.json
-            misc/news.json
-            jobs/news.json
-            orders/news.json
-          key: news-store-${{ github.run_id }}
+      # Накопитель живёт в data/ и хранится в репозитории — это архив проекта.
+      # Без этого шага новые новости остались бы только в артефакте сборки.
+      - name: Сохранение накопителя в репозиторий
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "накопитель не изменился — коммит не нужен"
+          else
+            git commit -m "данные: сборка $(date -u '+%Y-%m-%d %H:%M') UTC [skip ci]"
+            git push
+          fi
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: 'dist'
+          path: 'docs'
 
   deploy:
     needs: build

@@ -4,13 +4,14 @@ __pycache__/
 Thumbs.db
 *.log
 .env
-# Сгенерированные артефакты — пересобираются в CI
+
+# Готовый сайт — пересобирается из data/ и _category_template.html
+docs/
+# Старый агрегатор публиковал dist/; новый код использует docs/
 dist/
-**/data.js
-**/index.html
-**/news.json
-!_category_template.html
-!about/index.html
-!/index.html
+
 # Резервные копии редактируемых файлов
 _backup/
+
+# ВАЖНО: data/ НЕ игнорируется — это архив проекта, он должен лежать в git.
+# Раньше накопители жили в кэше GitHub Actions и удалялись после 7 дней простоя.

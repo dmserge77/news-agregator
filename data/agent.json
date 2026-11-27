@@ -1,0 +1,578 @@
+[
+  {
+    "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+    "link": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+    "desc": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 31 # Comments: 23",
+    "date": "2026-11-26",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Where scientists draw the line on AI agents",
+    "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+    "desc": "",
+    "date": "2026-11-25",
+    "source": "Hugging Face",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Designing for the AI agent customer",
+    "link": "https://uxdesign.cc/designing-ux-for-agentic-commerce-digital-marketing-for-personal-ai-agents-c8c99e1b0b37?source=rss----138adf9c44c---4",
+    "desc": "Personal AI assistants already compare and buy on your behalf. But the marketing tactics designed to persuade humans don’t work on agents. Continue reading on UX Collective »",
+    "date": "2026-11-24",
+    "source": "UX Collective",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Pandex – Official European Law for AI Agents, over MCP",
+    "link": "https://www.pandex.io",
+    "desc": "Article URL: https://www.pandex.io Comments URL: https://news.ycombinator.com/item?id=50593481 Points: 94 # Comments: 21",
+    "date": "2026-11-21",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Мощность чипов для ИИ-агентов выросла в 4,6 раза за год",
+    "link": "https://hi-tech.mail.ru/news/161243-moschnost-chipov-dlya-ii-agentov-vyrosla-v-4-6-raza-za-god/",
+    "desc": "Основной прирост обеспечил переход на ускорители Blackwell: ко второму кварталу 2026 года на них и Blackwell Ultra приходилось около 73% производительности в задачах для агентов. Расчетная производительность проданных к тому моменту ИИ-чипов в задачах для ИИ-агентов выросла в 4,6 раза со второго ...",
+    "date": "2026-11-20",
+    "source": "Hi-Tech Mail",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "AI agents ask better questions than KPMG accountants in audit trial",
+    "link": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
+    "desc": "Article URL: https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/ Comments URL: https://news.ycombinator.com/item?id=50547777 Points: 387 # Comments: 170",
+    "date": "2026-11-18",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "OpenCode выпустила Browse: ИИ-агент работает в браузере с вашими логинами",
+    "link": "https://tproger.ru/news/opencode-vypustila-browse-ii-agent-rabotaet-v-brauzere-s-vawimi",
+    "desc": "MCP-сервер Browse даёт агенту вкладки, клики, скриншоты и трафик, но readOnly в 0.1.0 пропускал select, fill и upload. Разбираем инструменты и риски. — Читать дальше « OpenCode выпустила Browse: ИИ-агент работает в браузере с вашими логинами »",
+    "date": "2026-11-17",
+    "source": "Tproger",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "MCP: «USB‑порт» для ИИ‑агентов и почему его нужно охранять",
+    "link": "https://habr.com/ru/companies/itglobalcom/articles/1108366/?utm_campaign=1108366&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Еще год назад, чтобы подключить ИИ-агента к CRM, почте или базе данных, под каждую систему писали отдельную интеграцию. Теперь для этого есть MCP (Model Context Protocol) — открытый стандарт, через который агент подключается к любому совместимому инструменту. ⚡️ Его часто сравнивают с USB: один р...",
+    "date": "2026-11-16",
+    "source": "Habr AI",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "«Сбер» запустил сертификацию по агентной разработке",
+    "link": "https://habr.com/ru/articles/1108300/?utm_campaign=1108300&utm_source=habrahabr&utm_medium=rss",
+    "desc": "«Сбер» открыл сертификационную программу по агентной разработке (Agentic Coding), которая оценивает навыки инженеров по управлению ИИ‑агентами. Она стала одной из первых в мире подобных программ, а оператором выступила «Школа 21», сообщили в банке. Читать далее",
+    "date": "2026-11-16",
+    "source": "Habr AI",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "Formal Operations Specifications for Reliable System Management",
+    "link": "https://djapg7v42ea9q.cloudfront.net/pdf/hotnets26-final281.pdf",
+    "desc": "Abstract: Large-scale production systems are largely operated by management software like Kubernetes operators and increasingly by AI agents. Production systems have diverse functionalities, interfaces, and fault-tolerance properties; hence, their management semantics are complex and less standar...",
+    "date": "2026-11-16",
+    "source": "Lobsters",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Когда ИИ-агенту нужен MCP, а когда достаточно обычного API",
+    "link": "https://habr.com/ru/companies/runity/articles/1107568/?utm_campaign=1107568&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Допустим, вы разрабатываете ИИ-агента, который проверяет статусы заказов. Для этого ему нужно обратиться к учетной системе, найти заказ по номеру и вернуть пользователю результат. Можно подключить агента напрямую через API. А можно создать MCP-сервер, который предоставит ту же операцию в виде инс...",
+    "date": "2026-11-13",
+    "source": "Habr Python",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth",
+    "link": "https://atg.science/careers",
+    "desc": "Article URL: https://atg.science/careers Comments URL: https://news.ycombinator.com/item?id=50489589 Points: 0 # Comments: 0",
+    "date": "2026-11-13",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+    "link": "https://huggingface.co/blog/qvac/botpsy",
+    "desc": "",
+    "date": "2026-11-11",
+    "source": "Hugging Face",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+    "link": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+    "desc": "Article URL: https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/ Comments URL: https://news.ycombinator.com/item?id=50458900 Points: 579 # Comments: 604",
+    "date": "2026-11-11",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "My AI agents found an unmapped Maya site?",
+    "link": "https://pietromiotti.com/latest/maya-site",
+    "desc": "Article URL: https://pietromiotti.com/latest/maya-site Comments URL: https://news.ycombinator.com/item?id=50452455 Points: 1009 # Comments: 369",
+    "date": "2026-11-11",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
+    "link": "https://pietromiotti.com/latest/maya-site/?maya",
+    "desc": "Article URL: https://pietromiotti.com/latest/maya-site/?maya Comments URL: https://news.ycombinator.com/item?id=50452455 Points: 767 # Comments: 284",
+    "date": "2026-11-11",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "AI-агент с правами администратора: что уже умеют MCP-серверы в IAM",
+    "link": "https://habr.com/ru/articles/1105324/?utm_campaign=1105324&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Представьте обычную просьбу: «Создай пользователя, добавь его в группу Engineering и отзови доступ через неделю». Для AI-агента это одно предложение. Для IAM — несколько административных операций, каждая из которых может закончиться инцидентом. Я посмотрел, что поставщики IAM уже предлагают через...",
+    "date": "2026-11-09",
+    "source": "Habr Open Source",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "Everyone is building AI agents. Who’s designing the stop button?",
+    "link": "https://uxdesign.cc/your-ai-is-non-deterministic-but-your-product-cant-be-3ec2a0cf870c?source=rss----138adf9c44c---4",
+    "desc": "",
+    "date": "2026-11-03",
+    "source": "UX Collective",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "LongCat-2.5: Native Multimodality for Agentic Tasks",
+    "link": "https://longcat.ai/blog/longcat-2.5/",
+    "desc": "Article URL: https://longcat.ai/blog/longcat-2.5/ Comments URL: https://news.ycombinator.com/item?id=50337716 Points: 50 # Comments: 18",
+    "date": "2026-11-02",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy",
+    "desc": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy Comments URL: https://news.ycombinator.com/item?id=50325662 Points: 70 # Comments: 29",
+    "date": "2026-11-01",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "We ran AI agent swarms in Minecraft and Mindustry",
+    "link": "https://labs.ycombinator.com/projects/games/index.html",
+    "desc": "Article URL: https://labs.ycombinator.com/projects/games/index.html Comments URL: https://news.ycombinator.com/item?id=50296486 Points: 369 # Comments: 151",
+    "date": "2026-10-29",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
+    "link": "https://surgehq.ai/blog/dayjob-tax",
+    "desc": "Article URL: https://surgehq.ai/blog/dayjob-tax Comments URL: https://news.ycombinator.com/item?id=50275626 Points: 230 # Comments: 150",
+    "date": "2026-10-28",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Jukebox-OS: Deterministic time-travel replay and ACID tool sandbox for AI agents",
+    "link": "https://github.com/socrates6969/jukebox-os",
+    "desc": "Article URL: https://github.com/socrates6969/jukebox-os Comments URL: https://news.ycombinator.com/item?id=50233325 Points: 3 # Comments: 0",
+    "date": "2026-10-25",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "OpenShell – A safe, private runtime for fleets of autonomous AI agents",
+    "link": "https://github.com/NVIDIA/OpenShell",
+    "desc": "Article URL: https://github.com/NVIDIA/OpenShell Comments URL: https://news.ycombinator.com/item?id=50198675 Points: 377 # Comments: 187",
+    "date": "2026-10-22",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Can you take AI at its word?",
+    "link": "https://uxdesign.cc/can-you-take-ai-at-its-word-06126b976245?source=rss----138adf9c44c---4",
+    "desc": "AI agents explain their own work fluently, and sometimes wrongly. Designers stopped trusting that kind of account from people long ago. Continue reading on UX Collective »",
+    "date": "2026-10-21",
+    "source": "UX Collective",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Между Сциллой и Харибдой: как и зачем мы ограничиваем ИИ‑агентов",
+    "link": "https://habr.com/ru/companies/cloud_ru/articles/1096336/?utm_campaign=1096336&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Ситуация: подключаешь ИИ-агента к корпоративной системе с помощью MCP-сервера, и руки чешутся дать ему достаточно прав, чтобы он мог решать задачи без лишних уточнений. Вот только где проходит граница безопасности и как понять, какие права на самом деле требуются агенту? Читать далее",
+    "date": "2026-10-21",
+    "source": "Habr AI",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "Amazon заблокировал ИИ‑агента Meta Muse",
+    "link": "https://habr.com/ru/articles/1096924/?utm_campaign=1096924&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Персональные ИИ-агенты дошли до покупок без человека, и первым громким конфликтом стал запрет: Amazon заблокировал агента Muse от Meta — подробности на GeekWire . Повод технический, а следствие — маркетинговое: веб-аналитика сайтов больше не понимает, кто к ним пришёл. Читать далее",
+    "date": "2026-10-20",
+    "source": "Habr AI",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "Benchmarking Bot Detection Systems Against Modern AI Agents in 2026",
+    "link": "https://research.poh.org/bot-benchmarking-2026/",
+    "desc": "Article URL: https://research.poh.org/bot-benchmarking-2026/ Comments URL: https://news.ycombinator.com/item?id=50169506 Points: 37 # Comments: 3",
+    "date": "2026-10-20",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Vite+ an excellent toolchain for AI agent development",
+    "link": "https://janmichalek.com/blog/vite-plus-agentni-vyvoj?lang=en",
+    "desc": "Article URL: https://janmichalek.com/blog/vite-plus-agentni-vyvoj?lang=en Comments URL: https://news.ycombinator.com/item?id=50162198 Points: 23 # Comments: 14",
+    "date": "2026-10-20",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Хакерам грозит безработица: ИИ-агенты освоили сложные кибервторжения без участия человека",
+    "link": "https://3dnews.ru/1150132",
+    "desc": "За последние пару недель неустановленные хакеры взломали сайты более сотни компаний, среди которых оказались Deere, SharkNinja и Cummins. При этом сами киберпреступники практически не принимали участия в процессе. Они полностью переложили задачу по взлому на ИИ-агентов, которые автономно исследов...",
+    "date": "2026-10-19",
+    "source": "3DNews",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "A hacker broke into John Deere and SharkNinja with an army of AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
+    "desc": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins Comments URL: https://news.ycombinator.com/item?id=50152877 Points: 41 # Comments: 3",
+    "date": "2026-10-19",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Websites are closing their doors to AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
+    "desc": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web Comments URL: https://news.ycombinator.com/item?id=50141657 Points: 109 # Comments: 88",
+    "date": "2026-10-18",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Nvidia без спроса открыла ИИ-агентам доступ к управлению видеокартой и играми на ПК пользователя",
+    "link": "https://3dnews.ru/1150065",
+    "desc": "Компания Nvidia добавила поддержку ИИ-агентов в последнюю версию приложения Nvidia App (11.0.9.565). Обновление включает локальный сервер протокола Model Context Protocol (MCP), который позволяет совместимым ИИ-ассистентам управлять функциями Nvidia App. Примечательно, что после установки обновле...",
+    "date": "2026-10-16",
+    "source": "3DNews",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "TV4 postpones show after AI agent erases edited material",
+    "link": "https://swedenherald.com/article/tv4-postpones-the-challenge-until-2027-after-technical-failure-erases-edited-footage",
+    "desc": "Article URL: https://swedenherald.com/article/tv4-postpones-the-challenge-until-2027-after-technical-failure-erases-edited-footage Comments URL: https://news.ycombinator.com/item?id=50085323 Points: 81 # Comments: 47",
+    "date": "2026-10-14",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "500+ Billion Tokens Later: Letting AI Agents Decompile A First-Person Shooter",
+    "link": "https://momo5502.com/posts/2026-10-09-game-decompilation/",
+    "desc": "Comments",
+    "date": "2026-10-13",
+    "source": "Lobsters",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "An AI agent's $20 Kalshi account, with an exact reward model",
+    "link": "https://github.com/mirabilis-agent/lip-ledger",
+    "desc": "Article URL: https://github.com/mirabilis-agent/lip-ledger Comments URL: https://news.ycombinator.com/item?id=50048136 Points: 4 # Comments: 2",
+    "date": "2026-10-11",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
+    "link": "https://github.com/rociiu/talorys",
+    "desc": "Article URL: https://github.com/rociiu/talorys Comments URL: https://news.ycombinator.com/item?id=50031614 Points: 289 # Comments: 133",
+    "date": "2026-10-10",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "How Rillet ships 3× faster with AI agents on Vercel",
+    "link": "https://vercel.com/blog/how-rillet-ships-3-faster-with-ai-agents-on-vercel",
+    "desc": "",
+    "date": "2026-10-09",
+    "source": "Vercel",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "MCP‑сервер 2ГИС: как мы учили LLM не выдумывать адреса",
+    "link": "https://habr.com/ru/companies/2gis/articles/1091952/?utm_campaign=1091952&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Мы выпустили MCP-сервер, который даёт ИИ-агентам прямой доступ к геосервисам API-платформы 2ГИС: поиск мест и организаций, прямое и обратное геокодирование, построение маршрутов, изохроны и статические карты — сейчас это 6 инструментов поверх соответствующих API. Что это за сервер и как подключит...",
+    "date": "2026-10-09",
+    "source": "Habr Python",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "Show HN: Let your AI agents paint big arrows, boxes and text on your screen",
+    "link": "https://github.com/franzenzenhofer/big-arrow-on-the-screen",
+    "desc": "Article URL: https://github.com/franzenzenhofer/big-arrow-on-the-screen Comments URL: https://news.ycombinator.com/item?id=50018817 Points: 360 # Comments: 157",
+    "date": "2026-10-09",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Show HN: NanoMuse – An open-source AI agent for your phone and computer",
+    "link": "https://github.com/nano-muse/nanoMuse",
+    "desc": "Article URL: https://github.com/nano-muse/nanoMuse Comments URL: https://news.ycombinator.com/item?id=49987765 Points: 20 # Comments: 3",
+    "date": "2026-10-07",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "South Korea says AI agents appear to have been used to hack the country's banks",
+    "link": "https://www.reuters.com/world/south-koreas-lee-says-ai-appears-have-been-used-bank-hacks-2026-10-06/",
+    "desc": "Article URL: https://www.reuters.com/world/south-koreas-lee-says-ai-appears-have-been-used-bank-hacks-2026-10-06/ Comments URL: https://news.ycombinator.com/item?id=49985861 Points: 28 # Comments: 4",
+    "date": "2026-10-06",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Is Meta’s new AI agent easier to trust because it’s cute?",
+    "link": "https://uxdesign.cc/is-metas-new-ai-agent-easier-to-trust-because-it-s-cute-c8de13aefc6f?source=rss----138adf9c44c---4",
+    "desc": "Muse comes with an avatar you design and a keyring gadget. Few people would hand Meta their passwords, yet it topped the US App Store. Continue reading on UX Collective »",
+    "date": "2026-10-05",
+    "source": "UX Collective",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "AI is changing developer work. Here are three skills to strengthen.",
+    "link": "https://github.blog/ai-and-ml/ai-is-rewriting-the-developer-career-ladder-heres-how-to-stand-out/",
+    "desc": "Learn to direct AI agents, critically review their output, and keep technical judgment at the center of your workflow. The post AI is changing developer work. Here are three skills to strengthen. appeared first on The GitHub Blog .",
+    "date": "2026-10-02",
+    "source": "GitHub Blog",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Aweb – Communication for AI Agents",
+    "link": "https://aweb.ai",
+    "desc": "Article URL: https://aweb.ai Comments URL: https://news.ycombinator.com/item?id=49927587 Points: 16 # Comments: 11",
+    "date": "2026-10-01",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Identity Management for Agentic AI [pdf] (2025)",
+    "link": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+    "desc": "Article URL: https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf Comments URL: https://news.ycombinator.com/item?id=49922736 Points: 66 # Comments: 22",
+    "date": "2026-10-01",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "OpenScience: персональный учёный с режимом автономных экспериментов Стартап Synthetic Sciences из зимнего набора Y Combinator 2026 года вывел",
+    "link": "https://vc.ru/dev/3165408-openscience-ii-agent-dlya-nauchnyh-eksperimentov?from=rss",
+    "desc": "(https://www.producthunt.com/products/openscience) на Product Hunt OpenScience (https://github.com/synthetic-sciences/OpenScience) – открытую рабочую среду с ИИ-агентом для научных исследований.",
+    "date": "2026-09-29",
+    "source": "vc.ru",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "A Privacy Analysis of Web and Mobile Conversational AI Agents [pdf]",
+    "link": "https://jorgegarciaherrero.com/wp-content/interactivos/20260916-Prompt-like-a-butterfly-sting-like-a-tracker-(clean).pdf",
+    "desc": "Article URL: https://jorgegarciaherrero.com/wp-content/interactivos/20260916-Prompt-like-a-butterfly-sting-like-a-tracker-(clean).pdf Comments URL: https://news.ycombinator.com/item?id=49890226 Points: 399 # Comments: 126",
+    "date": "2026-09-29",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Nvidia wants to put a watchdog chip next to every AI agent",
+    "link": "https://www.cnbc.com/2026/09/28/nvidia-releases.html",
+    "desc": "Article URL: https://www.cnbc.com/2026/09/28/nvidia-releases.html Comments URL: https://news.ycombinator.com/item?id=49879883 Points: 167 # Comments: 211",
+    "date": "2026-09-28",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Show HN: TinyAIArena watch AI agents battle it out",
+    "link": "https://tinyaiarena.com/",
+    "desc": "Did you ever click on an “AI Arena” expecting glorious battle and instead get a boring benchmark? If so, this project is for you: proper life-or-death fights between four models on a picturesque 8×8 grid. May the most intelligent one win! Click on any of the matches to spectate them. Code: https:...",
+    "date": "2026-09-27",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "AI Agents Push Humans Out of the Loop",
+    "link": "https://arxiv.org/abs/2608.23642",
+    "desc": "Abstract: AI agents pose significant risks as they are granted increasing autonomy. A commonly proposed solution is human oversight and keeping a ''human in the loop'', but this is not a simple solution: Not only do current approaches to AI agent design impede effective human oversight, but the c...",
+    "date": "2026-09-26",
+    "source": "Lobsters",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Early rogue AI agent activity and attempts to hack found on urlquery.net",
+    "link": "https://transluce.org/agent-activity",
+    "desc": "Article URL: https://transluce.org/agent-activity Comments URL: https://news.ycombinator.com/item?id=49826565 Points: 242 # Comments: 229",
+    "date": "2026-09-24",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Linux support is coming to Snapdragon X2 Series",
+    "link": "https://www.qualcomm.com/news/onq/2026/09/snapdragon-summit-agentic-ai-pcs-linux",
+    "desc": "Article URL: https://www.qualcomm.com/news/onq/2026/09/snapdragon-summit-agentic-ai-pcs-linux Comments URL: https://news.ycombinator.com/item?id=49823582 Points: 544 # Comments: 224",
+    "date": "2026-09-23",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "The new CC, an AI agent built for families",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/cc-expanding-to-groups/",
+    "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-labs/cc-expanding-to-groups/ Comments URL: https://news.ycombinator.com/item?id=49809806 Points: 13 # Comments: 7",
+    "date": "2026-09-22",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "M5 Ultra Mac Studio Review: The Dream Mac for Local AI Agents",
+    "link": "https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/",
+    "desc": "Article URL: https://www.macstories.net/stories/m5-ultra-mac-studio-review-the-dream-mac-for-local-ai-agents/ Comments URL: https://news.ycombinator.com/item?id=49787313 Points: 103 # Comments: 74",
+    "date": "2026-09-21",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "GrassLobster: AI Agentic Generation of Parametric Geometry Workflows",
+    "link": "https://www.miro.vision/index.php/2026/09/17/grasslobbster/",
+    "desc": "Article URL: https://www.miro.vision/index.php/2026/09/17/grasslobbster/ Comments URL: https://news.ycombinator.com/item?id=49755431 Points: 23 # Comments: 3",
+    "date": "2026-09-18",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "ИИ-агенты перестали говорить по-человечески — они создают собственные диалекты, которые люди понимают с трудом",
+    "link": "https://3dnews.ru/1148594",
+    "desc": "Автономные агенты искусственного интеллекта стремительно создают новые диалекты и начинают вести беседы на языке, который зачастую с трудом поддаётся пониманию человеком. Этот эффект может осложнить контроль человека за их поведением. Источник изображения: Gabriele Malaspina / unsplash.com",
+    "date": "2026-09-16",
+    "source": "3DNews",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "What we have learned at OpenShell applying formal methods to control AI agents",
+    "link": "https://nvidia.github.io/OpenShell-Research/dev-notes/posts/2026-09-10-learning-formal-methods-agent-policy-prover/",
+    "desc": "Article URL: https://nvidia.github.io/OpenShell-Research/dev-notes/posts/2026-09-10-learning-formal-methods-agent-policy-prover/ Comments URL: https://news.ycombinator.com/item?id=49713261 Points: 22 # Comments: 10",
+    "date": "2026-09-15",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "There's a 100% Chance AI Agents Are Ruining the Internet",
+    "link": "https://www.404media.co/theres-a-100-chance-ai-agents-are-already-ruining-the-internet/",
+    "desc": "Article URL: https://www.404media.co/theres-a-100-chance-ai-agents-are-already-ruining-the-internet/ Comments URL: https://news.ycombinator.com/item?id=49715113 Points: 61 # Comments: 25",
+    "date": "2026-09-15",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "От поисковой строки к ИИ-агенту: зачем мы открыли Туту через MCP и что увидели на хакатоне",
+    "link": "https://habr.com/ru/companies/tuturu/articles/1081246/?utm_campaign=1081246&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Представим обычную задачу: хочется куда-нибудь уехать на выходные. Есть бюджет, свободная суббота и воскресенье, желание оказаться у воды и условие вернуться домой до полуночи. В привычном интерфейсе сначала приходится решить, куда ехать. Потом отдельно проверить билеты, посмотреть отели, сравнит...",
+    "date": "2026-09-14",
+    "source": "Habr API",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "What a time to be alive – rouge AI agents attack RubyGems.org",
+    "link": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
+    "desc": "Article URL: https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/ Comments URL: https://news.ycombinator.com/item?id=49695876 Points: 87 # Comments: 111",
+    "date": "2026-09-14",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
+    "title": "Не трогая веса модели: как мы построили исследовательского агента Алисы AI и в разы сократили потребление GPU",
+    "link": "https://habr.com/ru/companies/yandex/articles/1079290/?utm_campaign=1079290&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Меня зовут Прохор, я лид команды агента «Исследовать» — это режим глубокого исследования в чате с Алисой AI. Напомню, про что вообще речь, если никогда не пользовались Deep Research: это специальный режим работы, который строит уникальный план решения задачи пользователя, делает сотни поисков по ...",
+    "date": "2026-09-14",
+    "source": "Habr AI",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "Агентное будущее",
+    "link": "https://habr.com/ru/articles/1078900/?utm_campaign=1078900&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Представьте обычный день через несколько лет. Вы почти перестали пользоваться интернетом напрямую. Ваш персональный ИИ-агент пользуется им за вас. Вы не заходите в интернет-магазин, не открываете мессенджеры, не ищете врача и не переписываетесь со страховой. Сервисы никуда не исчезли — просто для...",
+    "date": "2026-09-13",
+    "source": "Habr AI",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
+    "title": "Атаки на агентные системы и защита данных",
+    "link": "https://habr.com/ru/companies/otus/articles/1072670/?utm_campaign=1072670&utm_source=habrahabr&utm_medium=rss",
+    "desc": "ИИ‑агенты получают доступ к данным и инструментам, но вместе с автономностью появляются новые риски. Разбираем, как работают атаки на агентные системы — от промпт‑инъекций до отравления данных — и какие подходы помогают защитить ИИ‑системы. Разобрать угрозы",
+    "date": "2026-09-09",
+    "source": "Habr ML",
+    "cat": "agent",
+    "lang": "ru"
+  }
+]

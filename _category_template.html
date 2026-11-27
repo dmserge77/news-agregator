@@ -3,7 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<title>%%TITLE%% — %%SITE%%</title>
+<meta name="description" content="%%OG_DESC%%">
+<!-- Карточка при вставке ссылки в Telegram, VK или WhatsApp. Мессенджер
+     читает только эти метки: JS он не выполняет, страницу не разбирает.
+     Адреса обязаны быть абсолютными — сайт живёт в подпапке /news-agregator/,
+     и относительный путь og-image.png мессенджер не найдёт. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="%%SITE%%">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="%%TITLE%% — %%SITE%%">
+<meta property="og:description" content="%%OG_DESC%%">
+<meta property="og:url" content="%%OG_URL%%">
+<meta property="og:image" content="%%OG_IMAGE%%">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="%%SITE%% — %%TAGLINE%%">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="%%TITLE%% — %%SITE%%">
+<meta name="twitter:description" content="%%OG_DESC%%">
+<meta name="twitter:image" content="%%OG_IMAGE%%">
+<link rel="alternate" type="application/rss+xml" title="%%SITE%%" href="../rss.xml">
+<link rel="icon" href="%%ICON%%">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -17,27 +38,12 @@
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/112543447" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
-<title>%%TITLE%%</title>
-<meta name="description" content="%%OG_DESC%%">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="AI News Hub">
-<meta property="og:locale" content="ru_RU">
-<meta property="og:title" content="%%OG_TITLE%%">
-<meta property="og:description" content="%%OG_DESC%%">
-<meta property="og:url" content="%%OG_URL%%">
-<meta property="og:image" content="%%OG_IMAGE%%">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="%%OG_TITLE%%">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="%%OG_TITLE%%">
-<meta name="twitter:description" content="%%OG_DESC%%">
-<meta name="twitter:image" content="%%OG_IMAGE%%">
+<title>%%TITLE%% — %%SITE%%</title>
 <style>
-:root{--bg:#f5f5f7;--card-bg:#fff;--text:#1d1d1f;--text2:#6e6e73;--border:#e5e5ea;--accent:%%ACCENT%%;--shadow:0 2px 12px rgba(0,0,0,0.08)}
-@media(prefers-color-scheme:dark){:root{--bg:#1c1c1e;--card-bg:#2c2c2e;--text:#f5f5f7;--text2:#98989d;--border:#3a3a3c;--shadow:0 2px 12px rgba(0,0,0,0.3)}}
+:root{--bg:#f5f5f7;--card-bg:#fff;--text:#1d1d1f;--text2:#6e6e73;--border:#e5e5ea;--accent:%%ACCENT%%;--accent-rgb:%%ACCENT_RGB%%;--shadow:0 2px 12px rgba(0,0,0,0.08);--ornament:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27120%27%20height%3D%27104%27%20viewBox%3D%270%200%20120%20104%27%3E%3Cdefs%3E%3Cpattern%20id%3D%27h%27%20width%3D%2780%27%20height%3D%2792%27%20patternUnits%3D%27userSpaceOnUse%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%238e8e93%27%20stroke-opacity%3D%27.12%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M20%205%20L38%2015%20L38%2035%20L20%2045%20L2%2035%20L2%2015%20Z%27%2F%3E%3Cpath%20d%3D%27M60%2051%20L78%2061%20L78%2081%20L60%2091%20L42%2081%20L42%2061%20Z%27%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%27%238e8e93%27%20fill-opacity%3D%27.18%27%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%275%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2738%27%20cy%3D%2715%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2738%27%20cy%3D%2735%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%2745%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%272%27%20cy%3D%2735%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%272%27%20cy%3D%2715%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%2751%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2778%27%20cy%3D%2761%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2778%27%20cy%3D%2781%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%2791%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2742%27%20cy%3D%2781%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2742%27%20cy%3D%2761%27%20r%3D%271.3%27%2F%3E%3C%2Fg%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%27120%27%20height%3D%27104%27%20fill%3D%27url%28%23h%29%27%2F%3E%3C%2Fsvg%3E")}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1c1e;--card-bg:#2c2c2e;--text:#f5f5f7;--text2:#98989d;--border:#3a3a3c;--shadow:0 2px 12px rgba(0,0,0,0.3);--ornament:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27120%27%20height%3D%27104%27%20viewBox%3D%270%200%20120%20104%27%3E%3Cdefs%3E%3Cpattern%20id%3D%27h%27%20width%3D%2780%27%20height%3D%2792%27%20patternUnits%3D%27userSpaceOnUse%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23ffffff%27%20stroke-opacity%3D%27.06%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M20%205%20L38%2015%20L38%2035%20L20%2045%20L2%2035%20L2%2015%20Z%27%2F%3E%3Cpath%20d%3D%27M60%2051%20L78%2061%20L78%2081%20L60%2091%20L42%2081%20L42%2061%20Z%27%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%27%23ffffff%27%20fill-opacity%3D%27.10%27%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%275%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2738%27%20cy%3D%2715%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2738%27%20cy%3D%2735%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2720%27%20cy%3D%2745%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%272%27%20cy%3D%2735%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%272%27%20cy%3D%2715%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%2751%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2778%27%20cy%3D%2761%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2778%27%20cy%3D%2781%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%2791%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2742%27%20cy%3D%2781%27%20r%3D%271.3%27%2F%3E%3Ccircle%20cx%3D%2742%27%20cy%3D%2761%27%20r%3D%271.3%27%2F%3E%3C%2Fg%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%27120%27%20height%3D%27104%27%20fill%3D%27url%28%23h%29%27%2F%3E%3C%2Fsvg%3E")}}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;padding:20px}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background-color:var(--bg);background-image:var(--ornament);background-repeat:repeat;background-attachment:fixed;color:var(--text);line-height:1.5;padding:20px}
 .container{max-width:1100px;margin:0 auto}
 header{text-align:center;padding:30px 0 10px}
 header h1{font-size:2rem;font-weight:700;background:linear-gradient(135deg,#0071e3,#5856d6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
@@ -52,17 +58,43 @@ header p{color:var(--text2);font-size:1rem;margin-top:4px}
 .lang-btn{padding:6px 18px;border-radius:20px;border:1.5px solid var(--border);background:var(--card-bg);color:var(--text);cursor:pointer;font-size:.85rem;transition:all .2s}
 .lang-btn:hover{border-color:var(--accent);color:var(--accent)}
 .lang-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
-.date-sep{font-size:.8rem;color:var(--text2);font-weight:600;border-top:1px solid var(--border);margin-top:28px;padding-top:10px;margin-bottom:12px}
-.date-sep:first-child{border-top:none;margin-top:0;padding-top:0}
-.news-feed{display:block}
-.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:8px}
-.news-card{background:var(--card-bg);border-radius:10px;padding:10px 14px;box-shadow:var(--shadow);display:flex;flex-direction:column;cursor:pointer;animation:fadeIn .3s ease}
-.news-card:hover{box-shadow:0 4px 16px rgba(0,0,0,.1)}
+.news-feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:12px;margin-top:16px}
+/* Одна карточка = одна дата. Высота фиксированная, список внутри прокручивается:
+   в день бывает и одна новость, и десять, а размеры карточек должны совпадать. */
+.day-card{height:360px;background:var(--card-bg);border:1.5px solid var(--border);border-radius:12px;box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden}
+/* Самый свежий день — акцентный блок: на широком экране занимает две ячейки.
+   Ниже 700 px сетка одноколоночная, поэтому span сбрасывается. */
+@media (min-width:700px){.day-card--lead{grid-column:span 2}}
+/* Цвет рубрики — полоска сверху и мягкая подложка. Как на главной: готовый
+   светлый оттенок не задаём, rgba поверх фона работает в обеих темах. */
+.day-card{position:relative;background:linear-gradient(150deg,rgba(var(--accent-rgb),.13),rgba(var(--accent-rgb),0) 62%),var(--card-bg)}
+.day-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),rgba(var(--accent-rgb),0));pointer-events:none}
+/* Дни с одной-двумя новостями центрируются по вертикали, чтобы пустое место
+   внутри карточки не выглядело как обрыв списка. */
+.day-list--short{justify-content:center}
+.day-head{flex:0 0 auto;display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:12px 14px;border-bottom:1px solid var(--border)}
+.day-date{font-size:1rem;font-weight:600}
+.day-count{font-size:.75rem;color:var(--text2);white-space:nowrap}
+.day-list{flex:1 1 auto;min-height:0;overflow-y:auto;padding:8px 10px;display:flex;flex-direction:column;gap:6px;scrollbar-width:thin}
+.news-row{padding:8px 6px;border-bottom:1px solid var(--border);border-radius:8px;cursor:pointer;animation:fadeIn .3s ease}
+.news-row:last-child{border-bottom:none}
+.news-row:hover{background:rgba(127,127,127,.08)}
 @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-.news-card h3{font-size:.95rem;font-weight:600;line-height:1.4;margin:0}
-.news-card .src{font-size:.75rem;color:var(--text2);margin-top:2px}
-.news-card .src a{color:var(--accent);text-decoration:none;font-weight:500}
-.news-card .src a:hover{text-decoration:underline}
+.row-title{font-size:.9rem;font-weight:600;line-height:1.4}
+.row-src{font-size:.75rem;color:var(--text2);margin-top:2px}
+.row-src a{color:var(--accent);text-decoration:none;font-weight:500}
+.row-src a:hover{text-decoration:underline}
+/* Предпросмотр поверх страницы. Один общий блок на все строки: внутри
+   карточки дня стоит overflow:hidden, поэтому плашка не может жить в строке. */
+.hover-preview{position:fixed;z-index:1100;width:min(320px,calc(100vw - 32px));padding:12px 14px 11px;background:var(--card-bg);border:1.5px solid var(--border);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.18);opacity:0;transform:translateY(4px);pointer-events:none;transition:opacity .12s ease,transform .12s ease}
+.hover-preview[hidden]{display:none}
+.hover-preview.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.hover-preview::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;border-radius:12px 12px 0 0;background:linear-gradient(90deg,var(--accent),rgba(var(--accent-rgb),0))}
+.hp-meta{font-size:.72rem;color:var(--text2);margin-bottom:6px}
+.hp-desc{font-size:.86rem;line-height:1.5;color:var(--text);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+.hp-link{display:inline-block;margin-top:9px;font-size:.8rem;font-weight:600;color:var(--accent);text-decoration:none}
+.hp-link:hover{text-decoration:underline}
+@media(hover:none),(pointer:coarse){.hover-preview{display:none}}
 .overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:1000;justify-content:center;align-items:center;padding:20px}
 .overlay.open{display:flex}
 .modal{background:var(--card-bg);border-radius:16px;max-width:620px;width:100%;max-height:85vh;overflow-y:auto;padding:28px 24px;box-shadow:0 16px 48px rgba(0,0,0,.25)}
@@ -74,7 +106,7 @@ header p{color:var(--text2);font-size:1rem;margin-top:4px}
 .modal .m-footer{margin-top:20px;padding-top:16px;border-top:1px solid var(--border);font-size:.85rem;color:var(--text2)}
 .modal .m-footer a{color:var(--accent);text-decoration:none;font-weight:500}
 .modal .m-footer a:hover{text-decoration:underline}
-.empty-state{text-align:center;padding:60px 20px;color:var(--text2)}
+.empty-state{text-align:center;padding:60px 20px;color:var(--text2);grid-column:1/-1}
 .empty-state .emoji{font-size:3rem;margin-bottom:16px}
 footer{text-align:center;padding:40px 0 20px;color:var(--text2);font-size:.85rem}
 </style>
@@ -82,8 +114,8 @@ footer{text-align:center;padding:40px 0 20px;color:var(--text2);font-size:.85rem
 <body>
 <div class="container">
 <header>
-<h1><a href="../index.html" style="color:inherit;text-decoration:none">AI News Hub</a></h1>
-<p>Нейросети · Вайбкодинг · ИИ-агенты · Платформы · Солянка</p>
+<h1><a href="../index.html" style="color:inherit;text-decoration:none">%%SITE%%</a></h1>
+<p>%%TAGLINE%%</p>
 </header>
 <nav class="nav-bar">
 <a href="../ai/index.html" class="nav-btn %%ACT_ai%%">🧠 Нейросети</a>
@@ -127,6 +159,11 @@ footer{text-align:center;padding:40px 0 20px;color:var(--text2);font-size:.85rem
 <div class="news-feed" id="newsGrid"></div>
 <footer></footer>
 </div>
+<div class="hover-preview" id="hoverPreview" hidden>
+<div class="hp-meta" id="hpMeta"></div>
+<div class="hp-desc" id="hpDesc"></div>
+<a class="hp-link" id="hpLink" href="#" target="_blank" rel="noopener">Перейти на сайт →</a>
+</div>
 <div class="overlay" id="overlay">
 <div class="modal">
 <button class="close" onclick="closeModal()">&times;</button>
@@ -143,24 +180,6 @@ var items = Array.isArray(raw) ? raw : (raw.items || []);
 var buildTime = raw.updated || new Date().toLocaleString('ru-RU', {timeZone:'Europe/Moscow'});
 var activeLang = 'ru', activeSub = 'all';
 
-// Карточки собираются строкой и вставляются через innerHTML, поэтому любой
-// чужой текст обязан пройти через esc(), а ссылка — через safeUrl().
-// Заголовок приходит из чужой ленты и является кодом для браузера, пока
-// не экранирован: <img src=x onerror=...> выполнится у каждого посетителя.
-function esc(s) {
-  return String(s === null || s === undefined ? '' : s)
-    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-}
-
-// Ссылка попадает в атрибут href, поэтому одной проверки схемы мало:
-// кавычка или пробел внутри позволяют вылезти из атрибута.
-function safeUrl(u) {
-  var s = String(u === null || u === undefined ? '' : u).trim();
-  if (/[\s"'<>\\]/.test(s)) return '#';
-  return /^https?:\/\//i.test(s) ? s : '#';
-}
-
 function sortByDate(arr) { return arr.sort(function(a,b){return (b.date||'').localeCompare(a.date||'')}); }
 
 // 2026-09-14 -> 14.09.2026
@@ -170,6 +189,29 @@ function fmtDate(s) {
   return (p.length === 3) ? (p[2] + '.' + p[1] + '.' + p[0]) : s;
 }
 
+// Заголовки, названия источников и ссылки приходят из чужих лент.
+// Карточки собираются строкой и вставляются через innerHTML, поэтому
+// любой текст обязан пройти через esc(): иначе тег из чужой ленты
+// выполнится в браузере посетителя как разметка и код.
+function esc(s) {
+  return String(s === null || s === undefined ? '' : s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+// Ссылка идёт в href. Адрес вида javascript: выполнится по клику,
+// поэтому пропускаем только http и https, остальное ведёт в никуда.
+// Пробел, кавычка и угловые скобки в адресе — попытка вылезти из атрибута,
+// такие тоже отбрасываем: экранирование рядом есть, но пусть будет два замка.
+function safeUrl(u) {
+  var s = String(u === null || u === undefined ? '' : u).trim();
+  if (/[\s"'<>\\]/.test(s)) return '#';
+  return /^https?:\/\//i.test(s) ? s : '#';
+}
+
 function getFiltered() {
   var arr = sortByDate(items.slice());
   if (activeLang !== 'all') arr = arr.filter(function(n){ return n.lang === activeLang; });
@@ -177,47 +219,107 @@ function getFiltered() {
   return arr;
 }
 
+// Одна карточка на дату. Размер карточек одинаковый; новости дня лежат
+// внутри прокручиваемого списка, чтобы день с 10 записями не растягивал сетку.
 function render() {
   var grid = document.getElementById('newsGrid');
+  hidePreview(0);
   var arr = getFiltered();
   if (arr.length === 0) {
     grid.innerHTML = '<div class="empty-state"><div class="emoji">📭</div><p>Новостей пока нет</p></div>';
     return;
   }
-  var html = '', lastDate = '', gridOpen = false;
+  var groups = [], lastDate = null;
   for (var i = 0; i < arr.length; i++) {
     var n = arr[i];
     if (n.date !== lastDate) {
-      if (gridOpen) { html += '</div>'; gridOpen = false; }
-      html += '<div class="date-sep">' + esc(fmtDate(n.date)) + '</div>';
-      html += '<div class="news-grid">';
-      gridOpen = true;
+      groups.push({date: n.date, items: []});
       lastDate = n.date;
     }
-    html += '<div class="news-card" data-idx="' + i + '"><h3>' + esc(n.title) + '</h3><div class="src"><a href="' + esc(safeUrl(n.link)) + '" target="_blank" rel="noopener">' + esc(n.source) + '</a></div></div>';
+    groups[groups.length - 1].items.push({n: n, idx: i});
   }
-  if (gridOpen) html += '</div>';
+  var html = '';
+  for (var g = 0; g < groups.length; g++) {
+    var day = groups[g];
+    var count = day.items.length;
+    var label = count + ' ' + (count === 1 ? 'новость' :
+      (count > 1 && count < 5 ? 'новости' : 'новостей'));
+    html += '<div class="' + (g === 0 ? 'day-card day-card--lead' : 'day-card') +
+      '"><div class="day-head"><span class="day-date">' +
+      esc(fmtDate(day.date)) + '</span><span class="day-count">' + label +
+      '</span></div><div class="day-list' + (count <= 2 ? ' day-list--short' : '') + '">';
+    for (var j = 0; j < count; j++) {
+      var item = day.items[j], n = item.n;
+      html += '<div class="news-row" data-idx="' + item.idx + '"><div class="row-title">' +
+        esc(n.title) + '</div><div class="row-src"><a href="' +
+        esc(safeUrl(n.link)) + '" target="_blank" rel="noopener">' +
+        esc(n.source) + '</a></div></div>';
+    }
+    html += '</div></div>';
+  }
   grid.innerHTML = html;
+  attachPreview();
 }
 
-// Click on card — open modal
+// Один плавающий блок на все строки. Поля чужие, поэтому в textContent,
+// а ссылка — только через safeUrl().
+var previewEl = document.getElementById('hoverPreview');
+var hpMeta = document.getElementById('hpMeta');
+var hpDesc = document.getElementById('hpDesc');
+var hpLink = document.getElementById('hpLink');
+var previewTimer = null;
+
+function hidePreview(delay) {
+  clearTimeout(previewTimer);
+  previewTimer = setTimeout(function() {
+    previewEl.classList.remove('show');
+    previewEl.hidden = true;
+  }, delay || 0);
+}
+
+function showPreview(n, row) {
+  clearTimeout(previewTimer);
+  hpMeta.textContent = (n.source || '') + (n.date ? ' · ' + fmtDate(n.date) : '');
+  hpDesc.textContent = n.desc || n.title || '';
+  hpLink.href = safeUrl(n.link);
+  previewEl.hidden = false;
+
+  var r = row.getBoundingClientRect();
+  var w = previewEl.offsetWidth;
+  var h = previewEl.offsetHeight;
+  var left = r.right + 12;
+  if (left + w > window.innerWidth - 12) left = r.left - w - 12;
+  if (left < 12) left = Math.max(12, Math.min(r.left, window.innerWidth - w - 12));
+  var top = r.top + r.height / 2 - h / 2;
+  top = Math.max(12, Math.min(top, window.innerHeight - h - 12));
+  previewEl.style.left = left + 'px';
+  previewEl.style.top = top + 'px';
+  previewEl.classList.add('show');
+}
+
+function attachPreview() {
+  document.querySelectorAll('.news-row').forEach(function(row) {
+    row.addEventListener('mouseenter', function() {
+      var n = getFiltered()[parseInt(row.getAttribute('data-idx'))];
+      if (n) showPreview(n, row);
+    });
+    row.addEventListener('mouseleave', function() { hidePreview(140); });
+  });
+}
+
+previewEl.addEventListener('mouseenter', function() { clearTimeout(previewTimer); });
+previewEl.addEventListener('mouseleave', function() { hidePreview(80); });
+window.addEventListener('scroll', function() { hidePreview(0); }, {passive:true});
+
+// Клик по строке — сразу на источник. Модалка больше не нужна:
+// описание видно при наведении.
 document.getElementById('newsGrid').addEventListener('click', function(e) {
-  var card = e.target.closest('.news-card');
-  if (!card) return;
-  if (e.target.tagName === 'A') return;
-  var idx = parseInt(card.getAttribute('data-idx'));
-  var arr = getFiltered();
-  var n = arr[idx];
+  var card = e.target.closest('.news-row');
+  if (!card || e.target.tagName === 'A') return;
+  var n = getFiltered()[parseInt(card.getAttribute('data-idx'))];
   if (!n) return;
-  document.getElementById('mDate').textContent = fmtDate(n.date);
-  document.getElementById('mTitle').textContent = n.title;
-  document.getElementById('mBody').textContent = n.desc || n.title;
-  var src = document.getElementById('mSource');
-  src.textContent = n.source;
-    src.href = safeUrl(n.link);
-    src.target = "_blank";
-    src.rel = "noopener";
-  document.getElementById('overlay').className = 'overlay open';
+  var url = safeUrl(n.link);
+  if (url !== '#') window.open(url, '_blank', 'noopener,noreferrer');
 });
 
 function closeModal() { document.getElementById('overlay').className = 'overlay'; }

@@ -2,10 +2,10 @@
 """
 Снимок накопителя новостей и восстановление из него.
 
-Зачем: накопители `<категория>/news.json` не попадают в git (см. .gitignore)
-и живут только в кэше GitHub Actions. Кэш удаляется после 7 дней без обращений,
-поэтому при долгом простое 90 дней истории обнуляются до последних 20–50
-записей из лент. Снимок в репозитории это страхует.
+Накопители лежат в data/*.json и теперь хранятся в git — это основной архив.
+Снимок нужен как вторая страховка: он одним файлом фиксирует всё состояние
+на момент времени. Если правка или сборка что-то испортит, из снимка можно
+поднять накопители обратно, не разбираясь с историей коммитов.
 
 Использование:
     python snapshot.py save                # снять снимок в _snapshots/
@@ -19,14 +19,17 @@ import os
 import sys
 from datetime import datetime
 
+from news.config import CATEGORIES as CATEGORY_INFO
+
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SNAP_DIR = os.path.join(BASE_DIR, "_snapshots")
+DATA_DIR = os.path.join(BASE_DIR, "data")
 
-CATEGORIES = ["ai", "vibe", "agent", "platform", "design", "misc", "jobs", "orders"]
+CATEGORIES = list(CATEGORY_INFO.keys())
 
 
 def cat_path(cat):
-    return os.path.join(BASE_DIR, cat, "news.json")
+    return os.path.join(DATA_DIR, cat + ".json")
 
 
 def read_items(cat):

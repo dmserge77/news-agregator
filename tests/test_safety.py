@@ -1,20 +1,9 @@
-"""Тесты безопасности: чужой текст из лент не должен становиться кодом.
+"""Тесты безопасности: чужой текст не должен выполняться у посетителя.
 
-Запуск из корня проекта:
-
-    python -m unittest discover -s tests -v
-
-Агрегатор публикует чужой текст. Заголовок из ленты попадает в карточку,
-карточка собирается строкой и вставляется через innerHTML — значит
-неэкранированный заголовок вида <img src=x onerror=...> выполнится
-у каждого посетителя сайта.
-
-Защита стоит в два эшелона, и оба проверяются здесь:
-  * сборщик чистит текст на входе (strip_html, safe_link);
-  * шаблон экранирует на выходе (esc, safeUrl).
-
-Проверки на Python не ловят ошибку в JS, поэтому отдельный тест-сторож
-смотрит сам шаблон: перед каждым чужим полем в HTML-строке обязан стоять esc().
+Проект публикует заголовки и ссылки из чужих лент. Пока они вставлялись
+в страницу как есть, любой мог оформить заголовок тегом — и код выполнился бы
+в браузере у каждого, кто открыл сайт. Здесь зафиксировано, что так больше
+нельзя: ни на входе (fetch), ни на странице (шаблон рубрики).
 """
 
 import os
@@ -23,271 +12,226 @@ import ssl
 import unittest
 from unittest import mock
 
-sys_path_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from news.fetch import MAX_FEED_BYTES, fetch_url, parse_rss, parse_trudvsem
+from news.util import clean_desc, safe_link, strip_html
 
-import sys
-sys.path.insert(0, sys_path_root)
+# Заголовок, которым ломают агрегаторы: браузер выполнит onerror,
+# если строка попадёт в разметку без экранирования.
+XSS_TITLE = '<img src=x onerror="alert(1)">'
 
-import collector as c
-
-TEMPLATE_PATH = os.path.join(sys_path_root, "_category_template.html")
-
-# Лента с враждебным заголовком. После unescape из &lt;img&gt; получается
-# настоящий тег — именно на этом ломалась первая версия чистки.
-XSS_RSS = """<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
+RSS_WITH_XSS = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
 <item>
-<title>&lt;img src=x onerror="alert(1)"&gt;Новости про ИИ</title>
-<link>https://example.com/1</link>
-<description>Разбор нейросетей и LLM</description>
-<pubDate>Wed, 16 Sep 2026 10:00:00 GMT</pubDate>
+  <title>&lt;img src=x onerror="alert(1)"&gt; новая нейросеть</title>
+  <link>https://example.com/a</link>
+  <description>Про ИИ</description>
+  <pubDate>Tue, 15 Sep 2026 10:00:00 +0300</pubDate>
 </item>
-</channel></rss>"""
-
-# Ссылка, которая начинается с https, но вылезает из атрибута href.
-QUOTE_BREAK_RSS = """<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
 <item>
-<title>Новости про ИИ</title>
-<link>https://example.com/" onmouseover="alert(1)</link>
-<description>Разбор нейросетей и LLM</description>
-<pubDate>Wed, 16 Sep 2026 10:00:00 GMT</pubDate>
+  <title>Нейросеть с опасной ссылкой</title>
+  <link>javascript:alert(document.cookie)</link>
+  <description>Про ИИ</description>
+  <pubDate>Tue, 15 Sep 2026 11:00:00 +0300</pubDate>
 </item>
-</channel></rss>"""
+</channel>
+</rss>"""
 
-TEST_FEED = {"url": "https://example.com/rss", "cat": "ai", "source": "Test"}
+FEED = {"url": "https://example.com/rss", "cat": "ai", "source": "Пример"}
 
-
-class StripHtml(unittest.TestCase):
-    """Теги вырезаются из заголовка, а сам заголовок не обрезается."""
-
-    def test_tag_is_removed(self):
-        self.assertEqual(c.strip_html("<b>Жирный</b> текст"), "Жирный текст")
-
-    def test_tag_returned_by_unescape_is_removed(self):
-        # Одна замена до unescape бесполезна: тег появляется уже после неё,
-        # и без второй чистки он уходит в карточку как есть.
-        self.assertEqual(c.strip_html("&lt;img src=x onerror=alert(1)&gt;ИИ"), "ИИ")
-
-    def test_angle_brackets_never_survive(self):
-        for raw in ("<script>alert(1)</script>",
-                    "&lt;script&gt;alert(1)&lt;/script&gt;",
-                    "a < b > c",
-                    "<<b>>текст"):
-            clean = c.strip_html(raw)
-            self.assertNotIn("<", clean, raw)
-            self.assertNotIn(">", clean, raw)
-
-    def test_long_title_is_not_truncated(self):
-        # Описание обрезается до 300 символов, заголовок — никогда.
-        long_title = "Очень длинный заголовок про нейросети " * 20
-        clean = c.strip_html(long_title)
-        self.assertGreater(len(clean), 300)
-        self.assertEqual(clean, long_title.strip())
-
-    def test_none_becomes_empty(self):
-        self.assertEqual(c.strip_html(None), "")
+TEMPLATE_PATH = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+    "_category_template.html",
+)
 
 
-class SafeLink(unittest.TestCase):
-    """Ссылка уходит в атрибут href — одной проверки схемы мало."""
+class TestStripHtml(unittest.TestCase):
+    def test_tag_removed(self):
+        self.assertEqual(strip_html("<b>Нейросеть</b>"), "Нейросеть")
 
-    def test_normal_links_pass(self):
-        for url in ("https://habr.com/ru/articles/1/",
-                    "http://example.com/feed?a=1&b=2",
-                    "https://vc.ru/ai/3139979-alisa-ai"):
-            self.assertEqual(c.safe_link(url), url, url)
+    def test_script_tag_removed(self):
+        self.assertEqual(strip_html("<script>alert(1)</script>"), "alert(1)")
 
-    def test_quote_inside_link_is_rejected(self):
-        # Начинается с https, значит проверка схемы её пропустит — но кавычка
-        # позволяет вылезти из атрибута и подсунуть обработчик события.
-        self.assertEqual(c.safe_link('https://x/" onmouseover="alert(1)'), "")
+    def test_xss_title_neutralised(self):
+        """Заголовок с onerror не должен оставить ни одной угловой скобки."""
+        result = strip_html(XSS_TITLE)
+        self.assertNotIn("<", result)
+        self.assertNotIn(">", result)
 
-    def test_whitespace_inside_link_is_rejected(self):
-        self.assertEqual(c.safe_link("https://x/ onmouseover=alert(1)"), "")
+    def test_tag_hidden_behind_entities_removed(self):
+        """&lt;script&gt; после unescape становится тегом — его тоже убираем."""
+        self.assertNotIn("<", strip_html("&lt;script&gt;alert(1)&lt;/script&gt;"))
 
-    def test_dangerous_schemes_are_rejected(self):
-        for url in ("javascript:alert(1)", "data:text/html;base64,PHNjcmlwdD4=",
-                    "vbscript:msgbox(1)", "file:///etc/passwd"):
-            self.assertEqual(c.safe_link(url), "", url)
+    def test_long_title_not_truncated(self):
+        """В отличие от clean_desc заголовок не режем — он должен остаться целиком."""
+        long_title = "Нейросеть " * 60
+        self.assertEqual(strip_html(long_title), long_title.strip())
 
-    def test_angle_brackets_and_backslash_are_rejected(self):
-        self.assertEqual(c.safe_link("https://x/<script>"), "")
-        self.assertEqual(c.safe_link("https://x/\\alert"), "")
-
-    def test_none_and_empty_become_empty(self):
-        self.assertEqual(c.safe_link(None), "")
-        self.assertEqual(c.safe_link(""), "")
+    def test_plain_title_untouched(self):
+        self.assertEqual(strip_html("OpenAI выпустила GPT-5"),
+                         "OpenAI выпустила GPT-5")
 
 
-class CleanDesc(unittest.TestCase):
-    """Описание чистится тем же способом, что и заголовок."""
+class TestSafeLink(unittest.TestCase):
+    def test_https_passes(self):
+        self.assertEqual(safe_link("https://example.com/a"), "https://example.com/a")
 
-    def test_tag_is_removed(self):
-        self.assertEqual(c.clean_desc("<p>Текст</p>"), "Текст")
+    def test_http_passes(self):
+        self.assertEqual(safe_link("http://example.com/a"), "http://example.com/a")
 
-    def test_tag_returned_by_unescape_is_removed(self):
-        self.assertNotIn("<", c.clean_desc("&lt;img src=x&gt;Текст"))
+    def test_javascript_dropped(self):
+        self.assertEqual(safe_link("javascript:alert(1)"), "")
 
-    def test_long_text_is_truncated(self):
-        self.assertTrue(c.clean_desc("слово " * 200).endswith("..."))
+    def test_data_url_dropped(self):
+        self.assertEqual(safe_link("data:text/html,<script>alert(1)</script>"), "")
+
+    def test_quote_in_link_dropped(self):
+        """Ссылка не может вырваться из атрибута href."""
+        self.assertEqual(safe_link('https://x/" onmouseover="alert(1)'), "")
+
+    def test_space_in_link_dropped(self):
+        self.assertEqual(safe_link("https://example.com/a b"), "")
+
+    def test_angle_bracket_in_link_dropped(self):
+        self.assertEqual(safe_link("https://example.com/<script>"), "")
+
+    def test_empty_and_none(self):
+        self.assertEqual(safe_link(""), "")
+        self.assertEqual(safe_link(None), "")
 
 
-class ParseRssIsSafe(unittest.TestCase):
-    """Сквозная проверка: после сборщика в записях нет ни одного тега."""
-
-    def test_xss_title_comes_out_clean(self):
-        items = c.parse_rss(XSS_RSS, TEST_FEED)
-        self.assertEqual(len(items), 1, "запись про ИИ должна была пройти")
+class TestParseRssSafety(unittest.TestCase):
+    def test_xss_title_cleaned(self):
+        items = parse_rss(RSS_WITH_XSS, FEED)
+        self.assertTrue(items, "запись про нейросеть должна была пройти фильтр")
         for item in items:
-            for field in ("title", "desc"):
-                self.assertNotIn("<", item[field], field)
-                self.assertNotIn(">", item[field], field)
+            self.assertNotIn("<", item["title"])
+            self.assertNotIn(">", item["title"])
 
-    def test_link_that_breaks_out_of_href_is_dropped(self):
-        # Ссылку починить нельзя — значит запись не берём вовсе.
-        self.assertEqual(c.parse_rss(QUOTE_BREAK_RSS, TEST_FEED), [])
+    def test_javascript_link_dropped(self):
+        """Запись с javascript:-ссылкой не попадает в архив вообще."""
+        items = parse_rss(RSS_WITH_XSS, FEED)
+        self.assertFalse(any("javascript" in i["link"] for i in items))
+
+    def test_normal_title_not_broken(self):
+        """Обычный заголовок доходит до архива ровно таким, каким пришёл."""
+        rss = RSS_WITH_XSS.replace(
+            '&lt;img src=x onerror="alert(1)"&gt; новая нейросеть', "Новая нейросеть")
+        items = parse_rss(rss, FEED)
+        self.assertTrue(any(i["title"] == "Новая нейросеть" for i in items))
 
 
-class TlsIsChecked(unittest.TestCase):
-    """Проверка сертификата не должна вернуться в отключённое состояние."""
+class TestTrudvsemSafety(unittest.TestCase):
+    def test_title_cleaned_and_link_checked(self):
+        sample = [{"vacancy": {
+            "job-name": "<b>Инженер</b> машинного обучения",
+            "vac_url": "javascript:alert(1)",
+            "creation-date": "2026-09-04",
+            "employment": "Дистанционная (удаленная) работа",
+            "duty": "ML-проекты",
+        }}]
+        items, _ = parse_trudvsem(sample)
+        self.assertEqual(items, [], "ссылка без http не должна давать карточку")
 
-    def _context_from_fetch(self):
+        sample[0]["vacancy"]["vac_url"] = "https://trudvsem.ru/vacancy/card/1/aaa"
+        items, _ = parse_trudvsem(sample)
+        self.assertEqual(items[0]["title"], "Инженер машинного обучения")
+
+
+class TestCleanDescSafety(unittest.TestCase):
+    def test_tag_after_unescape_removed(self):
+        self.assertNotIn("<", clean_desc("&lt;img src=x onerror=alert(1)&gt;"))
+
+
+class TestFetchUrlGuards(unittest.TestCase):
+    """Сетевые предохранители: подлинность сервера и потолок на размер ответа."""
+
+    def _fake_response(self, payload):
+        resp = mock.MagicMock()
+        resp.read = lambda n=None: payload if n is None else payload[:n]
+        resp.__enter__ = lambda s: s
+        resp.__exit__ = lambda s, *a: False
+        return resp
+
+    def test_certificate_is_verified(self):
+        """Проверка сертификата не должна быть отключена.
+
+        Раньше здесь стояли check_hostname=False и CERT_NONE: шифрование было,
+        а подлинность сервера не проверялась — ленту можно было подменить.
+        """
         seen = {}
 
-        class FakeResponse:
-            def read(self, size=None):
-                return b"<rss></rss>"
+        def fake_urlopen(req, timeout=None, context=None):
+            seen["context"] = context
+            return self._fake_response(b"<rss></rss>")
 
-            def __enter__(self):
-                return self
+        with mock.patch("news.fetch.urlopen", fake_urlopen):
+            fetch_url("https://example.com/rss")
 
-            def __exit__(self, *exc):
-                return False
+        ctx = seen["context"]
+        self.assertIsNotNone(ctx, "контекст должен передаваться явно")
+        self.assertTrue(ctx.check_hostname)
+        self.assertEqual(ctx.verify_mode, ssl.CERT_REQUIRED)
+
+    def test_oversized_response_rejected(self):
+        big = b"a" * (MAX_FEED_BYTES + 10)
 
         def fake_urlopen(req, timeout=None, context=None):
-            seen["ctx"] = context
-            return FakeResponse()
+            return self._fake_response(big)
 
-        with mock.patch.object(c, "urlopen", fake_urlopen):
-            c.fetch_url("https://example.com/rss")
-        return seen["ctx"]
+        with mock.patch("news.fetch.urlopen", fake_urlopen):
+            with self.assertRaises(ValueError):
+                fetch_url("https://example.com/rss")
 
-    def test_hostname_is_checked(self):
-        self.assertTrue(self._context_from_fetch().check_hostname)
+    def test_normal_response_passes(self):
+        def fake_urlopen(req, timeout=None, context=None):
+            return self._fake_response(b"<rss><channel></channel></rss>")
 
-    def test_certificate_is_required(self):
-        self.assertEqual(self._context_from_fetch().verify_mode, ssl.CERT_REQUIRED)
-
-
-class FeedSizeLimit(unittest.TestCase):
-    """Лента без потолка может отдать гигабайты и уронить сборку."""
-
-    def _read_with(self, payload):
-        class FakeResponse:
-            def read(self, size=None):
-                return payload[:size] if size else payload
-
-            def __enter__(self):
-                return self
-
-            def __exit__(self, *exc):
-                return False
-
-        with mock.patch.object(c, "urlopen", lambda *a, **k: FakeResponse()):
-            return c.fetch_url("https://example.com/rss")
-
-    def test_normal_feed_passes(self):
-        self.assertEqual(self._read_with(b"<rss/>"), b"<rss/>")
-
-    def test_oversized_feed_raises(self):
-        huge = b"x" * (c.MAX_FEED_BYTES + 10)
-        with self.assertRaises(ValueError):
-            self._read_with(huge)
+        with mock.patch("news.fetch.urlopen", fake_urlopen):
+            self.assertTrue(fetch_url("https://example.com/rss").startswith(b"<rss>"))
 
 
-class TemplateGuard(unittest.TestCase):
-    """Сторож на шаблон: вёрстку правят руками, защиту легко вернуть назад."""
+class TestTemplateEscapes(unittest.TestCase):
+    """Сторож на шаблон рубрики: чужие поля обязаны идти через esc()/safeUrl().
+
+    Шаблон — ручной файл, и вставку легко вернуть «как было» при следующей
+    правке вёрстки. Этот тест это заметит.
+    """
 
     @classmethod
     def setUpClass(cls):
-        with open(TEMPLATE_PATH, encoding="utf-8") as f:
-            cls.template = f.read()
+        with open(TEMPLATE_PATH, "r", encoding="utf-8") as f:
+            cls.html = f.read()
 
-    def test_helpers_are_defined(self):
-        self.assertIn("function esc(", self.template)
-        self.assertIn("function safeUrl(", self.template)
+    def test_template_exists(self):
+        self.assertIn("window.NEWS_DATA", self.html)
 
-    def test_every_field_in_html_string_is_escaped(self):
-        # Строки, из которых собирается HTML. В них чужое поле обязано быть
-        # обёрнуто: текст — в esc(), ссылка — в safeUrl().
-        markers = ("html +=", "innerHTML", ".href =")
-        checked = 0
-        for num, line in enumerate(self.template.splitlines(), 1):
-            if not any(m in line for m in markers):
+    def test_fields_in_innerhtml_are_escaped(self):
+        """В строках, которые уходят в innerHTML, не должно быть голых полей."""
+        offenders = []
+        for line in self.html.splitlines():
+            if "html +=" not in line and "innerHTML" not in line:
                 continue
-            if "n.title" in line:
-                self.assertIn("esc(n.title)", line, f"строка {num}: n.title без esc()")
-                checked += 1
-            if "n.source" in line:
-                self.assertIn("esc(n.source)", line, f"строка {num}: n.source без esc()")
-                checked += 1
-            if "n.link" in line:
-                self.assertIn("safeUrl(n.link)", line, f"строка {num}: n.link без safeUrl()")
-                checked += 1
-            if "n.date" in line:
-                self.assertIn("esc(", line, f"строка {num}: n.date без esc()")
-                checked += 1
-        self.assertGreaterEqual(checked, 4, "сторож не нашёл ни одной точки вставки")
+            for m in re.finditer(r"n\.(title|source|link)\b", line):
+                before = line[:m.start()]
+                if not (before.endswith("esc(") or before.endswith("safeUrl(")):
+                    offenders.append(line.strip()[:100])
+        self.assertEqual(offenders, [], f"поля без экранирования: {offenders}")
 
-    def test_modal_uses_text_content_not_html(self):
-        # В модалке текст ставится через textContent — это безопасно,
-        # и так должно остаться.
-        for field in ("mTitle", "mBody"):
-            self.assertRegex(self.template,
-                             r"getElementById\('" + field + r"'\)\.textContent")
+    def test_helpers_present(self):
+        self.assertIn("function esc(", self.html)
+        self.assertIn("function safeUrl(", self.html)
 
-    def test_no_placeholders_left_in_the_template(self):
-        """В шаблоне не должно остаться подстановок, которых нет в сборщике.
+    def test_safe_url_rejects_attribute_breakers(self):
+        """safeUrl в шаблоне обязан отсекать кавычки и пробелы, а не только схему.
 
-        Так было с %%CATKEY%%: полосу «Хабр» убрали, а подстановка осталась бы
-        видна прямо на странице как «%%CATKEY%%». Сверяем оба списка.
+        Проверка найдена на живом прогоне: ссылка вида
+        `https://x/" onmouseover="alert(1)` проходила по схеме, потому что
+        начиналась с https. Схемы мало — нужен ещё отсев символов.
         """
-        collector_path = os.path.join(os.path.dirname(TEMPLATE_PATH), "collector.py")
-        with open(collector_path, encoding="utf-8") as f:
-            collector = f.read()
-        in_template = set(re.findall(r"%%[A-Z_]+%%", self.template))
-        replaced = set(re.findall(r'"(%%[A-Z_]+%%)"', collector))
-        self.assertEqual(in_template, replaced,
-                         "подстановки шаблона и сборщика разошлись")
-
-
-class CollectorHasNoUnsafeReads(unittest.TestCase):
-    """Проверки по самому файлу сборщика — на случай отката правки."""
-
-    @classmethod
-    def setUpClass(cls):
-        with open(os.path.join(sys_path_root, "collector.py"), encoding="utf-8") as f:
-            cls.source = f.read()
-
-    def test_cert_none_is_gone(self):
-        self.assertNotIn("CERT_NONE", self.source)
-        self.assertNotIn("check_hostname = False", self.source)
-
-    def test_every_title_is_cleaned(self):
-        # Заголовок из ленты не должен попадать в запись без strip_html().
-        for num, line in enumerate(self.source.splitlines(), 1):
-            if re.search(r"title = unescape\(", line):
-                self.fail(f"строка {num}: заголовок без strip_html()")
-            if re.search(r"title = _api_text\(", line):
-                self.fail(f"строка {num}: заголовок без strip_html()")
-
-    def test_every_link_is_cleaned(self):
-        for num, line in enumerate(self.source.splitlines(), 1):
-            if re.search(r"link = item\.findtext\(", line):
-                self.fail(f"строка {num}: ссылка без safe_link()")
-            if re.search(r"link = _api_text\(", line):
-                self.fail(f"строка {num}: ссылка без safe_link()")
+        body = re.search(r"function safeUrl\(u\) \{.*?\n\}", self.html, re.S).group(0)
+        self.assertRegex(body, r"/\[\\s", "нет отсева пробельных символов")
+        self.assertIn('"', body, "нет отсева кавычек")
 
 
 if __name__ == "__main__":

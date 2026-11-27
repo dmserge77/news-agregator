@@ -1,91 +1,85 @@
-# -*- coding: utf-8 -*-
-"""Картинка для карточки предпросмотра ссылки (og-image.png).
+#!/usr/bin/env python3
+"""Рисует og-image.png — картинку для карточки предпросмотра ссылки.
 
-Запуск вручную, из корня проекта:
+РУЧНОЙ СКРИПТ, В СБОРКУ НЕ ВХОДИТ.
 
+Сборщик проекта живёт на одной стандартной библиотеке, а здесь нужен Pillow.
+Запускать только вручную и только когда меняется название или подзаголовок:
+
+    pip install Pillow
     python make_og_image.py
 
-Нужен Pillow и шрифты Windows. **В сборку этот файл не входит**: сам сайт
-собирается только стандартной библиотекой, а картинка — готовая, лежит рядом
-в репозитории. Скрипт нужен, чтобы её можно было перерисовать: текст на
-картинке запечён в пиксели, и если на сайте меняется формулировка, картинку
-надо перерисовать, иначе она начнёт расходиться со страницей.
+Готовый og-image.png лежит в корне проекта и в git. При сборке его копирует
+в docs/ функция copy_static() — иначе он пропал бы вместе с docs/.
 
-Так уже было: в описании карточки стояло «6 раз в сутки», а на картинке
-осталось «шесть раз в день», и это заметил пользователь.
+Почему картинка, а не скриншот страницы: пропорция скриншота 1.6:1, и
+мессенджер обрезает его по центру — срезает ровно шапку с названием. Плюс
+в кадре застывают счётчики и время сборки, а сайт пересобирается 6 раз в день.
+Здесь нарисована чистая карточка без цифр и даты — она не устаревает.
 
-Размер 1200×630 — стандарт карточки предпросмотра (1.91:1).
+Почему 1200x630: это 1.91:1, стандарт карточек. Telegram не принимает
+тяжелее 5 МБ, мы держим далеко ниже.
 """
+
 import os
 
 from PIL import Image, ImageDraw, ImageFont
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(BASE_DIR, "og-image.png")
+OUT_PATH = os.path.join(BASE_DIR, "og-image.png")
 
 W, H = 1200, 630
 
-# Цвета взяты с самого сайта: фон страницы и градиент заголовка.
-BG = (245, 245, 247)
-TEXT2 = (110, 110, 115)
-GRAD_FROM = (0, 113, 227)
-GRAD_TO = (88, 86, 214)
+# Формулировки обязаны совпадать с сайтом слово в слово. Расхождение ловит
+# tests/test_render.py — на карточке и на страницах текст живёт отдельно
+# и разъезжается молча.
+TITLE = "Нейрорадар"
+TAGLINE = "Что нового в ИИ — шесть раз в день"
+ICON = "\U0001F4E1"  # 📡
+
+# Цвета взяты с самого сайта (MAIN_CSS в news/render.py), чтобы карточка
+# выглядела его продолжением, а не чужой картинкой.
+BG = (245, 245, 247)          # --bg
+TEXT2 = (110, 110, 115)       # --text2
+GRAD_FROM = (0, 113, 227)     # --accent
+GRAD_TO = (88, 86, 214)       # второй цвет градиента заголовка
 
 FONT_BOLD = r"C:\Windows\Fonts\segoeuib.ttf"
-FONT_REG = r"C:\Windows\Fonts\segoeui.ttf"
 FONT_EMOJI = r"C:\Windows\Fonts\seguiemj.ttf"
 
-TITLE = "AI News Hub"
-SUBTITLE = "Новости про искусственный интеллект"
-NOTE = "Восемь рубрик · обновление 6 раз в сутки"
 
-# Значки рубрик — те же, что в CATEGORIES у сборщика.
-CATS = ["\U0001F9E0", "\u2728", "\U0001F916", "\u26A1",
-        "\U0001F3A8", "\U0001F372", "\U0001F4BC", "\U0001F4B0"]
-
-
-def gradient(width, height):
-    """Горизонтальный градиент — как у заголовка на сайте."""
-    g = Image.new("RGB", (width, height))
-    d = ImageDraw.Draw(g)
-    for x in range(width):
-        t = x / max(1, width - 1)
-        d.line([(x, 0), (x, height)], fill=tuple(
-            int(a + (b - a) * t) for a, b in zip(GRAD_FROM, GRAD_TO)))
-    return g
-
-
-def build():
+def main():
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
 
-    title_font = ImageFont.truetype(FONT_BOLD, 104)
-    sub_font = ImageFont.truetype(FONT_REG, 40)
-    emoji_font = ImageFont.truetype(FONT_EMOJI, 62)
-    note_font = ImageFont.truetype(FONT_REG, 30)
+    font_title = ImageFont.truetype(FONT_BOLD, 108)
+    font_tag = ImageFont.truetype(FONT_BOLD, 36)
+    font_emoji = ImageFont.truetype(FONT_EMOJI, 96)
 
-    # Заголовок рисуем маской, а градиент заливаем через неё.
+    # Эмодзи сверху. Только с embedded_color=True — без него выйдет чёрный силуэт.
+    d.text((W / 2, 150), ICON, font=font_emoji, anchor="mm", embedded_color=True)
+
+    # Заголовок градиентом: рисуем маску буквами, потом заливаем её градиентом.
     mask = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(mask).text((W / 2, 218), TITLE, font=title_font,
-                              fill=255, anchor="mm")
-    im.paste(gradient(W, H), (0, 0), mask)
+    ImageDraw.Draw(mask).text((W / 2, 320), TITLE, font=font_title, fill=255, anchor="mm")
+    grad = Image.new("RGB", (W, H))
+    gd = ImageDraw.Draw(grad)
+    for x in range(W):
+        t = x / (W - 1)
+        gd.line([(x, 0), (x, H)], fill=(
+            int(GRAD_FROM[0] + (GRAD_TO[0] - GRAD_FROM[0]) * t),
+            int(GRAD_FROM[1] + (GRAD_TO[1] - GRAD_FROM[1]) * t),
+            int(GRAD_FROM[2] + (GRAD_TO[2] - GRAD_FROM[2]) * t),
+        ))
+    im.paste(grad, (0, 0), mask)
 
-    d.text((W / 2, 312), SUBTITLE, font=sub_font, fill=TEXT2, anchor="mm")
+    d.text((W / 2, 440), TAGLINE, font=font_tag, fill=TEXT2, anchor="mm")
 
-    step = 118
-    left = W / 2 - step * (len(CATS) - 1) / 2
-    for i, emoji in enumerate(CATS):
-        # embedded_color обязателен: без него эмодзи выходят чёрными.
-        d.text((left + i * step, 448), emoji, font=emoji_font,
-               anchor="mm", embedded_color=True)
-
-    d.text((W / 2, 556), NOTE, font=note_font, fill=TEXT2, anchor="mm")
-
-    im.save(OUT)
-    return im
+    im.save(OUT_PATH, optimize=True)
+    size_kb = os.path.getsize(OUT_PATH) / 1024
+    print(f"[OK] {OUT_PATH}")
+    print(f"     {W}x{H}, {size_kb:.0f} КБ")
 
 
 if __name__ == "__main__":
-    im = build()
-    size = os.path.getsize(OUT)
-    print(f"[OK] {OUT} — {im.size[0]}x{im.size[1]}, {round(size / 1024)} КБ")
+    main()

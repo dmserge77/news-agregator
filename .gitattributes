@@ -1,8 +1,5 @@
-* text=auto
-*.py text eol=lf
-*.html text eol=lf
-*.js text eol=lf
-*.json text eol=lf
-*.yml text eol=lf
-*.yaml text eol=lf
-*.md text eol=lf
+# Единые переводы строк — иначе Windows-версия git переписывает файлы целиком
+* text=auto eol=lf
+
+# Снимки архива — двоичные, git не должен их трогать
+*.gz binary
