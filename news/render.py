@@ -841,9 +841,10 @@ def copy_static():
         shutil.copytree(ABOUT_DIR, os.path.join(DOCS_DIR, "about"), dirs_exist_ok=True)
     # Картинка карточки предпросмотра. Исходник — в корне проекта, правится
     # скриптом make_og_image.py (ручной, в сборку не входит).
-    og_src = os.path.join(BASE_DIR, "og-image.png")
-    if os.path.exists(og_src):
-        shutil.copy2(og_src, os.path.join(DOCS_DIR, "og-image.png"))
+    for name in ("og-image.png", "og-image-v2.png"):
+        og_src = os.path.join(BASE_DIR, name)
+        if os.path.exists(og_src):
+            shutil.copy2(og_src, os.path.join(DOCS_DIR, name))
 
 
 def generate_sitemap():
