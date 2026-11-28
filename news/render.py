@@ -300,6 +300,10 @@ header p { color: var(--text2); margin-top: 4px; font-size: 1.1rem; }
 }
 
 footer { color: var(--text2); font-size: 0.85rem; padding: 30px 0; text-align: center; }
+.site-contacts { margin-top: 12px; font-size: 0.82rem; line-height: 1.7; }
+.site-contacts a { color: var(--accent); text-decoration: none; }
+.site-contacts a:hover { text-decoration: underline; }
+.rss-mark { color: var(--text2); cursor: default; }
 """
 
 # Поиск по архиву работает в браузере посетителя: сервера у сайта нет.
@@ -818,7 +822,12 @@ def generate_main_page(all_news):
   </div>
 
   <footer>
-    {SITE_FOOTER} · <a href="about/index.html" style="color:var(--text2)">ℹ️ О проекте</a> · <a href="rss.xml" style="color:var(--text2)">📡 RSS</a>
+    {SITE_FOOTER} · <a href="about/index.html" style="color:var(--text2)">ℹ️ О проекте</a> · <span class="rss-mark">📡 RSS</span>
+    <div class="site-contacts">
+      <a href="https://t.me/SergeDm" target="_blank" rel="noopener">Telegram · @SergeDm ↗</a><br>
+      Вайбкодинг и автоматизация<br>
+      <a href="mailto:dmserge77@gmail.com">dmserge77@gmail.com</a>
+    </div>
   </footer>
 </div>
 {ticker_js}<script>
