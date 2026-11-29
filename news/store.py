@@ -9,7 +9,7 @@ import json
 import os
 
 from .config import CATEGORIES, DATA_DIR
-from .util import now_msk
+from .util import now_msk, strip_tracking
 
 
 def news_path(cat_key):
@@ -18,12 +18,21 @@ def news_path(cat_key):
 
 
 def load_news(cat_key):
-    """Читает накопитель рубрики. Нет файла или он битый — возвращаем пустой список."""
+    """Читает накопитель рубрики. Нет файла или он битый — возвращаем пустой список.
+
+    Старые записи пришли из RSS с utm-метками Habr. Чистим их здесь, при
+    чтении: тогда следующая же сборка перепишет накопитель уже с чистыми
+    ссылками, и править архив руками в репозитории не нужно.
+    """
     try:
         with open(news_path(cat_key), "r", encoding="utf-8") as f:
-            return json.load(f)
+            items = json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
         return []
+    for item in items:
+        if isinstance(item, dict) and "link" in item:
+            item["link"] = strip_tracking(item["link"])
+    return items
 
 
 def write_if_changed(filepath, content):

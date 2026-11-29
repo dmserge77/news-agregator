@@ -3,6 +3,7 @@
 import re
 from datetime import datetime, timedelta, timezone
 from html import unescape
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 
 def now_msk():
@@ -71,6 +72,34 @@ def safe_link(url):
     if _UNSAFE_IN_URL.search(url):
         return ""
     return url if url.lower().startswith(("http://", "https://")) else ""
+
+
+def strip_tracking(url):
+    """Убирает из адреса только параметры utm_*, остальное сохраняет.
+
+    Habr присылает в RSS ссылки с utm_campaign/utm_source/utm_medium. Чистый
+    адрес статьи открывается, а тот же адрес с метками у некоторых
+    посетителей рвёт соединение. Метки нужны только статистике Habr,
+    посетителю от них пользы нет.
+
+    Важно не срезать весь query: ?v= у YouTube, ?id= у Hacker News,
+    ?page= у форумов — рабочие части адреса. Поэтому разбираем параметры
+    и удаляем только те, чьё имя начинается с utm_. Если меток нет,
+    возвращаем исходную строку как есть — без перекодировки.
+    """
+    if not url or "utm_" not in url:
+        return url
+    parts = urlsplit(url)
+    if not parts.query:
+        return url
+    all_pairs = parse_qsl(parts.query, keep_blank_values=True)
+    kept = [(k, v) for k, v in all_pairs if not k.lower().startswith("utm_")]
+    if len(kept) == len(all_pairs):
+        return url
+    return urlunsplit((
+        parts.scheme, parts.netloc, parts.path,
+        urlencode(kept), parts.fragment,
+    ))
 
 
 def parse_date(date_str):

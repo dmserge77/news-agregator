@@ -6,14 +6,17 @@
 нельзя: ни на входе (fetch), ни на странице (шаблон рубрики).
 """
 
+import json
 import os
 import re
 import ssl
+import tempfile
 import unittest
 from unittest import mock
 
 from news.fetch import MAX_FEED_BYTES, fetch_url, parse_rss, parse_trudvsem
-from news.util import clean_desc, safe_link, strip_html
+from news.store import load_news
+from news.util import clean_desc, safe_link, strip_html, strip_tracking
 
 # Заголовок, которым ломают агрегаторы: браузер выполнит onerror,
 # если строка попадёт в разметку без экранирования.
@@ -100,6 +103,27 @@ class TestSafeLink(unittest.TestCase):
         self.assertEqual(safe_link(None), "")
 
 
+class TestStripTracking(unittest.TestCase):
+    def test_habr_utm_removed(self):
+        url = ("https://habr.com/ru/articles/1113634/"
+               "?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss")
+        self.assertEqual(strip_tracking(url),
+                         "https://habr.com/ru/articles/1113634/")
+
+    def test_other_query_kept(self):
+        url = "https://www.youtube.com/watch?v=lCWMdBQ96rY&utm_source=rss"
+        self.assertEqual(strip_tracking(url),
+                         "https://www.youtube.com/watch?v=lCWMdBQ96rY")
+
+    def test_no_utm_untouched(self):
+        url = "https://news.ycombinator.com/item?id=49715113"
+        self.assertEqual(strip_tracking(url), url)
+
+    def test_utm_in_path_not_treated_as_param(self):
+        url = "https://example.com/utm_campaign/news"
+        self.assertEqual(strip_tracking(url), url)
+
+
 class TestParseRssSafety(unittest.TestCase):
     def test_xss_title_cleaned(self):
         items = parse_rss(RSS_WITH_XSS, FEED)
@@ -119,6 +143,36 @@ class TestParseRssSafety(unittest.TestCase):
             '&lt;img src=x onerror="alert(1)"&gt; новая нейросеть', "Новая нейросеть")
         items = parse_rss(rss, FEED)
         self.assertTrue(any(i["title"] == "Новая нейросеть" for i in items))
+
+    def test_rss_link_saved_without_utm(self):
+        """Метки из RSS не должны попадать в href карточки."""
+        rss = RSS_WITH_XSS.replace(
+            "https://example.com/a",
+            "https://habr.com/ru/articles/1113634/"
+            "?utm_campaign=1113634&amp;utm_source=habrahabr&amp;utm_medium=rss")
+        items = parse_rss(rss, FEED)
+        self.assertTrue(any(
+            i["link"] == "https://habr.com/ru/articles/1113634/"
+            for i in items))
+
+
+class TestStoreMigration(unittest.TestCase):
+    def test_old_archive_link_cleaned_on_load(self):
+        """Старые UTM-ссылки чинятся при чтении накопителя, без правки архива."""
+        payload = [{
+            "title": "Статья",
+            "link": ("https://habr.com/ru/articles/1113634/"
+                     "?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss"),
+            "desc": "", "date": "2026-11-28", "source": "Habr AI",
+            "cat": "ai", "lang": "ru",
+        }]
+        with tempfile.TemporaryDirectory() as tmp:
+            with open(os.path.join(tmp, "ai.json"), "w", encoding="utf-8") as f:
+                json.dump(payload, f, ensure_ascii=False)
+            with mock.patch("news.store.DATA_DIR", tmp):
+                items = load_news("ai")
+        self.assertEqual(items[0]["link"],
+                         "https://habr.com/ru/articles/1113634/")
 
 
 class TestTrudvsemSafety(unittest.TestCase):

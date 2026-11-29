@@ -19,6 +19,7 @@ from .filters import (
 from .rejectlog import note as reject_note
 from .util import (
     clean_desc, detect_lang, now_msk, parse_date, safe_link, strip_html,
+    strip_tracking,
 )
 
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -66,7 +67,7 @@ def _build_item(title, link, desc, date_raw, feed, rejects=None):
     # `javascript:` в ссылке сработает по клику. Это второй эшелон защиты,
     # первый — экранирование в шаблоне страницы.
     title = strip_html(title)
-    link = safe_link(link)
+    link = strip_tracking(safe_link(link))
     if not title:
         return None
     if not link:
