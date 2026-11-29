@@ -1,5 +1,14 @@
 [
   {
+    "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+    "link": "https://pequalnp.com/pnp",
+    "desc": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 41 # Comments: 25",
+    "date": "2026-11-29",
+    "source": "Hacker News",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
     "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
     "link": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
     "desc": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 31 # Comments: 23",
@@ -64,7 +73,7 @@
   },
   {
     "title": "MCP: «USB‑порт» для ИИ‑агентов и почему его нужно охранять",
-    "link": "https://habr.com/ru/companies/itglobalcom/articles/1108366/?utm_campaign=1108366&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/companies/itglobalcom/articles/1108366/",
     "desc": "Еще год назад, чтобы подключить ИИ-агента к CRM, почте или базе данных, под каждую систему писали отдельную интеграцию. Теперь для этого есть MCP (Model Context Protocol) — открытый стандарт, через который агент подключается к любому совместимому инструменту. ⚡️ Его часто сравнивают с USB: один р...",
     "date": "2026-11-16",
     "source": "Habr AI",
@@ -73,7 +82,7 @@
   },
   {
     "title": "«Сбер» запустил сертификацию по агентной разработке",
-    "link": "https://habr.com/ru/articles/1108300/?utm_campaign=1108300&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/articles/1108300/",
     "desc": "«Сбер» открыл сертификационную программу по агентной разработке (Agentic Coding), которая оценивает навыки инженеров по управлению ИИ‑агентами. Она стала одной из первых в мире подобных программ, а оператором выступила «Школа 21», сообщили в банке. Читать далее",
     "date": "2026-11-16",
     "source": "Habr AI",
@@ -91,7 +100,7 @@
   },
   {
     "title": "Когда ИИ-агенту нужен MCP, а когда достаточно обычного API",
-    "link": "https://habr.com/ru/companies/runity/articles/1107568/?utm_campaign=1107568&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/companies/runity/articles/1107568/",
     "desc": "Допустим, вы разрабатываете ИИ-агента, который проверяет статусы заказов. Для этого ему нужно обратиться к учетной системе, найти заказ по номеру и вернуть пользователю результат. Можно подключить агента напрямую через API. А можно создать MCP-сервер, который предоставит ту же операцию в виде инс...",
     "date": "2026-11-13",
     "source": "Habr Python",
@@ -145,7 +154,7 @@
   },
   {
     "title": "AI-агент с правами администратора: что уже умеют MCP-серверы в IAM",
-    "link": "https://habr.com/ru/articles/1105324/?utm_campaign=1105324&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/articles/1105324/",
     "desc": "Представьте обычную просьбу: «Создай пользователя, добавь его в группу Engineering и отзови доступ через неделю». Для AI-агента это одно предложение. Для IAM — несколько административных операций, каждая из которых может закончиться инцидентом. Я посмотрел, что поставщики IAM уже предлагают через...",
     "date": "2026-11-09",
     "source": "Habr Open Source",
@@ -226,7 +235,7 @@
   },
   {
     "title": "Между Сциллой и Харибдой: как и зачем мы ограничиваем ИИ‑агентов",
-    "link": "https://habr.com/ru/companies/cloud_ru/articles/1096336/?utm_campaign=1096336&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/companies/cloud_ru/articles/1096336/",
     "desc": "Ситуация: подключаешь ИИ-агента к корпоративной системе с помощью MCP-сервера, и руки чешутся дать ему достаточно прав, чтобы он мог решать задачи без лишних уточнений. Вот только где проходит граница безопасности и как понять, какие права на самом деле требуются агенту? Читать далее",
     "date": "2026-10-21",
     "source": "Habr AI",
@@ -235,7 +244,7 @@
   },
   {
     "title": "Amazon заблокировал ИИ‑агента Meta Muse",
-    "link": "https://habr.com/ru/articles/1096924/?utm_campaign=1096924&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/articles/1096924/",
     "desc": "Персональные ИИ-агенты дошли до покупок без человека, и первым громким конфликтом стал запрет: Amazon заблокировал агента Muse от Meta — подробности на GeekWire . Повод технический, а следствие — маркетинговое: веб-аналитика сайтов больше не понимает, кто к ним пришёл. Читать далее",
     "date": "2026-10-20",
     "source": "Habr AI",
@@ -343,7 +352,7 @@
   },
   {
     "title": "MCP‑сервер 2ГИС: как мы учили LLM не выдумывать адреса",
-    "link": "https://habr.com/ru/companies/2gis/articles/1091952/?utm_campaign=1091952&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/companies/2gis/articles/1091952/",
     "desc": "Мы выпустили MCP-сервер, который даёт ИИ-агентам прямой доступ к геосервисам API-платформы 2ГИС: поиск мест и организаций, прямое и обратное геокодирование, построение маршрутов, изохроны и статические карты — сейчас это 6 инструментов поверх соответствующих API. Что это за сервер и как подключит...",
     "date": "2026-10-09",
     "source": "Habr Python",
@@ -532,7 +541,7 @@
   },
   {
     "title": "От поисковой строки к ИИ-агенту: зачем мы открыли Туту через MCP и что увидели на хакатоне",
-    "link": "https://habr.com/ru/companies/tuturu/articles/1081246/?utm_campaign=1081246&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/companies/tuturu/articles/1081246/",
     "desc": "Представим обычную задачу: хочется куда-нибудь уехать на выходные. Есть бюджет, свободная суббота и воскресенье, желание оказаться у воды и условие вернуться домой до полуночи. В привычном интерфейсе сначала приходится решить, куда ехать. Потом отдельно проверить билеты, посмотреть отели, сравнит...",
     "date": "2026-09-14",
     "source": "Habr API",
@@ -550,7 +559,7 @@
   },
   {
     "title": "Не трогая веса модели: как мы построили исследовательского агента Алисы AI и в разы сократили потребление GPU",
-    "link": "https://habr.com/ru/companies/yandex/articles/1079290/?utm_campaign=1079290&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/companies/yandex/articles/1079290/",
     "desc": "Меня зовут Прохор, я лид команды агента «Исследовать» — это режим глубокого исследования в чате с Алисой AI. Напомню, про что вообще речь, если никогда не пользовались Deep Research: это специальный режим работы, который строит уникальный план решения задачи пользователя, делает сотни поисков по ...",
     "date": "2026-09-14",
     "source": "Habr AI",
@@ -559,7 +568,7 @@
   },
   {
     "title": "Агентное будущее",
-    "link": "https://habr.com/ru/articles/1078900/?utm_campaign=1078900&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/articles/1078900/",
     "desc": "Представьте обычный день через несколько лет. Вы почти перестали пользоваться интернетом напрямую. Ваш персональный ИИ-агент пользуется им за вас. Вы не заходите в интернет-магазин, не открываете мессенджеры, не ищете врача и не переписываетесь со страховой. Сервисы никуда не исчезли — просто для...",
     "date": "2026-09-13",
     "source": "Habr AI",
@@ -568,7 +577,7 @@
   },
   {
     "title": "Атаки на агентные системы и защита данных",
-    "link": "https://habr.com/ru/companies/otus/articles/1072670/?utm_campaign=1072670&utm_source=habrahabr&utm_medium=rss",
+    "link": "https://habr.com/ru/companies/otus/articles/1072670/",
     "desc": "ИИ‑агенты получают доступ к данным и инструментам, но вместе с автономностью появляются новые риски. Разбираем, как работают атаки на агентные системы — от промпт‑инъекций до отравления данных — и какие подходы помогают защитить ИИ‑системы. Разобрать угрозы",
     "date": "2026-09-09",
     "source": "Habr ML",
