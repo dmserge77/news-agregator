@@ -1,8 +1,8 @@
 [
   {
-    "title": "Physics Breakthrough Simulator",
-    "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-    "desc": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 40 # Comments: 3",
+    "title": "Connect to a livestream and make a robot toss balls",
+    "link": "https://balltoss.comma.ai/",
+    "desc": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 14 # Comments: 2",
     "date": "2026-11-28",
     "source": "Hacker News",
     "cat": "misc",
@@ -10,9 +10,19 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "AI Isn't That Dangerous",
-    "link": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-    "desc": "Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous Comments URL: https://news.ycombinator.com/item?id=50678186 Points: 39 # Comments: 33",
+    "title": "Language Modeling Is Compression [pdf]",
+    "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+    "desc": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 56 # Comments: 11",
+    "date": "2026-11-28",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Physics Breakthrough Simulator",
+    "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "desc": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 147 # Comments: 58",
     "date": "2026-11-28",
     "source": "Hacker News",
     "cat": "misc",
@@ -40,9 +50,9 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-    "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-    "desc": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 97 # Comments: 78",
+    "title": "AI Isn't That Dangerous",
+    "link": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+    "desc": "Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous Comments URL: https://news.ycombinator.com/item?id=50678186 Points: 39 # Comments: 33",
     "date": "2026-11-28",
     "source": "Hacker News",
     "cat": "misc",
@@ -50,10 +60,10 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "link": "https://bouncemarket.minhanhday.com/",
-    "desc": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exac...",
-    "date": "2026-11-27",
+    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+    "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+    "desc": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 97 # Comments: 78",
+    "date": "2026-11-28",
     "source": "Hacker News",
     "cat": "misc",
     "lang": "en",
@@ -95,6 +105,16 @@
     "desc": "",
     "date": "2026-11-27",
     "source": "UX Collective",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+    "link": "https://bouncemarket.minhanhday.com/",
+    "desc": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exac...",
+    "date": "2026-11-27",
+    "source": "Hacker News",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -17557,56 +17577,6 @@
     "source": "Habr NLP",
     "cat": "misc",
     "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Set per-user budgets on AI Gateway",
-    "link": "https://vercel.com/changelog/set-per-user-budgets-on-ai-gateway",
-    "desc": "",
-    "date": "2026-08-31",
-    "source": "Vercel",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "How our agents build on-brand pages with design.md",
-    "link": "https://vercel.com/blog/how-our-agents-build-on-brand-pages-with-design-md",
-    "desc": "",
-    "date": "2026-08-31",
-    "source": "Vercel",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Vercel Sandbox now calculates snapshot storage costs daily",
-    "link": "https://vercel.com/changelog/vercel-sandbox-now-calculates-snapshot-storage-costs-daily",
-    "desc": "",
-    "date": "2026-08-31",
-    "source": "Vercel",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "The Many Faces Of September (2026 Wallpapers Edition)",
-    "link": "https://smashingmagazine.com/2026/08/desktop-wallpaper-calendars-september-2026/",
-    "desc": "Could there be a better way to welcome the new month than with a new collection of desktop wallpapers? Whether you’re holding tightly onto summer or eagerly awaiting autumn, we’ve got some eye-catching designs to make your September just a bit more colorful. Enjoy!",
-    "date": "2026-08-31",
-    "source": "Smashing Magazine",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "ERA Residence",
-    "link": "https://www.awwwards.com/sites/era-residence",
-    "desc": "Contemporary Mediterranean Boutique residences on the New Golden Mile combining architecture, natural materials and resort-style living near Marbella and Estepona.",
-    "date": "2026-08-31",
-    "source": "Awwwards",
-    "cat": "misc",
-    "lang": "en",
     "misc_type": "unfiltered"
   }
 ]

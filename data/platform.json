@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
+    "link": "https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss",
+    "desc": "Практически все сегодня понимают как AI-модели обрабатывают информацию, генерируют ответы и взаимодействуют с приложениями через API. Однако возможности AI становятся гораздо интереснее, когда модели могут использовать внешние инструменты, получать данные из других систем и выполнять реальные дей...",
+    "date": "2026-11-28",
+    "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
     "title": "GigaChat научили одновременно анализировать видео, аудио, изображения и текст — их можно объединять в одном запросе",
     "link": "https://rb.ru/news/gigachat-nauchili-odnovremenno-analizirovat-video-audio-izobrazheniya-i-tekst-fajly-mozhno-obedinyat-v-odnom-zaprose/",
     "desc": "В GigaChat появилась мультимодальная модель Omni, способная одновременно анализировать текст, изображения, аудио и видео, сообщили Russian Business в пресс-служба Сбера. Пользователи могут прикреплять к одному запросу несколько файлов разных форматов и сопоставлять их содержание. Разработчикам мо...",
@@ -18,15 +27,6 @@
     "lang": "ru"
   },
   {
-    "title": "AI made self-hosting fun again",
-    "link": "https://janlukas.blog/posts/ai-self-hosting",
-    "desc": "Comments",
-    "date": "2026-11-26",
-    "source": "Lobsters",
-    "cat": "platform",
-    "lang": "en"
-  },
-  {
     "title": "Сбер выпустил модели GigaChat 4 с открытыми весами и API",
     "link": "https://tproger.ru/news/sber-vypustil-modeli-gigachat-4-s-otkrytymi-vesami-i-api",
     "desc": "GigaChat 4 708B вышла под MIT, по замерам Сбера она решает 80,89% SWE-bench Verified; обе модели доступны в API AI Studio с лимитом 25 запросов в минуту. — Читать дальше « Сбер выпустил модели GigaChat 4 с открытыми весами и API »",
@@ -34,6 +34,15 @@
     "source": "Tproger",
     "cat": "platform",
     "lang": "ru"
+  },
+  {
+    "title": "AI made self-hosting fun again",
+    "link": "https://janlukas.blog/posts/ai-self-hosting",
+    "desc": "Comments",
+    "date": "2026-11-26",
+    "source": "Lobsters",
+    "cat": "platform",
+    "lang": "en"
   },
   {
     "title": "Вышел ProcessForge 1.3.0",
@@ -1744,14 +1753,5 @@
     "source": "Habr API",
     "cat": "platform",
     "lang": "ru"
-  },
-  {
-    "title": "fx is now available in the AI SDK harness layer",
-    "link": "https://vercel.com/changelog/fx-ai-sdk-harness-adapter",
-    "desc": "",
-    "date": "2026-08-31",
-    "source": "Vercel",
-    "cat": "platform",
-    "lang": "en"
   }
 ]
