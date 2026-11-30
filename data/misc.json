@@ -1,8 +1,8 @@
 [
   {
-    "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-    "link": "https://arxiv.org/abs/2611.33896",
-    "desc": "Article URL: https://arxiv.org/abs/2611.33896 Comments URL: https://news.ycombinator.com/item?id=50694426 Points: 33 # Comments: 3",
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "desc": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 195 # Comments: 132",
     "date": "2026-11-30",
     "source": "Hacker News",
     "cat": "misc",
@@ -10,9 +10,19 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-    "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-    "desc": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 74 # Comments: 30",
+    "title": "Скилл для распознавания математических формул, или Послушай умного человека и сделай наоборот",
+    "link": "https://habr.com/ru/articles/1113858/",
+    "desc": "Здравствуй, Хабр! Сегодня я расскажу тебе о том, как я учил агента работать с научной публикацией и что из этого в итоге получилось. В принципе, сама по себе научная публикация ничего особенного для современного агента не представляет - он таких публикаций скушал много миллионов, когда его модель...",
+    "date": "2026-11-30",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+    "link": "https://arxiv.org/abs/2611.33896",
+    "desc": "Article URL: https://arxiv.org/abs/2611.33896 Comments URL: https://news.ycombinator.com/item?id=50694426 Points: 33 # Comments: 3",
     "date": "2026-11-30",
     "source": "Hacker News",
     "cat": "misc",
@@ -65,6 +75,36 @@
     "desc": "По соцсетям разлетелся скрин с блокировкой всего Google-аккаунта и паническим советом срочно удалять T3 Code и консольный клиент agy. Когда я вчитался в текст плашки и проверил ветки на форуме Google, выяснилось, что в одной страшилке смешали два совершенно разных бана. Разобрал, за что Google, A...",
     "date": "2026-11-29",
     "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Почта Китая задействовала 45 человекоподобных роботов Robotera в одном из своих крупных логистических центров",
+    "link": "https://habr.com/ru/articles/1113686/",
+    "desc": "В апреле текущего года государственная почта Китая China Post развернула 45 человекоподобных роботов компании Robotera в крупном логистическом центре в городе Ханчжоу. Этот пилотный проект стал частью масштабной программы тестирования China Post для оценки возможностей роботов на искусственном ин...",
+    "date": "2026-11-29",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Медные контакты в микрочипах предложили заменить фосфидом ниобия",
+    "link": "https://hi-tech.mail.ru/news/161931-mednye-kontakty-v-mikrochipah-predlozhili-zamenit-fosfidom-niobiya/",
+    "desc": "Медь подвела там, где ее считали незаменимой. Ученые нашли материал, который становится эффективнее по мере уменьшения толщины проводов. Компьютерные чипы могут стать экономичнее благодаря материалу, который ведет себя вопреки привычной логике. Исследователи из США выяснили, что сверхтонкие прово...",
+    "date": "2026-11-29",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Что происходит с интернетом в Санкт-Петербурге сегодня, 29 ноября",
+    "link": "https://hi-tech.mail.ru/news/145517-chto-segodnya-s-internetom-v-spb/",
+    "desc": "29 ноября в Санкт-Петербурге и Ленинградской области наблюдаются проблемы с мобильным интернетом. Разобрались в причинах и выяснили, в каких районах города сеть работает хуже всего. Какие сервисы сейчас не работают в Санкт-Петербурге и Ленинградской области По данным системы мониторинга detector4...",
+    "date": "2026-11-29",
+    "source": "Hi-Tech Mail",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -170,14 +210,24 @@
     "misc_type": "unfiltered"
   },
   {
-    "title": "AI-агент внутри дашборда Superset",
-    "link": "https://habr.com/ru/articles/1112936/",
-    "desc": "Заходишь утром посмотреть красивые графики, а выручка выросла на несколько десятков процентов. Хочется сразу узнать, что же такого интересного случилось. Аналитик, скорее всего, пойдёт в SQL или начнёт дрилить, бизнес-пользователь — спрашивать аналитика в чате. Для таких вопросов уже есть text to...",
-    "date": "2026-11-27",
-    "source": "Habr Open Source",
+    "title": "Голосование за лучшие защищенные умные часы 2026 года: выбирают читатели Hi-Tech Mail",
+    "link": "https://hi-tech.mail.ru/news/159096-best-gadget-2026-luchshie-zashchishchennye-umnye-chasy/",
+    "desc": "На сайте Hi-Tech Mail стартовало голосование в рамках ежегодной премии «Лучший гаджет 2026». Читатели голосуют за лучшие устройства среди более чем 200 номинантов. Редакция Hi-Tech Mail отобрала 4 отличившихся защищенных умных часов, среди которых пользователи выбирают главную модель. Apple Watch...",
+    "date": "2026-11-28",
+    "source": "Hi-Tech Mail",
     "cat": "misc",
     "lang": "ru",
-    "misc_type": "raznoe"
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "В России утвердили правила техсбора на электронику",
+    "link": "https://hi-tech.mail.ru/news/161920-v-rossii-utverdili-pravila-tehsbora-na-elektroniku/",
+    "desc": "Правила установило правительство страны. С 1 декабря 2026 года компании в России начнут платить технологический сбор за ноутбуки, смартфоны и телефонные аппараты. На первом этапе он охватит эти категории электроники, для которых уже действует обязательная маркировка. Постановление правительства у...",
+    "date": "2026-11-28",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
   },
   {
     "title": "Сбер выпустил GigaAM-v4: на русском она ошибается реже v3 и Whisper",
@@ -197,6 +247,16 @@
     "source": "UX Collective",
     "cat": "misc",
     "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "AI-агент внутри дашборда Superset",
+    "link": "https://habr.com/ru/articles/1112936/",
+    "desc": "Заходишь утром посмотреть красивые графики, а выручка выросла на несколько десятков процентов. Хочется сразу узнать, что же такого интересного случилось. Аналитик, скорее всего, пойдёт в SQL или начнёт дрилить, бизнес-пользователь — спрашивать аналитика в чате. Для таких вопросов уже есть text to...",
+    "date": "2026-11-27",
+    "source": "Habr Open Source",
+    "cat": "misc",
+    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
@@ -353,6 +413,26 @@
     "title": "Samsung готовит две новые функции камеры для Galaxy",
     "link": "https://hi-tech.mail.ru/news/161912-samsung-gotovit-dva-novyh-rezhima-kamery-dlya-galaxy/",
     "desc": "Узнайте больше о новых слухах. Samsung готовит два нововведения для камеры смартфонов Galaxy. Режим Vision сможет описывать то, на что пользователь навел камеру, а функция Auto portrait — автоматически размывать фон в обычном фоторежиме. Упоминания обеих функций в прошивке One UI 9.5 Beta 1 для G...",
+    "date": "2026-11-27",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Память готовится дешеветь: аналитики ждут разворота рынка DRAM в 2028 году",
+    "link": "https://3dnews.ru/1151890",
+    "desc": "В IV квартале 2026 года участники цепочки поставок начали пересматривать свои производственные и торговые планы на 2027–2028 годы, что несколько замедлило темпы закупок DRAM. Осторожный подход вызван рядом факторов: итогами промежуточных выборов в США, возможными изменениями в политике финансиров...",
+    "date": "2026-11-27",
+    "source": "3DNews",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Что будет с мозгом, если есть авокадо каждый день",
+    "link": "https://hi-tech.mail.ru/news/148444-chto-budet-s-mozgom-esli-est-avokado-kazhdyj-den-uchenye-dali-otvet/",
+    "desc": "Авокадо давно считается суперфудом благодаря уникальному сочетанию полезных веществ. По мере старения населения планеты растет число возрастных заболеваний мозга, в частности, болезни Альцгеймера. Наряду с разработкой терапии ученые ищут доступные нелекарственные способы помочь людям сохранить ум...",
     "date": "2026-11-27",
     "source": "Hi-Tech Mail",
     "cat": "misc",
@@ -705,6 +785,16 @@
     "desc": "Масштабный пул‑реквест для файловой системы EXT4, предназначенный для ядра Linux 7.4-rc5, вызвал недовольство Линуса Торвальдса. Он отреагировал постом рассылки с критикой применения ИИ. Читать далее",
     "date": "2026-11-25",
     "source": "Habr Open Source",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Как я заменил Whisper на GigaAM v3 в радиокомпаньоне для ETS2 и ускорил отклик в 20 раз",
+    "link": "https://habr.com/ru/articles/1111962/",
+    "desc": "В радиокомпаньоне «Канал 15» для Euro Truck Simulator 2 локальный faster-whisper на одном процессоре с игрой и стримом задыхался: ответы рации приходили через 12 секунд, а треть фраз улетала в таймауты. Заменил его на русскую модель GigaAM v3 через sherpa-onnx (с фолбэком в whisper по латинице) —...",
+    "date": "2026-11-25",
+    "source": "Habr Python",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
