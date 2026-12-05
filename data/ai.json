@@ -1,17 +1,71 @@
 [
   {
-    "title": "Claude still falls for old jailbreak exploits",
-    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "desc": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 92 # Comments: 36",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "desc": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 92 # Comments: 25",
+    "date": "2026-12-05",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "desc": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 Comments URL: https://news.ycombinator.com/item?id=50769076 Points: 85 # Comments: 16",
+    "date": "2026-12-05",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "link": "https://echo.ls/dots-cwc/",
+    "desc": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 274 # Comments: 118",
+    "date": "2026-12-05",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "OpenAI заявила об опровержении гладкой гипотезы Пуанкаре в размерности 4",
+    "link": "https://tproger.ru/news/openai-zayavila-ob-oproverzhenii-gladkoj-gipotezy-puankare-v-razme",
+    "desc": "4 декабря 2026 года в репозитории openai/math появился препринт с заголовком «Exotic four-spheres detected by Khovanov homology». Авторы заявляют об опровержении гладкой четырёхмерной гипотезы Пуанкаре. Авторы строят четырёхмерные сферы, которые топологически неотличимы от обычной, но имеют другу...",
+    "date": "2026-12-05",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "desc": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 100 # Comments: 16",
     "date": "2026-12-04",
     "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
   },
   {
-    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-    "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-    "desc": "Article URL: https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off Comments URL: https://news.ycombinator.com/item?id=50760716 Points: 193 # Comments: 113",
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "link": "https://github.com/needlestack/lest-c64",
+    "desc": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 109 # Comments: 41",
+    "date": "2026-12-04",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Measuring model capabilities for pacing the frontier",
+    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "desc": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 152 # Comments: 72",
+    "date": "2026-12-04",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Claude still falls for old jailbreak exploits",
+    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "desc": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 324 # Comments: 184",
     "date": "2026-12-04",
     "source": "Hacker News",
     "cat": "ai",
@@ -27,9 +81,36 @@
     "lang": "en"
   },
   {
+    "title": "Как проверить сайт для нейросетей: что исправлять по правилам OpenAI, Google и Яндекса",
+    "link": "https://habr.com/ru/articles/1116154/",
+    "desc": "Я собрал порядок технической проверки сайта по документации OpenAI, Google и Яндекса: от разрешений для роботов до основного адреса страницы. Начинать стоит с того, что получает робот. Если вместо карточки товара ему приходит страница проверки, редактура описания товара проблему не решит. Если оп...",
+    "date": "2026-12-04",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "В начале был промпт…",
+    "link": "https://habr.com/ru/articles/1116152/",
+    "desc": "Каждая заповедь написана кровью. Иногда — токенами. С ИИ мы пишем код уже пару лет. Около девяти месяцев назад начали складывать накопленный опыт в отдельный свод правил. Это несколько автобиографический рассказ о том, как постепенно возникла наша Агентская Библия. Диалоги здесь вымышлены. Время ...",
+    "date": "2026-12-04",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Как ИИ‑агенты хоронят приватность",
     "link": "https://habr.com/ru/companies/bothub/articles/1116060/",
     "desc": "В работе AI Agents Enable Mass Profiling исследователи показали, что ИИ способен собирать подробные досье на уровне детективов, но в 18 раз дешевле — примерно за $100. В среднем один такой отчёт содержал около 12 800 слов и 12 фотографий. Читать далее",
+    "date": "2026-12-04",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Скачать локальный ИИ: Ollama, LM Studio, Jan или llama.cpp. Что выбрать компании в 2027 году для внедрения ИИ",
+    "link": "https://habr.com/ru/companies/speshu_ai/articles/1116074/",
+    "desc": "Чтобы скачать локальный ИИ и запустить модель на своём железе, в конце 2026 года хватает одного из четырёх инструментов. Нужен API за пять минут — берите Ollama. Нужен графический интерфейс и выбор моделей мышкой — LM Studio. Важны приватность и прозрачная лицензия Apache 2.0 — Jan. Нужны скорост...",
     "date": "2026-12-04",
     "source": "Habr AI",
     "cat": "ai",
@@ -180,24 +261,6 @@
     "lang": "ru"
   },
   {
-    "title": "Вышла Qwen 4–35B‑A3B: 1 млн. токенов контекста, открытые веса и новая архитектура",
-    "link": "https://habr.com/ru/articles/1115760/",
-    "desc": "4 декабря 2026 года команда Qwen представила Qwen4-35B-A3B — первую модель нового поколения с открытыми весами, лицензией Apache 2.0, нативной мультимодальностью и контекстным окном более миллиона токенов. Читать далее",
-    "date": "2026-12-04",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Antigravity работает без Google-аккаунта: в документации это есть, в комментариях об этом ни слова",
-    "link": "https://habr.com/ru/articles/1115338/",
-    "desc": "Под недавней статьёй про переезд с Claude Code на Antigravity в комментариях раз за разом всплывает одно и то же: нужен VPN, зарубежный регион аккаунта, а Google ещё и откатывает его обратно. При этом в официальной документации есть раздел, как вообще обойтись без аккаунта — через CLI со своим кл...",
-    "date": "2026-12-04",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Как я привёл ботов нейросетей на свой сайт",
     "link": "https://habr.com/ru/articles/1116014/",
     "desc": "Хочу рассказать, как я у себя на сайте сделал так, чтобы боты нейросетей туда ходили. Не гугл с яндексом, к ним уже все привыкли. А новые вроде GPTBot, ClaudeBot, PerplexityBot. Все чаще в интернете говорят, что нейросети заменят привычную выдачу, ну и я подготовился заранее. На сервисе у себя, п...",
@@ -212,6 +275,60 @@
     "desc": "1 декабря независимый разработчик под ником “sti2” представил MyDGX — веб-панель для работы с локальным ИИ на NVIDIA DGX Spark. Модель обрабатывает запросы на самой станции, а через браузер пользователь выбирает, какую модель запустить и сколько памяти отвести под контекст. Ещё до запуска MyDGX о...",
     "date": "2026-12-04",
     "source": "Habr ML",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Вышла Qwen 4–35B‑A3B: 1 млн. токенов контекста, открытые веса и новая архитектура",
+    "link": "https://habr.com/ru/articles/1115760/",
+    "desc": "4 декабря 2026 года команда Qwen представила Qwen4-35B-A3B — первую модель нового поколения с открытыми весами, лицензией Apache 2.0, нативной мультимодальностью и контекстным окном более миллиона токенов. Читать далее",
+    "date": "2026-12-04",
+    "source": "Habr ML",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Как я поставил Claude Code на расписание и не сломал main",
+    "link": "https://habr.com/ru/articles/1116162/",
+    "desc": "Claude Code хорошо справляется с одной задачей в одном терминале, пока я сижу рядом. Неудобно становится, когда задач несколько, часть из них должна идти по расписанию, а результат я хочу смотреть утром, а не следить за каждым шагом. Ещё неприятнее, когда агент без присмотра правит ту же папку, в...",
+    "date": "2026-12-04",
+    "source": "Habr Python",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Вышел SGLang 1.0 с роутером на Rust и строгой проверкой настроек",
+    "link": "https://tproger.ru/news/vywel-sglang-1-0-s-routerom-na-rust-i-strogoj-proverkoj-nastroek",
+    "desc": "Команда SGLang выпустила версию 1.0 своего движка для инференса больших языковых моделей. Это первая мажорная версия после линейки 0.5: в релиз вошли 1835 пул-реквестов от 418 контрибьюторов. Роутер sgl-router 0.1.0 на Rust заменил старый sgl-model-gateway, а экспериментальный Rust-сервер покрыва...",
+    "date": "2026-12-04",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "ИИ-агент сравнялся с детективами в сборе досье: $16 против $284",
+    "link": "https://tproger.ru/news/ii-agent-sravnyalsya-s-detektivami-v-sbore-dose-16-protiv-284",
+    "desc": "ИИ-агент в тесте собрал сведения о людях по открытым данным с тем же результатом, что и частные детективы, но почти в 18 раз дешевле. Об этом говорит исследование «AI Agents Enable Mass Profiling», которое пересказали в блоге компании BotHub на Хабре. Детективы правильно ответили примерно на 55% ...",
+    "date": "2026-12-04",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "OpenAI отстала от плана по выручке почти на 20%, техноакции пошли вниз",
+    "link": "https://tproger.ru/news/openai-otstala-ot-plana-po-vyruchke-pochti-na-20-tehnoakcii-powl",
+    "desc": "OpenAI закончила ноябрь с годовой выручкой $50 млрд, и эта цифра не менялась два месяца подряд. Внутренний прогноз компании на IV квартал был выше почти на пятую часть, сообщает The Guardian со ссылкой на Wall Street Journal. Главной причиной газета называет слабый дебют GPT-6.2. Новость ударила ...",
+    "date": "2026-12-04",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Anthropic показала кривую loss и возразила против лимита только по нему",
+    "link": "https://tproger.ru/news/anthropic-pokazala-krivuyu-loss-i-vozrazila-protiv-limita-tolko",
+    "desc": "Джаред Каплан сравнил ошибку предобучения и индекс возможностей AECI и объяснил, почему лимит только по loss может сместить разработку в сторону RL. — Читать дальше « Anthropic показала кривую loss и возразила против лимита только по нему »",
+    "date": "2026-12-04",
+    "source": "Tproger",
     "cat": "ai",
     "lang": "ru"
   },
@@ -288,6 +405,15 @@
     "lang": "ru"
   },
   {
+    "title": "Как оплатить Solvely из России в 2026 году: покупка подписки Solvely AI",
+    "link": "https://vc.ru/za_granitsey/3299534-kak-oplatit-podpisku-solvely-iz-rossii?from=rss",
+    "desc": "Как оплатить Solvely из России в 2026 году и оформить платную подписку на нейросеть для учёбы? Solvely AI помогает решать задачи по математике, физике, химии и другим предметам, объясняет решения по шагам, создаёт конспекты, карточки для запоминания и материалы для подготовки к экзаменам. Для опл...",
+    "date": "2026-12-04",
+    "source": "vc.ru",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "DeepSeek провела красную черту для своей самой сильной модели: скачать её теперь можно не всегда",
     "link": "https://vc.ru/ai/3297452-deepseek-ogranichila-dostup-k-svoey-silneyshoy-modeli-ii?from=rss",
     "desc": "Компания обнародовала новую политику по управлению системными рисками искусственного интеллекта",
@@ -336,6 +462,33 @@
     "title": "OpenAI в этом году сожжет $45 млрд ради ИИ — на 80 % больше, чем планировалось",
     "link": "https://3dnews.ru/1152135",
     "desc": "У OpenAI возникли проблемы с ростом бизнеса. Выручка компании оказалась почти на 20 % ниже собственных ожиданий на четвёртый квартал, а новая модель GPT-6.2 не вызвала интереса, на который рассчитывало руководство. Одновременно компании становится сложнее привлекать деньги инвесторов: те всё вним...",
+    "date": "2026-12-04",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "ИИ Google решил геометрическую задачу, над которой математики бились 69 лет — это упростит работу с 3D в виртуальном и реальном мирах",
+    "link": "https://3dnews.ru/1152223",
+    "desc": "Искусственный интеллект Google Gemini 4 Carbon с помощью группы исследователей компании обосновал математическое утверждение, выдвинутое почти 70 лет назад. Это задача из области комбинаторной геометрии, которая относится к оперированию объёмными объектами или частный случай гипотезы Хадвигера. И...",
+    "date": "2026-12-04",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "ИИ захватывает соцсети: в каждой пятой публикации обнаружены признаки работы нейросетей",
+    "link": "https://3dnews.ru/1152221",
+    "desc": "Компания GPTZero обнаружила признаки работы искусственного интеллекта в 18 % публикаций, проверенных с июля по октябрь 2026 года в пяти социальных сетях. Всего исследователи проанализировали 43 млн уникальных публикаций и отзывов на девяти интернет-площадках, причем наибольшая доля предположитель...",
+    "date": "2026-12-04",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Биткоин рухнул ниже $50 тыс. — инвесторов сильно напугало то, что ИИ когда-то может взломать шифрование криптовалюты",
+    "link": "https://3dnews.ru/1152220",
+    "desc": "Стоимость биткоина в пятницу впервые за два года опустилась ниже отметки в $50 тыс. Инвесторы опасаются, что искусственный интеллект однажды сможет взломать его систему шифрования, пишет CNBC. По данным CoinMetrics, в пятницу крупнейшая в мире криптовалюта торговалась примерно на 5 % ниже — по це...",
     "date": "2026-12-04",
     "source": "3DNews",
     "cat": "ai",
@@ -419,6 +572,24 @@
     "desc": "Что происходит с культурой, когда она переходит в цифровую среду, как технологии помогают передавать культурный код новым поколениям и где остается роль человека, — об этом в студии проекта «Слово эксперту» рассказал директор по работе с органами государственной власти бизнес-группы «Поиск и Рекл...",
     "date": "2026-12-04",
     "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "desc": "Article URL: https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off Comments URL: https://news.ycombinator.com/item?id=50760716 Points: 193 # Comments: 113",
+    "date": "2026-12-04",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Antigravity работает без Google-аккаунта: в документации это есть, в комментариях об этом ни слова",
+    "link": "https://habr.com/ru/articles/1115338/",
+    "desc": "Под недавней статьёй про переезд с Claude Code на Antigravity в комментариях раз за разом всплывает одно и то же: нужен VPN, зарубежный регион аккаунта, а Google ещё и откатывает его обратно. При этом в официальной документации есть раздел, как вообще обойтись без аккаунта — через CLI со своим кл...",
+    "date": "2026-12-04",
+    "source": "Habr AI",
     "cat": "ai",
     "lang": "ru"
   },
@@ -927,15 +1098,6 @@
     "lang": "ru"
   },
   {
-    "title": "Как сжать LLM в 2 раза на обычном CPU за 40 секунд и обойти Unsloth в трендах Hugging Face и стать ТОП-1 🤗 в мире",
-    "link": "https://vc.ru/future/3296660-szhatie-llm-na-cpu-bez-gpu?from=rss",
-    "desc": "Обычно для экстремального квантования нейросетей без потери логики нужны мощные GPU-кластеры, калибровочные датасеты на гигабайты и часы дообучения. Но что, если заменить стандартную евклидову метрику (L₂) на геометрию L₁-медиан, добавить ортогональные повороты H₈ и формально доказать границы оши...",
-    "date": "2026-12-03",
-    "source": "vc.ru",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "В Китае вышла гигантская ИИ-модель MiniMax M4, которая обходится без Nvidia и умеет создавать игры",
     "link": "https://3dnews.ru/1152156",
     "desc": "Китайская компания MiniMax представила новую ИИ-модель M4 с 2,74 трлн параметров, рассчитанную на работу с различными ускорителями вычислений, включая Huawei Ascend 950DT. Разработчик утверждает, что благодаря новой архитектуре модель способна работать на китайском оборудовании эффективнее ряда м...",
@@ -990,11 +1152,11 @@
     "lang": "ru"
   },
   {
-    "title": "Китайские разработчики потеснили США и Южную Корею на главной полупроводниковой конференции",
-    "link": "https://3dnews.ru/1152152",
-    "desc": "На международной конференции ISSCC 2027, которая пройдёт 14–18 февраля в Сан-Франциско, китайские компании представят рекордное число докладов по разработкам в сфере полупроводников. Если год назад китайские компании сделали 96 докладов, то в новом году от них принято 124 работы — это 45,3 % из 2...",
+    "title": "Как сжать LLM в 2 раза на обычном CPU за 40 секунд и обойти Unsloth в трендах Hugging Face и стать ТОП-1 🤗 в мире",
+    "link": "https://vc.ru/future/3296660-szhatie-llm-na-cpu-bez-gpu?from=rss",
+    "desc": "Обычно для экстремального квантования нейросетей без потери логики нужны мощные GPU-кластеры, калибровочные датасеты на гигабайты и часы дообучения. Но что, если заменить стандартную евклидову метрику (L₂) на геометрию L₁-медиан, добавить ортогональные повороты H₈ и формально доказать границы оши...",
     "date": "2026-12-03",
-    "source": "3DNews",
+    "source": "vc.ru",
     "cat": "ai",
     "lang": "ru"
   },
@@ -1269,24 +1431,6 @@
     "lang": "ru"
   },
   {
-    "title": "[Перевод] Диффузионные языковые модели и правда так быстры, как обещают?",
-    "link": "https://habr.com/ru/companies/otus/articles/1108550/",
-    "desc": "Разработчики диффузионной языковой модели Mercury 3 обещают ускорение генерации в 4–8 раз по сравнению с конкурентами. Звучит впечатляюще, но после 48 тысяч вызовов API выяснилось, что высокая скорость генерации далеко не всегда означает быстрое решение задачи. В статье разбираемся, где диффузион...",
-    "date": "2026-12-02",
-    "source": "Habr ML",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Критика вокруг GPT-6.2, доказательство гипотезы Римана, 11 дней без Дженсена Хуанга: главные события в ИИ за ноябрь",
-    "link": "https://habr.com/ru/companies/magnus-tech/articles/1115012/",
-    "desc": "Очередной месяц подошел к концу, а значит, пришло время для нового выпуска ИИ-дайджеста. Как обычно, за это время успело накопиться всякое, и пришлось хорошенько покопаться в материалах, чтобы выбрать из сотни закладок то, на что не жалко потратить ваше время. Рассказываю, что собрала. По части р...",
-    "date": "2026-12-02",
-    "source": "Habr ML",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Готовим «ИИшницу» из VIP9000 на кристалле Allwinner A733",
     "link": "https://habr.com/ru/articles/1113644/",
     "desc": "Разбирать бумажные фотографии вручную, когда их не более сотни, — вполне уютное и милое занятие, особенно в компании родителей «в возрасте». Они и прокомментируют, и расскажут, кто чья тётя, и вспомнят, какой ты был смешной в детстве, и обязательно вздохнут: «Ах, какие мы были молодые, красивые!»...",
@@ -1323,24 +1467,6 @@
     "lang": "ru"
   },
   {
-    "title": "OpenHarn: пересадить OpenCode в интерфейс DeepSeek Harness",
-    "link": "https://habr.com/ru/articles/1115004/",
-    "desc": "Я привык к OpenCode, но не привык к терминалу. Каждый раз заново набирать контекст после перезапуска, читать tool-calls стенограммой, жать Ctrl+C вместо Stop — можно, но зачем. При этом сам движок меня полностью устраивал: агентский цикл, инструменты, бесплатный пул моделей. Один npm-пакет, на ко...",
-    "date": "2026-12-02",
-    "source": "Habr Open Source",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "На ноутбуках Nvidia RTX Spark можно запускать Ubuntu Linux в «нативном» режиме",
-    "link": "https://habr.com/ru/articles/1114976/",
-    "desc": "Компания Canonical выпустила экспериментальный образ Ubuntu 26.04 для ноутбуков серии Nvidia RTX Spark в качестве альтернативы Windows 11. Поддерживаются восемь моделей от таких производителей, как Asus, Dell, HP, Lenovo и MSI. Читать далее",
-    "date": "2026-12-02",
-    "source": "Habr Open Source",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "0 вхождений custom-theme в ядре против 9 в плагине: что посчитал греп",
     "link": "https://habr.com/ru/articles/1114794/",
     "desc": "В прошлой статье я написал, что литерала custom-theme в поставке Claude Code 2.1.332 нет: побайтовый поиск по 402 МБ дал ноль. Счётчик был прав, ошибся вывод. Искал я только в ядре, а команду /custom-theme даёт плагин theme-examples : в 3 его файлах из 43 литерал встречается 9 раз. Разбираю, что ...",
@@ -1368,24 +1494,6 @@
     "lang": "ru"
   },
   {
-    "title": "Ai2 выпустил DR Tulu 2 — исследовательского агента на 4 млрд параметров",
-    "link": "https://tproger.ru/news/ai2-vypustil-dr-tulu-2-issledovatelskogo-agenta-na-4-mlrd-par",
-    "desc": "1 декабря 2026 года Allen Institute for AI (Ai2) выпустил DR Tulu 2, открытого агента для глубоких исследований. Модель DR-Tulu2-4B содержит 4 млрд параметров, но в двух из четырёх исследовательских бенчмарков опередила Qwen3.5-397B, а в двух других уступила ей 2,2 и 3,1 процентного пункта. Веса ...",
-    "date": "2026-12-02",
-    "source": "Tproger",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Ai2 выпустила MolmoWeb 2 — веб-агентов с открытыми весами и данными",
-    "link": "https://tproger.ru/news/ai2-vypustila-molmoweb-2-veb-agentov-s-otkrytymi-vesami-i-dann",
-    "desc": "Институт Ai2 представил MolmoWeb 2 — семейство визуальных веб-агентов, которые выполняют длинные задачи в браузере. Вышли модели трёх размеров — от 4B до 27B, и вместе с весами авторы открыли обучающие данные, пайплайн генерации данных, код обучения и инструменты оценки. Старшая модель на 27B, по...",
-    "date": "2026-12-02",
-    "source": "Tproger",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "OpenAI открыла доступ к автономным ИИ-агентам Dots в подписке ChatGPT Plus за $20/мес",
     "link": "https://thecode.media/openai-otkryla-dostup-k-dots-v-podpiske-chatgpt-plus-za-20mes/",
     "desc": "Это мы пробуем Сообщение OpenAI открыла доступ к автономным ИИ-агентам Dots в подписке ChatGPT Plus за $20/мес появились сначала на Журнал «Код» программирование без снобизма .",
@@ -1400,6 +1508,60 @@
     "desc": "Переговоры ИИ не особо любит вести Сообщение GPT-5.6 выстрелил в мешавшего доставке человека в испытании с виртуальным роботом появились сначала на Журнал «Код» программирование без снобизма .",
     "date": "2026-12-02",
     "source": "The Code",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "[Перевод] Диффузионные языковые модели и правда так быстры, как обещают?",
+    "link": "https://habr.com/ru/companies/otus/articles/1108550/",
+    "desc": "Разработчики диффузионной языковой модели Mercury 3 обещают ускорение генерации в 4–8 раз по сравнению с конкурентами. Звучит впечатляюще, но после 48 тысяч вызовов API выяснилось, что высокая скорость генерации далеко не всегда означает быстрое решение задачи. В статье разбираемся, где диффузион...",
+    "date": "2026-12-02",
+    "source": "Habr ML",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Критика вокруг GPT-6.2, доказательство гипотезы Римана, 11 дней без Дженсена Хуанга: главные события в ИИ за ноябрь",
+    "link": "https://habr.com/ru/companies/magnus-tech/articles/1115012/",
+    "desc": "Очередной месяц подошел к концу, а значит, пришло время для нового выпуска ИИ-дайджеста. Как обычно, за это время успело накопиться всякое, и пришлось хорошенько покопаться в материалах, чтобы выбрать из сотни закладок то, на что не жалко потратить ваше время. Рассказываю, что собрала. По части р...",
+    "date": "2026-12-02",
+    "source": "Habr ML",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "OpenHarn: пересадить OpenCode в интерфейс DeepSeek Harness",
+    "link": "https://habr.com/ru/articles/1115004/",
+    "desc": "Я привык к OpenCode, но не привык к терминалу. Каждый раз заново набирать контекст после перезапуска, читать tool-calls стенограммой, жать Ctrl+C вместо Stop — можно, но зачем. При этом сам движок меня полностью устраивал: агентский цикл, инструменты, бесплатный пул моделей. Один npm-пакет, на ко...",
+    "date": "2026-12-02",
+    "source": "Habr Open Source",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "На ноутбуках Nvidia RTX Spark можно запускать Ubuntu Linux в «нативном» режиме",
+    "link": "https://habr.com/ru/articles/1114976/",
+    "desc": "Компания Canonical выпустила экспериментальный образ Ubuntu 26.04 для ноутбуков серии Nvidia RTX Spark в качестве альтернативы Windows 11. Поддерживаются восемь моделей от таких производителей, как Asus, Dell, HP, Lenovo и MSI. Читать далее",
+    "date": "2026-12-02",
+    "source": "Habr Open Source",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Ai2 выпустил DR Tulu 2 — исследовательского агента на 4 млрд параметров",
+    "link": "https://tproger.ru/news/ai2-vypustil-dr-tulu-2-issledovatelskogo-agenta-na-4-mlrd-par",
+    "desc": "1 декабря 2026 года Allen Institute for AI (Ai2) выпустил DR Tulu 2, открытого агента для глубоких исследований. Модель DR-Tulu2-4B содержит 4 млрд параметров, но в двух из четырёх исследовательских бенчмарков опередила Qwen3.5-397B, а в двух других уступила ей 2,2 и 3,1 процентного пункта. Веса ...",
+    "date": "2026-12-02",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Ai2 выпустила MolmoWeb 2 — веб-агентов с открытыми весами и данными",
+    "link": "https://tproger.ru/news/ai2-vypustila-molmoweb-2-veb-agentov-s-otkrytymi-vesami-i-dann",
+    "desc": "Институт Ai2 представил MolmoWeb 2 — семейство визуальных веб-агентов, которые выполняют длинные задачи в браузере. Вышли модели трёх размеров — от 4B до 27B, и вместе с весами авторы открыли обучающие данные, пайплайн генерации данных, код обучения и инструменты оценки. Старшая модель на 27B, по...",
+    "date": "2026-12-02",
+    "source": "Tproger",
     "cat": "ai",
     "lang": "ru"
   },
@@ -14148,15 +14310,6 @@
     "lang": "en"
   },
   {
-    "title": "Claude Fable 5.2 now available on AI Gateway",
-    "link": "https://vercel.com/changelog/claude-fable-5-2-now-available-on-ai-gateway",
-    "desc": "",
-    "date": "2026-11-09",
-    "source": "Vercel",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
     "title": "Токены дешевеют, а счета за ИИ растут. Экономика LLM на конец 2026 года",
     "link": "https://habr.com/ru/articles/1105166/",
     "desc": "Всем привет! В предыдущих статьях я разбирал локальный инференс: на каком железе запускать большие языковые модели и как подключить их к Claude Code . Локальные модели хороши тем, что за каждый токен платить не нужно. Но в мировой корпоративной практике основная нагрузка приходится на облачные мо...",
@@ -14164,6 +14317,15 @@
     "source": "Habr Облака",
     "cat": "ai",
     "lang": "ru"
+  },
+  {
+    "title": "Claude Fable 5.2 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/claude-fable-5-2-now-available-on-ai-gateway",
+    "desc": "",
+    "date": "2026-11-09",
+    "source": "Vercel",
+    "cat": "ai",
+    "lang": "en"
   },
   {
     "title": "Языковая модель с нуля на одной RTX 4060: dpp-gpt 2.2 Pro (260M), претрейн, SFT и RL",
@@ -42530,24 +42692,6 @@
     "desc": "Хоть в чем-то ИИ похож на человека... Сообщение GPT-6 Astra не справилась с миссией на вертолетике в GTA: Vice City появились сначала на Журнал «Код» программирование без снобизма .",
     "date": "2026-09-07",
     "source": "The Code",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Рынок «лимонов» в мире данных: почему современные исследования теряют контакт с реальностью",
-    "link": "https://habr.com/ru/articles/1079000/",
-    "desc": "Размышления, вдохновленные статьей Марка Хау «Towards ‘augmented sociology’? A practice-oriented framework for using large language model-powered chatbots» (Hau, 2025) Недавно в одном из чатов коллег-исследователей я обратил внимание на обсуждение темы использования синтетических выборок. Будучи ...",
-    "date": "2026-09-06",
-    "source": "Habr Big Data",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "The Seattle Times и Newsday подали в суд на OpenAI и Microsoft",
-    "link": "https://habr.com/ru/news/1078922/",
-    "desc": "Ещё два издательства подали в суд на OpenAI и Microsoft. The Seattle Times и Newsday обвинили компании в обучении моделей искусственного интеллекта на журналистских материалах без разрешения и компенсации. Читать далее",
-    "date": "2026-09-06",
-    "source": "Habr ML Новости",
     "cat": "ai",
     "lang": "ru"
   }
