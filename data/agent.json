@@ -1,5 +1,14 @@
 [
   {
+    "title": "Разбираем, как видит LLM ответ от MCP",
+    "link": "https://habr.com/ru/companies/bothub/articles/1116610/",
+    "desc": "Многие достаточно часто используют MCP — Model Context Protocol. Он уже стал де-факто стандартом, через который LLM-приложения цепляются к внешним данным, API и любым функциям. Но иногда хочется понять, что происходит между моментом, когда вы отправляете запрос ИИ-агенту, и моментом, когда модель...",
+    "date": "2026-12-06",
+    "source": "Habr AI",
+    "cat": "agent",
+    "lang": "ru"
+  },
+  {
     "title": "Crowdsourcing AI Agents to Solve P Equals NP",
     "link": "https://pequalnp.com/pnp",
     "desc": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 41 # Comments: 25",
