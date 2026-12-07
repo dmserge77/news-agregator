@@ -1,10 +1,28 @@
 [
   {
-    "title": "Как Тейлор взломал маркетинг с помощью AI",
-    "link": "https://habr.com/ru/articles/1116326/",
-    "desc": "Тейлор выпустил Laravel на Rust , и все вокруг встали на уши. Кто-то хейтил, кто-то восхищался, кто-то уже начал подумывать о переписывании своего PHP-проекта на Rust, а кто-то, возможно, даже начал переписывать. Следом выпустили Laravel на Go . А теперь самое интересное. 1 декабря Laravel Cloud ...",
-    "date": "2026-12-05",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "link": "https://news.ycombinator.com/item?id=50796504",
+    "desc": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine t...",
+    "date": "2026-12-07",
+    "source": "Hacker News",
+    "cat": "platform",
+    "lang": "en"
+  },
+  {
+    "title": "AI Gateway в эксплуатации: где теряются секунды между чатом и моделью",
+    "link": "https://habr.com/ru/companies/agima/articles/1116118/",
+    "desc": "В корпоративном Mattermost наш бот запускал отдельный процесс агента командой codex exec на каждое сообщение. Даже когда человек просто уточнял предыдущий вопрос, ему приходилось ждать, пока процесс запустится снова. В чате на сайте у нас с самого начала работал постоянный серверный процесс. Мы р...",
+    "date": "2026-12-07",
     "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "DDD Meets Gen AI",
+    "link": "https://vc.ru/dev/3304814-ddd-i-generativnyj-ii-novye-podkhody-k-razrabotke?from=rss",
+    "desc": "Этим постом я хочу открыть цикл, который будет посвящен моим поискам подходящего решения, которое позволит нам переносить доски event storming в какую-то спецификацию, которую мы потом можем использовать для разработки и для gen.ai.",
+    "date": "2026-12-07",
+    "source": "vc.ru",
     "cat": "platform",
     "lang": "ru"
   },
@@ -14,6 +32,15 @@
     "desc": "Разработчик под ником rari🈀 представил промпт для сбора в одну галерею 16 открытых репозиториев для работы с 3D. «Теперь я создаю 3D‑миры из одного фото — и всё благодаря этим 16 репозиториям на GitHub Если вы работаете с 3D с помощью Fable 5.2 или Opus 5.5, этот список — просто просто суперски з...",
     "date": "2026-12-05",
     "source": "Habr ML",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Как Тейлор взломал маркетинг с помощью AI",
+    "link": "https://habr.com/ru/articles/1116326/",
+    "desc": "Тейлор выпустил Laravel на Rust , и все вокруг встали на уши. Кто-то хейтил, кто-то восхищался, кто-то уже начал подумывать о переписывании своего PHP-проекта на Rust, а кто-то, возможно, даже начал переписывать. Следом выпустили Laravel на Go . А теперь самое интересное. 1 декабря Laravel Cloud ...",
+    "date": "2026-12-05",
+    "source": "Habr AI",
     "cat": "platform",
     "lang": "ru"
   },
