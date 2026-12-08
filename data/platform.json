@@ -1,18 +1,9 @@
 [
   {
-    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "link": "https://news.ycombinator.com/item?id=50796504",
-    "desc": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine t...",
-    "date": "2026-12-07",
-    "source": "Hacker News",
-    "cat": "platform",
-    "lang": "en"
-  },
-  {
-    "title": "AI Gateway в эксплуатации: где теряются секунды между чатом и моделью",
-    "link": "https://habr.com/ru/companies/agima/articles/1116118/",
-    "desc": "В корпоративном Mattermost наш бот запускал отдельный процесс агента командой codex exec на каждое сообщение. Даже когда человек просто уточнял предыдущий вопрос, ему приходилось ждать, пока процесс запустится снова. В чате на сайте у нас с самого начала работал постоянный серверный процесс. Мы р...",
-    "date": "2026-12-07",
+    "title": "Когда память агента не влезает в окно: RLM в Hermes на практике",
+    "link": "https://habr.com/ru/articles/1117344/",
+    "desc": "Под прошлой статьёй про память агента мне задали очень правильный вопрос. Как агенту ответить на «Какой проект мы делали полгода назад и на чём закончили?», если в запросе нет ни названия, ни общих сущностей, кроме слова «проект»? Наивный поиск, хоть по словам, хоть по векторам, вывалит модели вс...",
+    "date": "2026-12-08",
     "source": "Habr AI",
     "cat": "platform",
     "lang": "ru"
@@ -27,6 +18,15 @@
     "lang": "ru"
   },
   {
+    "title": "AI Gateway в эксплуатации: где теряются секунды между чатом и моделью",
+    "link": "https://habr.com/ru/companies/agima/articles/1116118/",
+    "desc": "В корпоративном Mattermost наш бот запускал отдельный процесс агента командой codex exec на каждое сообщение. Даже когда человек просто уточнял предыдущий вопрос, ему приходилось ждать, пока процесс запустится снова. В чате на сайте у нас с самого начала работал постоянный серверный процесс. Мы р...",
+    "date": "2026-12-07",
+    "source": "Habr DevOps",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
     "title": "DDD Meets Gen AI",
     "link": "https://vc.ru/dev/3304814-ddd-i-generativnyj-ii-novye-podkhody-k-razrabotke?from=rss",
     "desc": "Этим постом я хочу открыть цикл, который будет посвящен моим поискам подходящего решения, которое позволит нам переносить доски event storming в какую-то спецификацию, которую мы потом можем использовать для разработки и для gen.ai.",
@@ -34,6 +34,15 @@
     "source": "vc.ru",
     "cat": "platform",
     "lang": "ru"
+  },
+  {
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "link": "https://news.ycombinator.com/item?id=50796504",
+    "desc": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine t...",
+    "date": "2026-12-07",
+    "source": "Hacker News",
+    "cat": "platform",
+    "lang": "en"
   },
   {
     "title": "16 открытых репозиториев для работы с 3D для Fable 5.2 или Opus 5.5 в одной галерее",
@@ -117,20 +126,20 @@
     "lang": "en"
   },
   {
-    "title": "Самолечение CI/CD через nested pipeline: 6 сканеров, AI-триаж и обязательный human-gate",
-    "link": "https://habr.com/ru/articles/1115400/",
-    "desc": "Наверное, нет DevOps-инженера, который бы не старался внедрить сканеры уязвимостей прямо в CI/CD. И это правильное решение: такие пайплайны генерируют отчёты, складывают SARIF в Code Scanning и дают понятную картину того, что происходит в репозитории. Но почти все на этом останавливаются. Возьмём...",
-    "date": "2026-12-03",
-    "source": "Habr DevOps",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
     "title": "Почему API для агента — не то же самое, что API для человека: навигация вместо дерева файлов",
     "link": "https://habr.com/ru/companies/agima/articles/1115486/",
     "desc": "Я Виктор Косымов, AI-архитектор в AGIMA. Разберём вопрос, с которым сотрудник приходит к агенту: «Почему изменились требования к интеграции и что мы обещали клиенту на старте?» Спецификация лежит в проекте, причину изменения обсуждали на встрече, а первое предложение команда готовила ещё на пресе...",
     "date": "2026-12-03",
     "source": "Habr API",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Самолечение CI/CD через nested pipeline: 6 сканеров, AI-триаж и обязательный human-gate",
+    "link": "https://habr.com/ru/articles/1115400/",
+    "desc": "Наверное, нет DevOps-инженера, который бы не старался внедрить сканеры уязвимостей прямо в CI/CD. И это правильное решение: такие пайплайны генерируют отчёты, складывают SARIF в Code Scanning и дают понятную картину того, что происходит в репозитории. Но почти все на этом останавливаются. Возьмём...",
+    "date": "2026-12-03",
+    "source": "Habr DevOps",
     "cat": "platform",
     "lang": "ru"
   },
