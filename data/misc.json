@@ -1,5 +1,85 @@
 [
   {
+    "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
+    "link": "https://news.ycombinator.com/item?id=50840177",
+    "desc": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL: https://news.ycombi...",
+    "date": "2026-12-10",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "desc": "",
+    "date": "2026-12-10",
+    "source": "Hugging Face",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Как я собрал AI-ассистента для команды на одном VDS: Go, PostgreSQL, Telegram, MCP и пачка боевых граблей",
+    "link": "https://habr.com/ru/articles/1118570/",
+    "desc": "Если вы когда-нибудь работали в небольшой команде, где менеджеры приносят задачи прямо в Telegram, вы знаете этот сценарий. В чат прилетает что-то вроде: «Слушай, а можно сделать, чтобы после оплаты сразу приходило уведомление, и ещё поправь там в админке, чтобы кнопка не пропадала. Сколько это з...",
+    "date": "2026-12-10",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Родные атаки на трёх языках: как устроен и как проверялся детектор промпт-инъекций",
+    "link": "https://habr.com/ru/articles/1118430/",
+    "desc": "Меня зовут Евгений Арсентьев. У меня есть агенты, которые читают почту и внешний текст, и перед ними стоит фильтр промпт-инъекций, мой классификатор ArsGuard. Ниже разбор того, как устроена атака, на чём обучалась модель, как я её мерил, где она ошибается и как встроена в конвейер. Читать далее",
+    "date": "2026-12-10",
+    "source": "Habr ML",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Долговая ловушка искусственного интеллекта: почему к 2028 году индустрия искусственного интеллекта может устроить системный кризис",
+    "link": "https://vc.ru/ai/3311151-dolgovaya-lovushka-ii-riski-i-krizisy-v-industrii-iskusstvennogo-intellekta?from=rss",
+    "desc": "Аналитики считают, что доходы дата-центров должны расти на 45% в год 7 лет подряд, чтобы просто отбить вложения. Разбираем главные риски перегретого рынка.",
+    "date": "2026-12-10",
+    "source": "vc.ru",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Creative coding from algoraves to quantum computing",
+    "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "desc": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+    "date": "2026-12-09",
+    "source": "GitHub Blog",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "The State of Production AI in 2026",
+    "link": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+    "desc": "",
+    "date": "2026-12-09",
+    "source": "Vercel",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Use your AI Gateway credits in Factory",
+    "link": "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory",
+    "desc": "",
+    "date": "2026-12-09",
+    "source": "Vercel",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Google AI Ultra plan in eligible coding agents",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
     "desc": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=50830140 Points: 63 # Comments: 56",
@@ -25,26 +105,6 @@
     "desc": "Article URL: https://nearauth.ai/continuous-authentication Comments URL: https://news.ycombinator.com/item?id=50829555 Points: 29 # Comments: 30",
     "date": "2026-12-09",
     "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Creative coding from algoraves to quantum computing",
-    "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-    "desc": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
-    "date": "2026-12-09",
-    "source": "GitHub Blog",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "The State of Production AI in 2026",
-    "link": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-    "desc": "",
-    "date": "2026-12-09",
-    "source": "Vercel",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -100,6 +160,46 @@
     "misc_type": "unfiltered"
   },
   {
+    "title": "[Перевод] 500 к контекста на видеокарте с 16 ГБ: локальный агент от JetBrains",
+    "link": "https://habr.com/ru/articles/1117628/",
+    "desc": "Недавно Thinking Machines выпустили новую модель Inkling-2-Mini . Это Mixture-of-Experts на 26,4 млрд параметров, из которых на токен активируется 3,4 млрд. При таком размере она показывает качество где-то между Qwen3.6-27B и Qwen3.8-27B. Мы нашли способ запускать её с контекстом в 500K токенов н...",
+    "date": "2026-12-09",
+    "source": "Habr ML",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Голосование за главный облом 2026 года: выбирают читатели Hi-Tech Mail",
+    "link": "https://hi-tech.mail.ru/news/159499-best-gadget-2026-oblom-goda/",
+    "desc": "На сайте Hi-Tech Mail стартовало голосование в рамках ежегодной премии «Лучший гаджет 2026». Читатели выбирают лучшие устройства, сервисы и технологии года, а в номинации «Облом года» — главное разочарование. Редакция Hi-Tech Mail собрала четырех номинантов на звание «Облом года»: неудачный дебют...",
+    "date": "2026-12-09",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Айди диктуй: РОЦИТ разыскивает Данила Колбасенко",
+    "link": "https://hi-tech.mail.ru/news/162978-ajdi-diktuj-rocit-razyskivaet-danila-kolbasenko/",
+    "desc": "Старейшая общественная организация РОЦИТ ищет героя мема Данила Колбасенко и его родителей для приглашения на торжественную церемонию награждения лауреатов премии «Герои Рунета-2026». Школьник, чей ответ во время игрового стрима стал главным мемом Рунета в начале этого года, вошел в число 22 фина...",
+    "date": "2026-12-09",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Российский ИИ нашел более 5 тысяч пропавших без вести в странах БРИКС",
+    "link": "https://hi-tech.mail.ru/news/163006-sistema-ntechlab-pomogla-naiti-bolee-5-tys-propavshih-v-stranah/",
+    "desc": "Система также помогла установить местонахождение более 15 тыс. разыскиваемых преступников. В Индии ее подключили к камерам на 30 железнодорожных станциях. Система видеоаналитики NtechLab в 2026 году помогла найти в странах БРИКС более 5 тыс. пропавших без вести и установить местонахождение более ...",
+    "date": "2026-12-09",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
     "title": "Muse Ember 1.1 now available on AI Gateway for free",
     "link": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
     "desc": "",
@@ -107,16 +207,6 @@
     "source": "Vercel",
     "cat": "misc",
     "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Вскрываем один SKILL.md: из чего состоит инструкция для агента",
-    "link": "https://vc.ru/ai/3306000-instruktsiya-dlya-agenta-skill-md?from=rss",
-    "desc": "Хороший промпт работает один раз. Файл скилла работает каждый раз, потому что у него есть анатомия, а не только текст.",
-    "date": "2026-12-08",
-    "source": "vc.ru",
-    "cat": "misc",
-    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
@@ -137,6 +227,16 @@
     "source": "UX Collective",
     "cat": "misc",
     "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Вскрываем один SKILL.md: из чего состоит инструкция для агента",
+    "link": "https://vc.ru/ai/3306000-instruktsiya-dlya-agenta-skill-md?from=rss",
+    "desc": "Хороший промпт работает один раз. Файл скилла работает каждый раз, потому что у него есть анатомия, а не только текст.",
+    "date": "2026-12-08",
+    "source": "vc.ru",
+    "cat": "misc",
+    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
@@ -315,6 +415,16 @@
     "desc": "В повседневной обстановке роботы будут угрожать человеку одним своим присутствием как условные слоны в посудной лавке. Тем более важно наделить их сенсорикой за пределами работы камер и лидаров, что в первую очередь касается их рук. Железные или даже пластиковые объятия роботов должны иметь огран...",
     "date": "2026-12-08",
     "source": "3DNews",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Как два стажёра закрыли 100% техдолга и причём тут ИИ в автоскрининге",
+    "link": "https://habr.com/ru/companies/cian/articles/1117474/",
+    "desc": "Привет, Хабр! Меня зовут Алексей Курманов, я тимлид кроссфункциональной команды трека привлечения в «Циан.Сделка», а ещё довольно давно занимаюсь адаптацией и развитием коллег. В этой статье я расскажу о нашей стажёрской программе и об использовании ИИ в плане найма. Иногда совершают ошибку — счи...",
+    "date": "2026-12-08",
+    "source": "Habr ML",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -1480,16 +1590,6 @@
     "misc_type": "unfiltered"
   },
   {
-    "title": "Поиск контактов в продуктовых сетях и алкомаркетах (Бюджет: 50 000 ₽, для всех)",
-    "link": "https://www.fl.ru/projects/5530431/poisk-kontaktov-v-produktovyih-setyah-i-alkomarketah.html",
-    "desc": "для России и Казахстана Задача: Нужно вывести наш продукт (запатентованные цифровые видеошелфстопперы) на ЛПР в продуктовом ритейле (федеральные и местные сети) и алкомаркетах. • Форматы для сетей: продажа оборудования или бесплатная установка за наш счет (разделение рекламного дохода). Кого ищем...",
-    "date": "2026-12-01",
-    "source": "FL.ru",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
     "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
     "desc": "",
@@ -2535,6 +2635,16 @@
     "desc": "Если вы пытались настроить шаринг GPU в Kubernetes через сырой DRA, то уже знаете эту боль: десятки строк YAML, хитрые CEL-селекторы и страх уронить прод при миграции. Мы в Deckhouse Platform спрятали всю эту механику за простым каталогом: админ один раз описывает пул, а разработчик просто запраш...",
     "date": "2026-11-25",
     "source": "Habr DevOps",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Что доводит агента до мата",
+    "link": "https://habr.com/ru/companies/ru_mts/articles/1112216/",
+    "desc": "ПРЕВЕД, МЕДВЕД! Так в 2006 году здоровался весь Рунет, а на udaff.com аффтарам желали выпить йаду. Двадцать лет спустя у падонков нашлись продолжатели, и сидят они в дата-центрах. Один из них несколько часов моделировал, как трескается кремниевая пластина, и раз за разом терял расчеты. Процессы д...",
+    "date": "2026-11-25",
+    "source": "Habr NLP",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -7008,16 +7118,6 @@
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
-  },
-  {
-    "title": "Голосование за мем 2026 года: выбирают читатели Hi-Tech Mail",
-    "link": "https://hi-tech.mail.ru/news/159497-best-gadget-2026-mem-goda/",
-    "desc": "На сайте Hi-Tech Mail стартовало голосование в рамках ежегодной премии «Лучший гаджет 2026». Читатели выбирают лучшие устройства, сервисы и технологии года, а также мем года. Редакция Hi-Tech Mail отобрала девять номинантов на звание «Мем года»: от коротких фраз и случайных реплик до целых миров,...",
-    "date": "2026-11-02",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
   },
   {
     "title": "Цифровые многоножки заполонили интернет: чем боты угрожают вашим паролям и данным",
