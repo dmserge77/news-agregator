@@ -1,12 +1,12 @@
 [
   {
-    "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
-    "link": "https://news.ycombinator.com/item?id=50840177",
-    "desc": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL: https://news.ycombi...",
-    "date": "2026-12-10",
-    "source": "Hacker News",
+    "title": "Rust быстрее Python в 10 раз. А потом я разобрал по этапам",
+    "link": "https://habr.com/ru/articles/1118686/",
+    "desc": "1,36 секунды против 14,14. Столько понадобилось Rust и Python, чтобы обработать один и тот же CSV на 2 миллиона строк. Разница в 10,4 раза — и если бы на этом всё заканчивалось, статьи бы не было. Потому что на одном этапе Python оказался быстрее Rust. На другом Rust обогнал его в 34 раза. А ещё ...",
+    "date": "2026-12-11",
+    "source": "Habr Python",
     "cat": "misc",
-    "lang": "en",
+    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
@@ -15,6 +15,16 @@
     "desc": "",
     "date": "2026-12-10",
     "source": "Hugging Face",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "HappyWan and HappyWan Prime now available on AI Gateway",
+    "link": "https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway",
+    "desc": "",
+    "date": "2026-12-10",
+    "source": "Vercel",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -48,6 +58,36 @@
     "cat": "misc",
     "lang": "ru",
     "misc_type": "raznoe"
+  },
+  {
+    "title": "I’ve seen this movie before: what past technology waves tell us about AI",
+    "link": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4",
+    "desc": "",
+    "date": "2026-12-10",
+    "source": "UX Collective",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
+    "link": "https://news.ycombinator.com/item?id=50840177",
+    "desc": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL: https://news.ycombi...",
+    "date": "2026-12-10",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "нейминг/разработка названия для бренда (Бюджет: 7 000 ₽, для всех)",
+    "link": "https://www.fl.ru/projects/5532023/neyming-razrabotka-nazvaniya-dlya-brenda.html",
+    "desc": "Ищу специалиста по неймингу для разработки нового названия женского бренда одежды. Бренд - это стильные, женственные и повседневные платья собственного пошива. Хочу получить лаконичное, заметное и запоминающееся название из одного слова, желательно 6-7 букв. Важно, чтобы оно легко читалось и прои...",
+    "date": "2026-12-10",
+    "source": "FL.ru",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
   },
   {
     "title": "Creative coding from algoraves to quantum computing",
@@ -198,6 +238,26 @@
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
+  },
+  {
+    "title": "Kodak возобновила производство микропленки — технология прошлого века защитит архивы от кибератак и цифровых угроз",
+    "link": "https://3dnews.ru/1152422",
+    "desc": "Американская компания Eastman Kodak решила возобновить производство микропленки для долговременного хранения документов. Технология, широко применявшаяся в прошлом столетии, вновь привлекла внимание на фоне опасений по поводу кибератак, потери цифровых данных и распространения искусственного инте...",
+    "date": "2026-12-09",
+    "source": "3DNews",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Vercel Sandbox now supports managed AI Gateway credentials",
+    "link": "https://vercel.com/changelog/vercel-sandbox-now-supports-managed-ai-gateway-credentials",
+    "desc": "",
+    "date": "2026-12-08",
+    "source": "Vercel",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
   },
   {
     "title": "Muse Ember 1.1 now available on AI Gateway for free",
@@ -1590,18 +1650,18 @@
     "misc_type": "unfiltered"
   },
   {
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "desc": "",
-    "date": "2026-11-30",
-    "source": "Hugging Face",
+    "title": "Поиск контактов в продуктовых сетях и алкомаркетах (Бюджет: 50 000 ₽, для всех)",
+    "link": "https://www.fl.ru/projects/5530431/poisk-kontaktov-v-produktovyih-setyah-i-alkomarketah.html",
+    "desc": "для России и Казахстана Задача: Нужно вывести наш продукт (запатентованные цифровые видеошелфстопперы) на ЛПР в продуктовом ритейле (федеральные и местные сети) и алкомаркетах. • Форматы для сетей: продажа оборудования или бесплатная установка за наш счет (разделение рекламного дохода). Кого ищем...",
+    "date": "2026-12-01",
+    "source": "FL.ru",
     "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
+    "lang": "ru",
+    "misc_type": "unfiltered"
   },
   {
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
     "desc": "",
     "date": "2026-11-30",
     "source": "Hugging Face",
@@ -1625,6 +1685,16 @@
     "desc": "",
     "date": "2026-11-30",
     "source": "Vercel",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "desc": "",
+    "date": "2026-11-30",
+    "source": "Hugging Face",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -18015,266 +18085,6 @@
     "desc": "Механизм Self-Attention в трансформерах часто называют «сердцем» современного ИИ. И действительно: он блестяще вычисляет связи между словами, выделяет главное, подавляет второстепенное. В терминах Манаенко это почти точное попадание в его концепцию синтаксического суперзнака — структуры, где сама...",
     "date": "2026-09-13",
     "source": "vc.ru",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Ученые создали Душегуб из Cyberpunk 2077. Первой ее жертвой оказалась муха, давайте посмотрим ее энграмму",
-    "link": "https://habr.com/ru/articles/1081456/",
-    "desc": "Автор решил пойти на поводу у трендов, и повычислять самца дрозофилов у себя на ноутбуке. Но не с целью поиздеваться над бедным животным, а изучить повадки насекомого в виртуальной среде, и может даже заговорить с ним! По крайне мере, о мухьем. Бляха-муха... Ек-макарек...",
-    "date": "2026-09-12",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Локальный ассистент для зумов, часть 4: что происходит после кнопки Стоп — и почему вторая модель говорила в пустоту",
-    "link": "https://habr.com/ru/articles/1081586/",
-    "desc": "Четвёртая часть про локальный ассистент для созвонов: двадцать пять минут после кнопки Стоп. Облачная ревизия полтора месяца находила ошибки локальной модели и не могла их снять: ложные поручения уезжали в задачи, шутка про бюджет лежала в графе как решение, память получала факты до того, как рев...",
-    "date": "2026-09-12",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Как я автоматизировал почти всю работу в CRM",
-    "link": "https://habr.com/ru/articles/1081584/",
-    "desc": "Я долго ходил по конференциям, у меня хороший нетворк, и все это длительное время я наполнял CRM контактами, результатами звонков, переписками, договорённостями и тд. В какой-то момент в ней оказалось почти 10К человек и вся моя история отношений с ними. Но накопить данные конечно легче чем приме...",
-    "date": "2026-09-12",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Как озвучить текст с помощью ИИ в 2026 году",
-    "link": "https://habr.com/ru/companies/bothub/articles/1081544/",
-    "desc": "Короткий ответ на вопрос из заголовка: открываете сервис синтеза речи, вставляете текст, выбираете модель и голос, скачиваете файл. В 2026 году это занимает минуту. В синтезе речи BotHub весь процесс это одно поле, два выпадающих списка и кнопка. Проблема в том, что первый файл почти всегда идёт ...",
-    "date": "2026-09-12",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "PostgreSQL умер, да здравствует… PostgreSQL?",
-    "link": "https://habr.com/ru/articles/1081568/",
-    "desc": "Привет, Хабр. Я хочу рассказать историю, которую вы уже, наверняка, где-то слышали. Только с другой стороны. Пару месяцев назад я сидела на созвоне с техдиром стартапа, который делал RAG-систему для юридических документов. Он сказал, что они уходят с Postgres на Pinecone, потому что Postgres для ...",
-    "date": "2026-09-12",
-    "source": "Habr ML",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Коробка подарков для айтишников",
-    "link": "https://tproger.ru/interactive/korobka-podarkov-dlya-ajtiwnikov",
-    "desc": "Забирайте свой презент ко Дню программиста! — Читать дальше « Коробка подарков для айтишников »",
-    "date": "2026-09-12",
-    "source": "Tproger",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "GitLab выпустила критические патчи 19.3.2, 19.2.6 и 19.1.8",
-    "link": "https://tproger.ru/news/gitlab-vypustila-kriticheskie-patchi-19-3-2-19-2-6-i-19-1-8",
-    "desc": "GitLab выпустила патчи для 18 уязвимостей в CE и EE. Владельцам self-managed-инсталляций рекомендуют обновиться немедленно. — Читать дальше « GitLab выпустила критические патчи 19.3.2, 19.2.6 и 19.1.8 »",
-    "date": "2026-09-12",
-    "source": "Tproger",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Что смотрят программисты: 50+ фильмов и сериалов",
-    "link": "https://thecode.media/chto-smotryat-programmisty/",
-    "desc": "Собрали по рекомендациям наших читателей Сообщение Что смотрят программисты: 50+ фильмов и сериалов появились сначала на Журнал «Код» программирование без снобизма .",
-    "date": "2026-09-12",
-    "source": "The Code",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "A Dick Smith VZ200 without the Dick Smith",
-    "link": "http://oldvcr.blogspot.com/2026/09/a-dick-smith-vz200-without-dick-smith.html",
-    "desc": "Comments",
-    "date": "2026-09-12",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "An atlas of periodic solutions to the three-body problem",
-    "link": "https://www.threebodyorbits.com/",
-    "desc": "Article URL: https://www.threebodyorbits.com/ Comments URL: https://news.ycombinator.com/item?id=49670852 Points: 27 # Comments: 0",
-    "date": "2026-09-12",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "a better way of blocking macOS updates",
-    "link": "https://zoey-on-github.github.io/blog/updates.html",
-    "desc": "Comments",
-    "date": "2026-09-12",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "A Few Good Ideas in Programming Languages",
-    "link": "https://prydt.xyz/blog/a-few-good-ideas-in-pl/",
-    "desc": "Comments",
-    "date": "2026-09-12",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Opusfived",
-    "link": "https://opusfived.dev/",
-    "desc": "Comments",
-    "date": "2026-09-12",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "xkcd-font: The xkcd font",
-    "link": "https://github.com/ipython/xkcd-font",
-    "desc": "Comments",
-    "date": "2026-09-12",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Base84 deserves a place in file names",
-    "link": "https://00f.net/2026/09/09/base84/",
-    "desc": "Comments",
-    "date": "2026-09-12",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "The gpg.fail aftermath: On responsible disclosure, GPG, and the state of security in 2026 [32:37]",
-    "link": "https://media.ccc.de/v/2026-728-the-gpg-fail-aftermath-on-responsible-disclosure-gpg-and-the-state-of-security-in-2026",
-    "desc": "slides In 2025, I [the speaker] found and disclosed a bunch of vulnerabilities in GPG, the most used PGP implementation, and held a talk at 39c3 about it. Some of the bugs ended up getting fixed. This talk describes the adventure and aftermath of getting there, shows some novel ones, and talks ab...",
-    "date": "2026-09-12",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "TailTalk: A modern async user space AppleTalk stack with Rust and Tokio",
-    "link": "https://github.com/FeralFirmware/TailTalk/",
-    "desc": "Article URL: https://github.com/FeralFirmware/TailTalk/ Comments URL: https://news.ycombinator.com/item?id=49678423 Points: 47 # Comments: 12",
-    "date": "2026-09-12",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Don't be the out of touch Kung Fu master",
-    "link": "https://twitter.com/ID_AA_Carmack/status/2098443262214230095",
-    "desc": "Article URL: https://twitter.com/ID_AA_Carmack/status/2098443262214230095 Comments URL: https://news.ycombinator.com/item?id=49677577 Points: 214 # Comments: 295",
-    "date": "2026-09-12",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Превращаем 2D‑ассеты в 3D‑модели",
-    "link": "https://habr.com/ru/companies/studyai/articles/1081576/",
-    "desc": "Сегодня попробуем сгенерировать условных лоуполи “персов” и перевести их в трехмерное состояние с помощью ИИ. Сравним генерации Nano Banana Pro, Krea 2 и Microsoft MAI-Image-2.5 и как некоторые из них транслируются в 3D. Читать далее",
-    "date": "2026-09-12",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Вот почему я не хочу вайбкодить вирусный SaaS‑проект на миллион пользователей",
-    "link": "https://habr.com/ru/articles/1081540/",
-    "desc": "Впечатление от вайбкодинга Пилил сайты, телеграм‑боты, дашборды. Сначала чувствовал себя Гарри Поттером на уроках запрещенной магии, потом подостыл. Ну смотрите, я говорю Codex: «сделай мне бота, пусть собирает посты, анализирует в ИИ» . И он реально это делает. За день или за вечер у меня появля...",
-    "date": "2026-09-12",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "I made a build visualizer to understand Bun’s compile times",
-    "link": "https://lalitm.com/post/buildprof/",
-    "desc": "Comments",
-    "date": "2026-09-12",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Warm & Fuzzy",
-    "link": "https://www.awwwards.com/sites/warm-fuzzy",
-    "desc": "Warm & Fuzzy is a feel-good company for creative things.",
-    "date": "2026-09-12",
-    "source": "Awwwards",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Кризис физики: теория должна уметь умереть",
-    "link": "https://habr.com/ru/articles/1081476/",
-    "desc": "Недавно на Хабре появилась статья “Кризис в физике” , основанная на большом монологе Шона Кэрролла The Crisis in Physics . Статья большая, обстоятельная и местами даже интересная. Однако после прочтения у меня осталось странное ощущение: кризис обсуждается очень долго, но нормального определения ...",
-    "date": "2026-09-12",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Реестр контейнеров, который живёт внутри ячеек электронной таблицы",
-    "link": "https://habr.com/ru/articles/1081480/",
-    "desc": "Привет, Хабр! Значю, что вам на это плевать и вы не хотите это читать, но я все равно продолжу это писать:) В общем, Sheet-Native Computing Foundation продолжает цвести и пахнуть и у нас даже есть сторонние контрибьюторы. А чего добились вы? Итак, вот что теперь можно сделать в таблице: запушить ...",
-    "date": "2026-09-12",
-    "source": "Habr DevOps",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Biostar внезапно начала продвигать видеокарту GeForce GT 730 на чипе из 2014 года",
-    "link": "https://3dnews.ru/1148395",
-    "desc": "Biostar напомнила о себе в соцсетях, начав продвижение GeForce GT 730 — видеокарты на архитектуре Nvidia Kepler, которая вышла более десяти лет назад. Производитель позиционирует решение как подходящее для диспетчерских, промышленных рабочих станций и других систем, которым требуется подключение ...",
-    "date": "2026-09-12",
-    "source": "3DNews",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Asus представила монитор ProArt Display OLED PA27UCDV для профессионалов",
-    "link": "https://3dnews.ru/1148397",
-    "desc": "Компания Asus представила на выставке IBC 2026, проходящей сейчас в Амстердаме, монитор ProArt Display OLED PA27UCDV, предназначенный для создания контента, для которого критически важна точность цветопередачи и работа в режиме многозадачности. Источник изображения: Asus",
-    "date": "2026-09-12",
-    "source": "3DNews",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
