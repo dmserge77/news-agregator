@@ -1,5 +1,25 @@
 [
   {
+    "title": "AI, который дает ответы, отупляет. AI, который учит, - наоборот",
+    "link": "https://vc.ru/id16565/3319108-ai-dlya-obucheniya-kak-ispolzovat-tekhnologii?from=rss",
+    "desc": "Попался гайд Грега Изенберга о том, как учиться чему угодно с AI-агентами. Сам гайд - обычный список из 7 шагов, но он опирается на исследование, которое стоит пересказать.",
+    "date": "2026-12-14",
+    "source": "vc.ru",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+    "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+    "desc": "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 Comments URL: https://news.ycombinator.com/item?id=50881178 Points: 0 # Comments: 0",
+    "date": "2026-12-13",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Ролик на 20 секунд по одной фразе: как OpenFilm отдает монтаж агенту",
     "link": "https://vc.ru/ai/3317980-kak-openfilm-uproshaet-montazh-video-s-pomoshchyu-agenta?from=rss",
     "desc": "*Промпт «сделай мне видео» дает файл, который нельзя править.",
@@ -24,7 +44,7 @@
     "link": "https://habr.com/ru/articles/1119206/",
     "desc": "Основатель Microsoft Билл Гейтс прогнозирует , что в 2027 году кибератаки могут стать еженедельным явлением, поскольку хакеры начинают активно использовать всё более совершенные модели искусственного интеллекта. Читать далее",
     "date": "2026-12-12",
-    "source": "Habr AI",
+    "source": "Habr ML",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "raznoe"
@@ -38,6 +58,16 @@
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
+  },
+  {
+    "title": "[Перевод] ИИ‑агенты под капотом — визуальный гайд по инструментам, памяти и контексту",
+    "link": "https://habr.com/ru/articles/1119184/",
+    "desc": "Разбираем Pi, OpenCode, Hermes и OpenClaw. Агентские харнесы устроены совсем по-разному. У Pi, OpenCode, Hermes и OpenClaw разная философия и разный набор возможностей. Выбор харнеса напрямую влияет на то, как будет вести себя приложение, и определиться здесь не так просто. Если поставить одну и ...",
+    "date": "2026-12-12",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
   },
   {
     "title": "Rust быстрее Python в 10 раз. А потом я разобрал по этапам",
@@ -173,6 +203,16 @@
     "title": "Galaxy Watch 7 заработали с iPhone: энтузиаст выпустил бесплатное приложение Galaxios",
     "link": "https://hi-tech.mail.ru/news/163246-galaxy-watch-zarabotali-s-iphone-entuziast-vypustil-besplatnoe-prilozhenie-galaxios/",
     "desc": "Разработчик SherifRahim выпустил бесплатный проект Galaxios, который позволяет использовать Samsung Galaxy Watch 7 с iPhone. Часы поддерживают звонки, уведомления, музыку, тренировки и синхронизацию с Apple Health. Разработчик SherifRahim выложил в открытый доступ проект Galaxios, который подключ...",
+    "date": "2026-12-11",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "В новом трейлере «Ведьмака 4» показали Леди Гагу",
+    "link": "https://hi-tech.mail.ru/news/163252-v-treilere-the-witcher-iv-pokazali-iorveta-i-ledi-gagu/",
+    "desc": "Выход игры намечен на 2028 год. Студия CD Projekt Red показала на The Game Awards новый трейлер «Ведьмака 4» (The Witcher IV). В нем Цири сражается с чудовищами вместе с ведьмаком из Школы Грифона, которого играет Трэвис Фиммел. В финале появляется героиня Леди Гаги. О показе и выступлении актеро...",
     "date": "2026-12-11",
     "source": "Hi-Tech Mail",
     "cat": "misc",
@@ -16505,186 +16545,6 @@
     "desc": "Я живу один, и обычно знаю, кто может быть у меня дома. Но во время отъезда в голову иногда лезут неприятные мысли. «А вдруг кто-то всё-таки заходил, пока меня не было?» . Это мог быть сосед, родственник или мастер, но без камеры остаётся только гадать. И захотелось закрыть этот вопрос одним прос...",
     "date": "2026-09-16",
     "source": "Habr Python",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Алиса AI сама выбирает режим. Какие задачи ей теперь поручать",
-    "link": "https://vc.ru/ai/3139979-alisa-ai-vybirayet-rezhim-dlya-zadach?from=rss",
-    "desc": "15 сентября Яндекс сообщил, что Алиса AI научилась сама выбирать модель под задачу и при необходимости подключать «Эксперта». Что с этим делать человеку, которому нужно подготовить понятный текст, сравнить варианты или разобраться в обратной связи? Ниже — три заполненных задания для работы. Это р...",
-    "date": "2026-09-15",
-    "source": "vc.ru",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Часть 3. Кремний взломал кремний, или как я стал автором первого в мире подтвержденного PCIe GEN2 X16 для CMP90HX",
-    "link": "https://habr.com/ru/articles/1082724/",
-    "desc": "Это уже третья большая серия издевательств над NVIDIA CMP 90HX, где мы обойдем еще одно ограничение, которое подсунула нам NVIDIA. В первой статье я собрал домашний сервер на пачке бывших майнинговых карт. Во второй статье я полез уже внутрь драйвера, разобрался с механизмом V67 и через служебную...",
-    "date": "2026-09-15",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Introducing System One Models and Jev",
-    "link": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
-    "desc": "Article URL: https://typesafe.ai/blog/introducing-system-one-models-and-jev Comments URL: https://news.ycombinator.com/item?id=49717558 Points: 1745 # Comments: 465",
-    "date": "2026-09-15",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "1Password's AI patching benchmark is misleading",
-    "link": "https://blog.trailofbits.com/2026/09/15/1passwords-ai-patching-benchmark-is-misleading/",
-    "desc": "Comments",
-    "date": "2026-09-15",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "We got admin access to Baseten's production GitHub",
-    "link": "https://www.strix.ai/blog/baseten-harbor-github-pat-takeover",
-    "desc": "Article URL: https://www.strix.ai/blog/baseten-harbor-github-pat-takeover Comments URL: https://news.ycombinator.com/item?id=49716476 Points: 293 # Comments: 171",
-    "date": "2026-09-15",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "The Inference Hardware Revolution of 2026",
-    "link": "https://spectrum.ieee.org/inference-hardware-revolution",
-    "desc": "Article URL: https://spectrum.ieee.org/inference-hardware-revolution Comments URL: https://news.ycombinator.com/item?id=49713024 Points: 138 # Comments: 14",
-    "date": "2026-09-15",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Cartesian – AI 3D Modeling for Design",
-    "link": "https://www.formas.ai/cartesian",
-    "desc": "Article URL: https://www.formas.ai/cartesian Comments URL: https://news.ycombinator.com/item?id=49713999 Points: 86 # Comments: 74",
-    "date": "2026-09-15",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "How AI tool calling works (40 lines of vanilla JavaScript)",
-    "link": "https://buttercup.sh/lessons/2026-09-15-lesson-2-tool-calling.html",
-    "desc": "Article URL: https://buttercup.sh/lessons/2026-09-15-lesson-2-tool-calling.html Comments URL: https://news.ycombinator.com/item?id=49716702 Points: 3 # Comments: 0",
-    "date": "2026-09-15",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Китайцы создали солнечный элемент для подлодки — он работает на глубине",
-    "link": "https://3dnews.ru/1148478",
-    "desc": "Учёные из Китая совершили прорыв в разработке солнечных элементов для выработки электричества под водой, которая сама легко поглощает фотоны. Это было колоссальной проблемой для кремниевых ячеек, но оказалось по силам перовскиту. Открытый без малого 200 лет назад в уральских горах минерал силами ...",
-    "date": "2026-09-15",
-    "source": "3DNews",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Разработка 3D-кронштейна для установки 3-дюймового BI-LED/Laser проектора в ПТФ Škoda Octavia A7 (Бюджет: 10 000  ₽, для всех)",
-    "link": "https://www.fl.ru/projects/5521903/razrabotka-3d-kronshteyna-dlya-ustanovki-3-dyuymovogo-bi-led-laser-proektora-v-ptf-koda-octavia-a7.html",
-    "desc": "## Разработка 3D-кронштейна для установки 3-дюймового BI-LED/Laser проектора в ПТФ Škoda Octavia A7 Ищу конструктора / инженера / CAD-моделлера для разработки индивидуального кронштейна для установки проектора в противотуманную фару автомобиля. ### Автомобиль **Škoda Octavia A7 / Mk3 / 5E, 2016 г...",
-    "date": "2026-09-15",
-    "source": "FL.ru",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "40 тысяч стримеров под угрозой: в сети продают базу данных Twitch",
-    "link": "https://hi-tech.mail.ru/news/155537-40-tysyach-strimerov-pod-ugrozoj-v-seti-prodayut-bazu-dannyh-twitch/",
-    "desc": "Продавец утверждает, что получил адреса почты, настоящие имена и другие данные пользователей, но исследователи сомневаются, что Twitch действительно взломали. На черном рынке появилась база с данными примерно 40 тыс. Twitch-стримеров, однако исследователи считают, что речь, скорее всего, не идет ...",
-    "date": "2026-09-15",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Президент США Трамп публично пригрозил ИИ‑компаниям уголовным преследованием",
-    "link": "https://habr.com/ru/news/1082288/",
-    "desc": "Вчера Трамп заявил, что единственный тормоз, который нужен искусственному интеллекту, - это он сам. Не закон, не ведомство, не независимый контроль - а мол один сильный президент с высоким IQ. Такой как он, разумеется. Он назвал себя «разрушителем мистификаций» и объявил все предупреждения об опа...",
-    "date": "2026-09-15",
-    "source": "Habr AI Новости",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "В Таиланде обнаружили «дьявольский цветок»: ему не нужен свет",
-    "link": "https://hi-tech.mail.ru/news/155517-v-tajlande-nashli-dyavolskij-tsvetok-kotoromu-ne-nuzhen-solnechnyij-svet/",
-    "desc": "Редкое растение полностью отказалось от фотосинтеза и получает необходимые вещества благодаря подземному союзу с грибами. Ботаники обнаружили в Таиланде неизвестный ранее вид растения, способный существовать без солнечного света. Речь идет о Thismia daemona — небольшом растении без хлорофилла, ко...",
-    "date": "2026-09-15",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Show HN: Capsule – Single-file web apps that save their data into SQLite",
-    "link": "https://withcapsule.app/",
-    "desc": "Hey HN, I always had the problem that building HTML pages is really simple now, but trying to save data required hosting it somewhere, and sharing it afterwards was not easy. Over the last few months, I've been building an app called Capsule (it’s also the file extension name) written in Rust wit...",
-    "date": "2026-09-15",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "СМИ: рост числа рабочих мест в США из‑за ИИ превысил сокращения",
-    "link": "https://habr.com/ru/news/1082362/",
-    "desc": "По данным Бюро трудовой статистики США, в августе в стране было создано 162 тысячи рабочих мест, а безработица снизилась до 4,1%. Читать далее",
-    "date": "2026-09-15",
-    "source": "Habr AI Новости",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Архитектура важнее модели: как меняется обработка документов в эпоху ИИ",
-    "link": "https://habr.com/ru/companies/megafon/articles/1081898/",
-    "desc": "— В этом проекте нам надо хорошо распознавать документы. — А что значит «хорошо»? — Сейчас же везде ИИ. Я загружаю документ в чат, и он мне всё правильно отвечает. Нам надо так же для всех документов. Такие диалоги я всё чаще слышу при обсуждении новых проектов. А значит, ситуация, когда со сторо...",
-    "date": "2026-09-15",
-    "source": "Habr ML",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Журналист раскритиковал магазин в Сан‑Франциско под управлением ИИ",
-    "link": "https://habr.com/ru/news/1082320/",
-    "desc": "Редактор Sfgate посетил магазин Andon Market в районе Кау‑Холлоу в Сан‑Франциско. В августе его передали под управление ИИ‑бота Luna. Журналист выявил множество недостатков в такой автоматизации, которые влияют не только на клиентский опыт, но и на прибыльность бизнеса. Читать далее",
-    "date": "2026-09-15",
-    "source": "Habr ML Новости",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "От совпадения слов к пониманию смысла запроса: как эволюционировали поисковые системы",
-    "link": "https://habr.com/ru/articles/1082660/",
-    "desc": "Кто помнит поисковики начала двухтысячных, наверняка помнит, что результаты выдачи иногда имели мало общего с самим запросом. Системы слабо учитывали порядок слов, синонимы, предлоги и отрицания, поэтому пользователям приходилось упрощать формулировки, добавлять уточнения и пробовать запрос в нес...",
-    "date": "2026-09-15",
-    "source": "Habr NLP",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
