@@ -1,5 +1,15 @@
 [
   {
+    "title": "Ask HN: How do I stop getting dumber",
+    "link": "https://news.ycombinator.com/item?id=50906074",
+    "desc": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find ...",
+    "date": "2026-12-15",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "MNT Research: AI Policy",
     "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
     "desc": "Comments",
@@ -10,11 +20,31 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-    "desc": "",
+    "title": "Вайбкодеры против программистов, год спустя: кто дежурит в два часа ночи",
+    "link": "https://habr.com/ru/articles/1119802/",
+    "desc": "В августе 2025 года на Хабре вышла громкая статья “Программисты против вайбкодеров” на 55 тысяч просмотров и больше двухсот комментариев: одни называли ИИ малой механизацией и кивали на тесты с QA, другие напоминали про ответственность за прод и переписывание за дизайнерами. Прошёл год - я разобр...",
+    "date": "2026-12-15",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Lenovo готовит первую консоль Legion Go на процессоре Intel",
+    "link": "https://hi-tech.mail.ru/news/163489-lenovo-gotovit-pervuyu-konsol-legion-go-na-protsessore-intel/",
+    "desc": "Для старшей версии Legion Go Gen 2 предусмотрен чип Intel Arc G3 Extreme с 14 ядрами и встроенной графикой Arc B390. До сих пор все консоли серии выходили с процессорами AMD Ryzen. Lenovo готовит первую портативную игровую консоль серии Legion Go на процессоре Intel, сообщает Windows Latest. В ра...",
+    "date": "2026-12-15",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "link": "https://twitter.com/paulg/status/2132515722815316160",
+    "desc": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 294 # Comments: 466",
     "date": "2026-12-14",
-    "source": "Hugging Face",
+    "source": "Hacker News",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -47,6 +77,16 @@
     "source": "3DNews",
     "cat": "misc",
     "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "desc": "",
+    "date": "2026-12-14",
+    "source": "Hugging Face",
+    "cat": "misc",
+    "lang": "en",
     "misc_type": "raznoe"
   },
   {
@@ -205,6 +245,16 @@
     "desc": "Волна кибератак, усиленная возможностями ИИ, привела к резкому росту нагрузки на специалистов по информационной безопасности. Компании открывают новые вакансии, переводят сотрудников из других подразделений и увеличивают продолжительность рабочего дня, пытаясь справиться с потоком инцидентов. Нек...",
     "date": "2026-12-13",
     "source": "3DNews",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Кибератаки с использованием ИИ оказалось возможно сорвать с помощью Tetris и Pong",
+    "link": "https://habr.com/ru/articles/1119412/",
+    "desc": "Компания Tracebit, специализирующаяся на создании ловушек для киберугроз, в ходе эксперимента выяснила , что ИИ‑агенты в рамках оценки безопасности среды AWS увлеклись видеоиграми и потратили на них значительное количество времени и ресурсов. Читать далее",
+    "date": "2026-12-13",
+    "source": "Habr ML",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -2940,21 +2990,21 @@
     "misc_type": "unfiltered"
   },
   {
-    "title": "Art of play in the age of AI",
-    "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-    "desc": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
-    "date": "2026-11-25",
-    "source": "GitHub Blog",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
     "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
     "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
     "desc": "",
     "date": "2026-11-25",
     "source": "Hugging Face",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Art of play in the age of AI",
+    "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "desc": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+    "date": "2026-11-25",
+    "source": "GitHub Blog",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
