@@ -1,14 +1,5 @@
 [
   {
-    "title": "Perplexity: The Browser in the Agent API",
-    "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-    "desc": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api Comments URL: https://news.ycombinator.com/item?id=50905922 Points: 45 # Comments: 20",
-    "date": "2026-12-15",
-    "source": "Hacker News",
-    "cat": "platform",
-    "lang": "en"
-  },
-  {
     "title": "8 слабых мест ИИ‑агента в роли руководителя проекта: разбор на реальных примерах",
     "link": "https://habr.com/ru/companies/shtab/articles/1120390/",
     "desc": "Во время разработки приложения менеджер поручает AI‑агенту часть работы — создать личный кабинет с онлайн‑оплатой к дате релиза. Через несколько минут в системе появляется план, который включает в себя разработку, подключение платежных сервисов, настройку, тесты оплат. План выглядит логично, поэт...",
@@ -34,6 +25,24 @@
     "source": "Habr AI",
     "cat": "platform",
     "lang": "ru"
+  },
+  {
+    "title": "Как выбрать модель или API для распознавания русской речи в 2026 году",
+    "link": "https://tproger.ru/articles/kak-vybrat-model-ili-api-dlya-raspoznavaniya-russkoj-rechi-v-2026",
+    "desc": "Сравнение 8 способов расшифровки русской речи в 2026: faster-whisper, GigaAM-v4, SpeechKit, Cloud.ru, AssemblyAI, Deepgram и др. Рабочий код на Python. — Читать дальше « Как выбрать модель или API для распознавания русской речи в 2026 году »",
+    "date": "2026-12-15",
+    "source": "Tproger",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Perplexity: The Browser in the Agent API",
+    "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "desc": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api Comments URL: https://news.ycombinator.com/item?id=50905922 Points: 45 # Comments: 20",
+    "date": "2026-12-15",
+    "source": "Hacker News",
+    "cat": "platform",
+    "lang": "en"
   },
   {
     "title": "Как я сделала свой AI-агент — от идеи до v0.9.0: устройство памяти, Prompt Caching, MCP и подводные камни разработки",
@@ -2104,32 +2113,5 @@
     "source": "Hacker News",
     "cat": "platform",
     "lang": "en"
-  },
-  {
-    "title": "+240% коммитов, +30% релизов: агенты упёрлись в SDLC",
-    "link": "https://habr.com/ru/articles/1082816/",
-    "desc": "NBER в недавнем исследовании оценил накопительный эффект AI-инструментов: до 240% больше коммитов, но лишь 30% больше релизов. LinkedIn тем временем пришлось строить отдельную платформу для AI code review, а исследования разработчиков фиксируют сдвиг от написания кода к проверке результата. В ста...",
-    "date": "2026-09-17",
-    "source": "Habr DevOps",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "NVIDIA переносит GPU-разработку на Rust — C++ больше не обязателен",
-    "link": "https://thecode.media/nvidia-perenosit-gpu-razrabotku-na-rust-c-bolshe-ne-obyazatelen/",
-    "desc": "Растеры, настало ваше время Сообщение NVIDIA переносит GPU-разработку на Rust — C++ больше не обязателен появились сначала на Журнал «Код» программирование без снобизма .",
-    "date": "2026-09-17",
-    "source": "The Code",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "Кто остановит AGI: законы или мегаватты?",
-    "link": "https://habr.com/ru/articles/1083538/",
-    "desc": "В последние месяцы снова активизировались призывы притормозить развитие наиболее мощных AI-систем. Причём теперь они исходят уже не только от политиков и сторонних экспертов. Руководители крупнейших AI-компаний сами обсуждают необходимость замедлить гонку, ввести независимый контроль и договорить...",
-    "date": "2026-09-17",
-    "source": "Habr AI",
-    "cat": "platform",
-    "lang": "ru"
   }
 ]
