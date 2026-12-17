@@ -1,5 +1,85 @@
 [
   {
+    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "link": "https://opencode.ai/changelog/v2.6.0",
+    "desc": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 284 # Comments: 152",
+    "date": "2026-12-17",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "desc": "",
+    "date": "2026-12-17",
+    "source": "Hugging Face",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "RAG на своем сервере: как рассчитать ресурсы",
+    "link": "https://tproger.ru/articles/chernovik-bez-nazvaniya-17",
+    "desc": "Как рассчитать ресурсы для локальной RAG-системы: объем видеопамяти, размер векторной базы, требования к серверу и производительность языковой модели. — Читать дальше « RAG на своем сервере: как рассчитать ресурсы »",
+    "date": "2026-12-17",
+    "source": "Tproger",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Компания X5 закупит 96 серверов с чипами Nvidia — расходы могут достичь 6 млрд рублей",
+    "link": "https://rb.ru/news/kompaniya-x5-zakupit-96-serverov-s-chipami-nvidia-rashody-mogut-dostich-6-mlrd-rublej/",
+    "desc": "Компания X5, управляющая торговыми сетями «Пятёрочка», «Перекрёсток» и «Чижик», объявила закупку 96 серверов с графическими процессорами американской Nvidia, пишут «Ведомости». По оценкам собеседников издания, оборудование может обойтись ретейлеру в 3–6 млрд рублей. Официальную стоимость закупки ...",
+    "date": "2026-12-17",
+    "source": "Rusbase",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Новый год сквозь годы: как сделать ролик, где ваша семья встречает праздник от 80-х до 2027-го",
+    "link": "https://vc.ru/ai/3305678-kak-sozdat-rolik-o-novom-gode-dlya-semi?from=rss",
+    "desc": "Ролик, где одна и та же семья встречает Новый год в 1987-м, в 1996-м, в 2005-м и в 2027-м, я собрал за один запуск тренда «Новый год сквозь годы» на сайте cyhub.ai. От вас нужны только годы и фото каждого, кто тогда сидел за столом, а готовое видео можно подарить родителям к 31 декабря.",
+    "date": "2026-12-17",
+    "source": "vc.ru",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Советская новогодняя открытка из своего фото: как сделать открытку СССР на 2027 год и какие промпты взять",
+    "link": "https://vc.ru/ai/3329960-sovetskaya-novogodnyaya-otkrytka-iz-foto?from=rss",
+    "desc": "Советскую новогоднюю открытку из своего фото проще всего сделать готовым трендом: кладёшь снимок, и через минуту приходит гуашь на пожелтевшей бумаге, как в шестидесятых. Я собрал так несколько открыток на cyhub.ai, от портрета до семьи у городской ёлки. Эти тренды есть и в боте Cyber AI в Telegr...",
+    "date": "2026-12-17",
+    "source": "vc.ru",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Ловушка процентной оценки: почему детектор ИИ не может судить о научной работе",
+    "link": "https://habr.com/ru/companies/domate/articles/1121156/",
+    "desc": "Почему одна цифра может решить, допустят ли студента к защите и примут ли его работу. Кто-то уже догадался, что речь про процент ИИ в отчете детектора. Вопрос оживает каждую сессию и поднимает халиварные споры в студенческих чатах. Понятно, что это самый легкий путь - выбрать какой-то порог, выше...",
+    "date": "2026-12-17",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "18 млн IOPS и 28 ГБ/с: зачем Kioxia разрабатывает SSD специально для GPU",
+    "link": "https://habr.com/ru/companies/mclouds/articles/1120664/",
+    "desc": "В конце ноября Kioxia представила GP2 — SSD на памяти XL-FLASH третьего поколения с производительностью свыше 18 млн операций случайного чтения в секунду при размере блока 512 байт. Накопитель разработан для прямого доступа со стороны GPU и должен стать дополнительным уровнем памяти в ИИ-системах...",
+    "date": "2026-12-17",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
     "title": "Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway",
     "link": "https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway",
     "desc": "",
@@ -24,16 +104,6 @@
     "link": "https://habr.com/ru/articles/1120824/",
     "desc": "В США существенно выросло число краж дорогостоящей компьютерной техники из грузовиков, которые перевозят серверы для задач искусственного интеллекта, процессоры и майнинговые фермы, пишет Bloomberg. Читать далее",
     "date": "2026-12-16",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Синтез речи в браузере без сервера: семь голосов за два дня, от speechSynthesis до клонирования",
-    "link": "https://habr.com/ru/articles/1120712/",
-    "desc": "Я сделал на своём сайте комнату практики, где интервьюер спрашивает голосом и слушает ответ. Сервера за этим нет: модель, распознавание и синтез речи работают в браузере. За два дня голос сменился семь раз: speechSynthesis, Piper, Kokoro, Silero, Tiny Vanya, Supertonic 3 и BlueTTS. Рассказываю, ч...",
-    "date": "2026-12-16",
     "source": "Habr ML",
     "cat": "misc",
     "lang": "ru",
@@ -50,16 +120,6 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "В RWB оценили идею обязательной маркировки зарубежной продукции: товары на маркетплейсах могут подорожать",
-    "link": "https://rb.ru/news/v-rwb-ocenili-ideyu-obyazatelnoj-markirovki-zarubezhnoj-produkcii-tovary-na-marketplejsah-mogut-podorozhat/",
-    "desc": "Предложение Минпромторга обязать маркетплейсы маркировать товары из-за рубежа может привести к росту цен, заявил Радио РБК представитель RWB (Wildberries & Russ) Дмитрий Борщевский. По его словам, введение новых требований повлечёт дополнительные организационные и операционные расходы торговых пл...",
-    "date": "2026-12-16",
-    "source": "Rusbase",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
     "title": "AI isn’t to blame. The people who own it are.",
     "link": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
     "desc": "",
@@ -67,6 +127,26 @@
     "source": "UX Collective",
     "cat": "misc",
     "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Синтез речи в браузере без сервера: семь голосов за два дня, от speechSynthesis до клонирования",
+    "link": "https://habr.com/ru/articles/1120712/",
+    "desc": "Я сделал на своём сайте комнату практики, где интервьюер спрашивает голосом и слушает ответ. Сервера за этим нет: модель, распознавание и синтез речи работают в браузере. За два дня голос сменился семь раз: speechSynthesis, Piper, Kokoro, Silero, Tiny Vanya, Supertonic 3 и BlueTTS. Рассказываю, ч...",
+    "date": "2026-12-16",
+    "source": "Habr ML",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "В RWB оценили идею обязательной маркировки зарубежной продукции: товары на маркетплейсах могут подорожать",
+    "link": "https://rb.ru/news/v-rwb-ocenili-ideyu-obyazatelnoj-markirovki-zarubezhnoj-produkcii-tovary-na-marketplejsah-mogut-podorozhat/",
+    "desc": "Предложение Минпромторга обязать маркетплейсы маркировать товары из-за рубежа может привести к росту цен, заявил Радио РБК представитель RWB (Wildberries & Russ) Дмитрий Борщевский. По его словам, введение новых требований повлечёт дополнительные организационные и операционные расходы торговых пл...",
+    "date": "2026-12-16",
+    "source": "Rusbase",
+    "cat": "misc",
+    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
@@ -210,16 +290,6 @@
     "misc_type": "unfiltered"
   },
   {
-    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-    "link": "https://news.ycombinator.com/item?id=50927980",
-    "desc": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track e...",
-    "date": "2026-12-16",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
     "title": "В Google Antigravity обнаружили влияющий на срок службы SSD баг",
     "link": "https://habr.com/ru/articles/1120652/",
     "desc": "Пользователи Google Antigravity выявили баг, который значительно сокращает срок службы SSD. Проблема затрагивает системы на macOS, Windows и Linux. Читать далее",
@@ -240,14 +310,64 @@
     "misc_type": "unfiltered"
   },
   {
-    "title": "MNT Research: AI Policy",
-    "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-    "desc": "Comments",
-    "date": "2026-12-15",
-    "source": "Lobsters",
+    "title": "Markdown-first: архитектура веба в эпоху ИИ",
+    "link": "https://habr.com/ru/articles/1120996/",
+    "desc": "Меня зовут Алекс Гусев. Лет тридцать назад, когда я учился в университете и нам преподавали HTML, его возможности были примерно такими же, как у современного Markdown: базовое форматирование текста, картинки и гиперссылки. За прошедшие десятилетия мы научились создавать сложные интерактивные инте...",
+    "date": "2026-12-16",
+    "source": "Habr AI",
     "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Кого будет нанимать IT-индустрия в ближайшие пять лет: разбираем Future of Jobs Report 2027",
+    "link": "https://habr.com/ru/articles/1120892/",
+    "desc": "3 декабря 2026 года, вышел новый отчет Всемирного экономического форума — The Future of Jobs Report 2027 . Это масштабное международное исследование, посвященное трансформации рынка труда. В его основе лежат результаты опроса более 1 500 крупных работодателей и данные о занятости Международной ор...",
+    "date": "2026-12-16",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Как не утонуть в новостях об ИИ и сохранить контроль над его работой. Итоги True Tech Friends: New Year Edition",
+    "link": "https://habr.com/ru/companies/ru_mts/articles/1120754/",
+    "desc": "Раньше, чтобы оставаться в курсе ИТ-новинок, хватало нескольких профильных каналов и рассылок — теперь за неделю могут выйти десятки новых моделей, сервисов и инструментов, а также обзоров на них. Попытка следить за всем быстро превращается в отдельную работу, при этом доступность готовых решений...",
+    "date": "2026-12-16",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Скрытая слежка в MacBook: программист научился читать чужой текст по вибрации клавиш",
+    "link": "https://hi-tech.mail.ru/news/163649-skrytaya-slezhka-v-macbook-programmist-nauchilsya-chitat-chuzhoj-tekst-po-vibratsii-klavish/",
+    "desc": "Обычные приложения на macOS могут опрашивать встроенный акселерометр с частотой до 800 Гц без разрешения владельца. Французский программист и специалист по кибербезопасности Кими Кук показал , как встроенные датчики движения в современных ноутбуках MacBook на процессорах Apple Silicon можно испол...",
+    "date": "2026-12-16",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "В России предложили создать бесплатный национальный ИИ для всех граждан",
+    "link": "https://hi-tech.mail.ru/news/163639-v-rossii-predlozhili-sozdat-besplatnyj-nacionalnyj-ii/",
+    "desc": "В России предложили создать единый национальный ИИ-сервис, бесплатный для всех граждан — по аналогии с южнокорейской программой «ИИ для всех». С инициативой выступил депутат Госдумы Дмитрий Шатунов. В России предложили создать единый бесплатный национальный ИИ-сервис для всех граждан. С инициатив...",
+    "date": "2026-12-16",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Системные требования Stranger Than Heaven: для 1080p и 60 FPS понадобится RTX 4070",
+    "link": "https://hi-tech.mail.ru/news/163609-sistemnye-trebovaniya-stranger-than-heaven/",
+    "desc": "Минимальные и рекомендуемые системные требования Stranger Than Heaven: процессор, видеокарта, оперативная память и место на диске. Студия RGG Studio, создатель серии Yakuza, опубликовала в Steam системные требования Stranger Than Heaven. Для игры в разрешении 1080p при 60 кадрах в секунду разрабо...",
+    "date": "2026-12-16",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
   },
   {
     "title": "Home AI-lone",
@@ -275,6 +395,16 @@
     "desc": "",
     "date": "2026-12-15",
     "source": "UX Collective",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "MNT Research: AI Policy",
+    "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+    "desc": "Comments",
+    "date": "2026-12-15",
+    "source": "Lobsters",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -2235,6 +2365,16 @@
     "desc": "«Вспомни, как я люблю оформлять документы». «Покажи, где я попросил это изменить». «Открой версию, которую я утвердил». Для меня это три способа сказать «ты же помнишь?». Для агента — три разных задания. В первом я буду доволен, если он начнёт документ с короткого вывода. Во втором мне нужна моя ...",
     "date": "2026-12-03",
     "source": "Habr ML",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Китайские GPU и их готовность к реальным корпоративным ИИ-проектам",
+    "link": "https://habr.com/ru/companies/rubytech/articles/1115406/",
+    "desc": "Привет, Хабр! В начале недели прошла очередная конференция Highload++ 2026, на которой, кроме докладов, мастер-классов и круглых столов была и дискуссионная секция — мы говорили про китайские графические ускорители и про то, что сдерживает их массовое внедрение уже сейчас. С нашей стороны в дебат...",
+    "date": "2026-12-03",
+    "source": "Habr NLP",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
