@@ -1,29 +1,27 @@
 {
- "updated": "18.12.2026, 16:26",
- "runs": 462,
- "total_rejected": 1328076,
+ "updated": "18.12.2026, 18:05",
+ "runs": 463,
+ "total_rejected": 1329336,
  "last_run": {
-  "total": 1283,
+  "total": 1260,
   "by_reason": {
-   "нет признака ИИ": 942,
-   "стоп-слово (бытовая техника)": 130,
-   "повтор": 89,
+   "нет признака ИИ": 932,
+   "стоп-слово (бытовая техника)": 161,
+   "повтор": 91,
    "не ИИ-профессия": 46,
-   "нет признака ИИ или сайта": 36,
-   "нет признака ИИ или ML": 28,
-   "реклама или SEO, а не разработка": 7,
+   "нет признака ИИ или ML": 25,
    "курсы или обучение, а не вакансия": 5
   }
  },
  "by_reason": {
-  "нет признака ИИ": 1119105,
-  "стоп-слово (бытовая техника)": 70190,
+  "нет признака ИИ": 1120037,
+  "стоп-слово (бытовая техника)": 70351,
   "не удалённая работа": 61186,
-  "повтор": 26471,
-  "не ИИ-профессия": 21176,
+  "повтор": 26562,
+  "не ИИ-профессия": 21222,
   "нет признака ИИ или сайта": 13752,
-  "нет признака ИИ или ML": 9088,
-  "курсы или обучение, а не вакансия": 4660,
+  "нет признака ИИ или ML": 9113,
+  "курсы или обучение, а не вакансия": 4665,
   "реклама или SEO, а не разработка": 1528,
   "реклама в ИИ-теге": 855,
   "не ИИ-профессия (слово в описании)": 38,
@@ -38,7 +36,7 @@
    "link": "https://hh.ru/vacancy/134704649",
    "first": "2026-09-18",
    "last": "2026-12-18",
-   "count": 4272
+   "count": 4286
   },
   {
    "title": "Машинист железнодорожно-строительной машины (с обучением)",
@@ -92,7 +90,7 @@
    "link": "https://habr.com/ru/articles/1076288/?utm_campaign=1076288&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-09-18",
    "last": "2026-12-18",
-   "count": 928
+   "count": 929
   },
   {
    "title": "Инженер - системный программист",
@@ -110,7 +108,7 @@
    "link": "https://hh.ru/vacancy/138652446",
    "first": "2026-10-20",
    "last": "2026-12-18",
-   "count": 689
+   "count": 690
   },
   {
    "title": "Новая отечественная Figma — Linia",
@@ -119,7 +117,7 @@
    "link": "https://habr.com/ru/articles/1088014/?utm_campaign=1088014&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-09-30",
    "last": "2026-12-18",
-   "count": 684
+   "count": 686
   },
   {
    "title": "Делаем веб-дизайнерские референсы с помощью ИИ",
@@ -128,7 +126,7 @@
    "link": "https://habr.com/ru/companies/studyai/articles/1092428/?utm_campaign=1092428&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-10-11",
    "last": "2026-12-18",
-   "count": 634
+   "count": 636
   },
   {
    "title": "Умрёт ли профессия дизайнера из‑за ИИ? Реальная ситуация в индустрии",
@@ -137,7 +135,7 @@
    "link": "https://habr.com/ru/articles/1098332/?utm_campaign=1098332&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-10-24",
    "last": "2026-12-18",
-   "count": 483
+   "count": 485
   },
   {
    "title": "Вайбкодинг против старой школы: что делать дизайнерам в эпоху ИИ?",
@@ -146,7 +144,7 @@
    "link": "",
    "first": "2026-11-01",
    "last": "2026-12-18",
-   "count": 445
+   "count": 447
   },
   {
    "title": "Топ нейросетей для кода и генерации сайтов: тестируем на одном ТЗ",
@@ -155,7 +153,7 @@
    "link": "https://habr.com/ru/companies/bothub/articles/1096360/?utm_campaign=1096360&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-10-20",
    "last": "2026-12-18",
-   "count": 410
+   "count": 412
   },
   {
    "title": "Showcasing Startups on Replit",
@@ -164,7 +162,7 @@
    "link": "https://replit.com/blog/startup-showcase-2023-12-13",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 392
+   "count": 396
   },
   {
    "title": "Проверяем промышленный интерфейс на прочность: шпаргалка для UX‑дизайнеров",
@@ -173,7 +171,16 @@
    "link": "https://habr.com/ru/articles/1100336/?utm_campaign=1100336&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-18",
-   "count": 333
+   "count": 335
+  },
+  {
+   "title": "Менеджер по продажам обучения нейросетям (AI / GPT / ПРОМТы)",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/138504029",
+   "first": "2026-11-04",
+   "last": "2026-12-18",
+   "count": 308
   },
   {
    "title": "Инженер по защите информации",
@@ -203,22 +210,13 @@
    "count": 304
   },
   {
-   "title": "Менеджер по продажам обучения нейросетям (AI / GPT / ПРОМТы)",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/138504029",
-   "first": "2026-11-04",
-   "last": "2026-12-18",
-   "count": 303
-  },
-  {
    "title": "Grid и Layout + контроль в Figma",
    "source": "Habr Веб-дизайн",
    "reason": "нет признака ИИ",
    "link": "https://habr.com/ru/articles/1109640/?utm_campaign=1109640&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-19",
    "last": "2026-12-18",
-   "count": 293
+   "count": 295
   },
   {
    "title": "22 страницы за один рабочий день: как я сделала редизайн сайта с ИИ, не будучи дизайнером",
@@ -227,7 +225,7 @@
    "link": "https://habr.com/ru/articles/1103800/?utm_campaign=1103800&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-18",
-   "count": 282
+   "count": 284
   },
   {
    "title": "Домашняя страница BTDigg Недавно я себе поменял язык интерфейса на русский на всех устройствах, ибо решил что английский...",
@@ -236,7 +234,7 @@
    "link": "https://habr.com/ru/articles/1100812/?utm_campaign=1100812&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-18",
-   "count": 282
+   "count": 284
   },
   {
    "title": "Новый интерфейс для ВК Видео",
@@ -245,7 +243,7 @@
    "link": "https://habr.com/ru/articles/1099276/?utm_campaign=1099276&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-18",
-   "count": 282
+   "count": 284
   },
   {
    "title": "Представлен ИИ-скилл leanrea размером 8 КБ, который помогает Codex, Claude Code, Cursor, Gemini CLI и OpenCode...",
@@ -254,7 +252,7 @@
    "link": "https://habr.com/ru/articles/1096196/?utm_campaign=1096196&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-18",
-   "count": 282
+   "count": 284
   },
   {
    "title": "Штрафы от Роскомнадзора и ФАС за нарушения, допускаемые на сайте",
@@ -263,7 +261,7 @@
    "link": "https://habr.com/ru/articles/1088012/?utm_campaign=1088012&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-18",
-   "count": 282
+   "count": 284
   },
   {
    "title": "Ведущий инженер по машинному обучению",
@@ -281,7 +279,7 @@
    "link": "https://hh.ru/vacancy/139482712",
    "first": "2026-11-13",
    "last": "2026-12-18",
-   "count": 245
+   "count": 249
   },
   {
    "title": "Представлен онлайн проект с отображением часов в браузере в разных вариациях. Вот как автор проекта пояснил эту...",
@@ -290,7 +288,7 @@
    "link": "https://habr.com/ru/articles/1097936/?utm_campaign=1097936&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-17",
    "last": "2026-12-18",
-   "count": 222
+   "count": 224
   },
   {
    "title": "Старший менеджер по работе с клиентами",
@@ -308,6 +306,15 @@
    "link": "https://habr.com/ru/articles/1110654/?utm_campaign=1110654&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-22",
    "last": "2026-12-18",
+   "count": 204
+  },
+  {
+   "title": "Как алгоритмы соцсетей ухудшили UX и привели к деградации визуального вкуса пользователя",
+   "source": "Habr Веб-дизайн",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1112450/?utm_campaign=1112450&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-11-27",
+   "last": "2026-12-18",
    "count": 202
   },
   {
@@ -320,22 +327,13 @@
    "count": 201
   },
   {
-   "title": "Как алгоритмы соцсетей ухудшили UX и привели к деградации визуального вкуса пользователя",
-   "source": "Habr Веб-дизайн",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1112450/?utm_campaign=1112450&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-11-27",
-   "last": "2026-12-18",
-   "count": 200
-  },
-  {
    "title": "Юридические документы на сайте: что и как размещаем?",
    "source": "Habr Веб-дизайн",
    "reason": "нет признака ИИ",
    "link": "https://habr.com/ru/articles/1096968/?utm_campaign=1096968&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 198
+   "count": 200
   },
   {
    "title": "Представлен открытый проект Doory (бесплатная альтернатива Canva). Это полноценный графический редактор, работающий...",
@@ -344,7 +342,7 @@
    "link": "https://habr.com/ru/articles/1093306/?utm_campaign=1093306&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 198
+   "count": 200
   },
   {
    "title": "CSS Anchor Positioning в картинках",
@@ -353,7 +351,7 @@
    "link": "https://habr.com/ru/articles/1092540/?utm_campaign=1092540&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 198
+   "count": 200
   },
   {
    "title": "Представлен открытый проект Liquid Glass. Это решение добавляет жидкое стекло от Apple в веб‑продукты и...",
@@ -362,7 +360,7 @@
    "link": "https://habr.com/ru/articles/1092406/?utm_campaign=1092406&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 198
+   "count": 200
   },
   {
    "title": "Представлен шрифт C64 Keyboard, воссозданный по фотографиям классических клавиш ретро-ПК Commodore 64 из 1982 года....",
@@ -371,7 +369,7 @@
    "link": "https://habr.com/ru/articles/1091520/?utm_campaign=1091520&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 198
+   "count": 200
   },
   {
    "title": "Дизайн-тренажер: куда ведет кнопка «Назад»",
@@ -380,7 +378,7 @@
    "link": "https://habr.com/ru/articles/1091350/?utm_campaign=1091350&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 198
+   "count": 200
   },
   {
    "title": "BMC на разных экранах: как мы делали адаптив без готовых макетов",
@@ -389,7 +387,7 @@
    "link": "https://habr.com/ru/companies/openyard/articles/1089472/?utm_campaign=1089472&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 198
+   "count": 200
   },
   {
    "title": "Klark, часть 2: новый интерфейс, исправление существующих ошибок и аудит собственных прав",
@@ -398,7 +396,7 @@
    "link": "https://habr.com/ru/articles/1090096/?utm_campaign=1090096&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 198
+   "count": 200
   },
   {
    "title": "Почему хорошего UX недостаточно: дизайнеру нужно уметь объяснять свои решения",
@@ -407,7 +405,7 @@
    "link": "https://habr.com/ru/articles/1089516/?utm_campaign=1089516&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 198
+   "count": 200
   },
   {
    "title": "Как писать стили в 2026: CSS Modules, CSS‑in‑JS, Tailwind и zero‑runtime",
@@ -416,7 +414,7 @@
    "link": "https://habr.com/ru/companies/codesrc_it/articles/1087562/?utm_campaign=1087562&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 198
+   "count": 200
   },
   {
    "title": "Как я предсказал просмотры на Хабре через ML",
@@ -425,7 +423,7 @@
    "link": "https://habr.com/ru/articles/1104972/?utm_campaign=1104972&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-08",
    "last": "2026-12-18",
-   "count": 187
+   "count": 188
   },
   {
    "title": "Как перестать жечь токены в Claude Code при работе с Figma MCP — инструкция для дизайнеров",
@@ -434,7 +432,7 @@
    "link": "",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 182
+   "count": 183
   },
   {
    "title": "Менеджер маркетплейсов",
@@ -452,7 +450,7 @@
    "link": "https://habr.com/ru/companies/vktech/articles/1109358/?utm_campaign=1109358&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-19",
    "last": "2026-12-18",
-   "count": 156
+   "count": 157
   },
   {
    "title": "Специалист по маркетингу",
@@ -470,7 +468,34 @@
    "link": "https://hh.ru/vacancy/139704325",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 145
+   "count": 146
+  },
+  {
+   "title": "Институт цвета Pantone объявил цвет 2027 года — Aqua Splash («Всплеск воды»)",
+   "source": "Habr Веб-дизайн",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1114814/",
+   "first": "2026-12-02",
+   "last": "2026-12-18",
+   "count": 144
+  },
+  {
+   "title": "Иконки шрифтовые или обычные квадратные?",
+   "source": "Habr Веб-дизайн",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1114720/",
+   "first": "2026-12-02",
+   "last": "2026-12-18",
+   "count": 144
+  },
+  {
+   "title": "Почему Premium‑интерфейсы часто нарушают правила «хорошего UX»: 7 принципов проектирования дорогих продуктов",
+   "source": "Habr Веб-дизайн",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1114698/",
+   "first": "2026-12-02",
+   "last": "2026-12-18",
+   "count": 144
   },
   {
    "title": "Дизайнер",
@@ -488,7 +513,7 @@
    "link": "",
    "first": "2026-11-09",
    "last": "2026-12-18",
-   "count": 142
+   "count": 143
   },
   {
    "title": "В команде Together AI представили открытый проект Hallmark — скилл для Claude Code, Codex и других...",
@@ -497,7 +522,7 @@
    "link": "",
    "first": "2026-11-10",
    "last": "2026-12-18",
-   "count": 141
+   "count": 142
   },
   {
    "title": "Готов ли российский e-com и финтех к ИИ-агентам? Обзор 424 рыночных продуктов",
@@ -506,34 +531,7 @@
    "link": "https://habr.com/ru/articles/1104816/?utm_campaign=1104816&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-10",
    "last": "2026-12-18",
-   "count": 141
-  },
-  {
-   "title": "Институт цвета Pantone объявил цвет 2027 года — Aqua Splash («Всплеск воды»)",
-   "source": "Habr Веб-дизайн",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1114814/",
-   "first": "2026-12-02",
-   "last": "2026-12-18",
-   "count": 141
-  },
-  {
-   "title": "Иконки шрифтовые или обычные квадратные?",
-   "source": "Habr Веб-дизайн",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1114720/",
-   "first": "2026-12-02",
-   "last": "2026-12-18",
-   "count": 141
-  },
-  {
-   "title": "Почему Premium‑интерфейсы часто нарушают правила «хорошего UX»: 7 принципов проектирования дорогих продуктов",
-   "source": "Habr Веб-дизайн",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1114698/",
-   "first": "2026-12-02",
-   "last": "2026-12-18",
-   "count": 141
+   "count": 142
   },
   {
    "title": "Цвета, которые HABR ненавидит",
@@ -542,7 +540,7 @@
    "link": "https://habr.com/ru/articles/1115302/",
    "first": "2026-12-03",
    "last": "2026-12-18",
-   "count": 138
+   "count": 141
   },
   {
    "title": "Vercel completes ISO/IEC 42001:2023 certification",
@@ -560,7 +558,7 @@
    "link": "https://replit.com/blog/helloworld",
    "first": "2026-11-27",
    "last": "2026-12-18",
-   "count": 125
+   "count": 126
   },
   {
    "title": "Junior Data Scientist",
@@ -569,7 +567,7 @@
    "link": "https://hh.ru/vacancy/139692537",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 108
+   "count": 109
   },
   {
    "title": "Токены жгут быстрее, чем успевают строить дата‑центры",
@@ -578,7 +576,7 @@
    "link": "https://habr.com/ru/companies/bothub/articles/1108774/?utm_campaign=1108774&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-18",
    "last": "2026-12-18",
-   "count": 107
+   "count": 108
   },
   {
    "title": "Как Bybit заблокировал мне единственный счет и карту заграницей",
@@ -587,7 +585,7 @@
    "link": "https://habr.com/ru/articles/1086458/?utm_campaign=1086458&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-18",
    "last": "2026-12-18",
-   "count": 107
+   "count": 108
   },
   {
    "title": "Биржа Инфостарта: новые задачи по 1С за 12-18 августа На Бирже заказов Инфостарта появиись новые задачи для...",
@@ -596,7 +594,7 @@
    "link": "https://habr.com/ru/companies/infostart/articles/1072168/?utm_campaign=1072168&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-18",
    "last": "2026-12-18",
-   "count": 107
+   "count": 108
   },
   {
    "title": "Я фрилансер, и я уйду, как только заказчик захочет меня контролировать",
@@ -605,7 +603,7 @@
    "link": "https://habr.com/ru/companies/projecto/articles/1061712/?utm_campaign=1061712&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-18",
    "last": "2026-12-18",
-   "count": 107
+   "count": 108
   },
   {
    "title": "От табуретки до роевой агентной [операционной?] системы",
@@ -614,7 +612,7 @@
    "link": "https://habr.com/ru/articles/1105070/",
    "first": "2026-12-02",
    "last": "2026-12-18",
-   "count": 103
+   "count": 105
   },
   {
    "title": "FinOps для GPU или кто платит за праздник",
@@ -623,7 +621,7 @@
    "link": "https://habr.com/ru/articles/1111644/?utm_campaign=1111644&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-25",
    "last": "2026-12-18",
-   "count": 102
+   "count": 103
   },
   {
    "title": "A New Community For In-House UX People",
@@ -632,7 +630,7 @@
    "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 99
+   "count": 100
   },
   {
    "title": "Modern CSS Might Make Your Front-End More Complex",
@@ -641,7 +639,25 @@
    "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
    "first": "2026-11-20",
    "last": "2026-12-18",
-   "count": 99
+   "count": 100
+  },
+  {
+   "title": "Когда базовые принципы качественного UX становятся догмой или ловушкой: куда исчезает авторский почерк дизайнера",
+   "source": "Habr Веб-дизайн",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1117502/",
+   "first": "2026-12-09",
+   "last": "2026-12-18",
+   "count": 90
+  },
+  {
+   "title": "Bitrix24 SDK: Король умер, да здравствует король",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1111340/?utm_campaign=1111340&utm_source=habrahabr&utm_medium=rss",
+   "first": "2026-11-24",
+   "last": "2026-12-18",
+   "count": 89
   },
   {
    "title": "Ассистент менеджера по продажам / Специалист по сопровождению клиентов",
@@ -653,31 +669,13 @@
    "count": 88
   },
   {
-   "title": "Bitrix24 SDK: Король умер, да здравствует король",
-   "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1111340/?utm_campaign=1111340&utm_source=habrahabr&utm_medium=rss",
-   "first": "2026-11-24",
-   "last": "2026-12-18",
-   "count": 88
-  },
-  {
-   "title": "Когда базовые принципы качественного UX становятся догмой или ловушкой: куда исчезает авторский почерк дизайнера",
-   "source": "Habr Веб-дизайн",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1117502/",
-   "first": "2026-12-09",
-   "last": "2026-12-18",
-   "count": 87
-  },
-  {
    "title": "Сценарист reels/коротких вертикальных видео",
    "source": "hh.ru",
    "reason": "нет признака ИИ или ML",
    "link": "https://hh.ru/vacancy/139766180",
    "first": "2026-11-23",
    "last": "2026-12-18",
-   "count": 80
+   "count": 81
   },
   {
    "title": "От категорийных весогабаритов к ML: как создаём модели, чтобы точнее предсказывать стоимость доставки на Авито",
@@ -695,7 +693,7 @@
    "link": "https://habr.com/ru/companies/aenix/articles/1115542/",
    "first": "2026-12-03",
    "last": "2026-12-18",
-   "count": 75
+   "count": 76
   },
   {
    "title": "Менеджер по продажам обучения по Нейросетям для детей",
@@ -704,7 +702,7 @@
    "link": "https://hh.ru/vacancy/139431118",
    "first": "2026-12-03",
    "last": "2026-12-18",
-   "count": 69
+   "count": 71
   },
   {
    "title": "DBaaS в VMware Cloud Director: как связаны Data Solutions Extension и Data Services Manager",
@@ -713,7 +711,7 @@
    "link": "https://habr.com/ru/companies/cloud4y/articles/1109836/?utm_campaign=1109836&utm_source=habrahabr&utm_medium=rss",
    "first": "2026-11-27",
    "last": "2026-12-18",
-   "count": 67
+   "count": 68
   },
   {
    "title": "Стратегии TradingView: можно ли на них заработать?",
@@ -722,7 +720,7 @@
    "link": "https://habr.com/ru/articles/1114636/",
    "first": "2026-12-02",
    "last": "2026-12-18",
-   "count": 65
+   "count": 66
   },
   {
    "title": "Delta Lake без привязки к Databricks: Spark, Flink, Trino и delta-rs",
@@ -730,6 +728,15 @@
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/companies/piter/articles/1115502/",
    "first": "2026-12-03",
+   "last": "2026-12-18",
+   "count": 65
+  },
+  {
+   "title": "Консультант по выбору курсов (ИИ)/Менеджер вводного урока",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140550469",
+   "first": "2026-12-16",
    "last": "2026-12-18",
    "count": 64
   },
@@ -743,22 +750,13 @@
    "count": 63
   },
   {
-   "title": "Консультант по выбору курсов (ИИ)/Менеджер вводного урока",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140550469",
-   "first": "2026-12-16",
-   "last": "2026-12-18",
-   "count": 58
-  },
-  {
    "title": "Прожорливые SQL-запросы, Flink с напильником и зоопарк Dockerfile",
    "source": "Habr ML",
    "reason": "нет признака ИИ",
    "link": "https://habr.com/ru/companies/X5Tech/articles/1114038/",
    "first": "2026-12-02",
    "last": "2026-12-18",
-   "count": 57
+   "count": 58
   },
   {
    "title": "Вредные советы: как создать худший на свете MCP-сервер",
@@ -766,6 +764,15 @@
    "reason": "нет признака ИИ",
    "link": "https://habr.com/ru/articles/1116046/",
    "first": "2026-12-05",
+   "last": "2026-12-18",
+   "count": 57
+  },
+  {
+   "title": "Искусственный интеллект и дефицит естественного. Что происходит с UI/UX-дизайном?",
+   "source": "Habr AI Новости",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-09",
    "last": "2026-12-18",
    "count": 56
   },
@@ -776,7 +783,7 @@
    "link": "https://habr.com/ru/articles/1115208/",
    "first": "2026-12-03",
    "last": "2026-12-18",
-   "count": 54
+   "count": 55
   },
   {
    "title": "Canva сократила расходы на ИИ для проверки изображений на 85%",
@@ -785,16 +792,7 @@
    "link": "",
    "first": "2026-12-03",
    "last": "2026-12-18",
-   "count": 54
-  },
-  {
-   "title": "Искусственный интеллект и дефицит естественного. Что происходит с UI/UX-дизайном?",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-09",
-   "last": "2026-12-18",
-   "count": 54
+   "count": 55
   },
   {
    "title": "Kasya-embed-150M: русский эмбеддер на 150M параметров, первый на ruMTEB среди моделей до 1B",
@@ -803,7 +801,7 @@
    "link": "https://habr.com/ru/articles/1118568/",
    "first": "2026-12-10",
    "last": "2026-12-18",
-   "count": 52
+   "count": 53
   },
   {
    "title": "Детектор турецкого придрался к нашему словарю: какой крымскотатарский «правильный»",
@@ -812,7 +810,7 @@
    "link": "https://habr.com/ru/articles/1117594/",
    "first": "2026-12-08",
    "last": "2026-12-18",
-   "count": 51
+   "count": 52
   },
   {
    "title": "Старший специалист по разметке данных",
@@ -830,25 +828,7 @@
    "link": "https://habr.com/ru/companies/ru_mts/articles/1115056/",
    "first": "2026-12-02",
    "last": "2026-12-18",
-   "count": 49
-  },
-  {
-   "title": "AutoOntic: строим качественную онтологию для графа знаний на основе одних лишь текстов",
-   "source": "Habr AI",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/airi/articles/1114002/",
-   "first": "2026-12-08",
-   "last": "2026-12-18",
-   "count": 48
-  },
-  {
-   "title": "Автор студенческих работ (Технологические машины и оборудование/нефтегазовое дело)",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140015729",
-   "first": "2026-12-01",
-   "last": "2026-12-18",
-   "count": 48
+   "count": 50
   },
   {
    "title": "Forward Deployed Engineer",
@@ -857,7 +837,25 @@
    "link": "https://hh.ru/vacancy/140266013",
    "first": "2026-12-08",
    "last": "2026-12-18",
-   "count": 48
+   "count": 50
+  },
+  {
+   "title": "AutoOntic: строим качественную онтологию для графа знаний на основе одних лишь текстов",
+   "source": "Habr AI",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/airi/articles/1114002/",
+   "first": "2026-12-08",
+   "last": "2026-12-18",
+   "count": 49
+  },
+  {
+   "title": "Автор студенческих работ (Технологические машины и оборудование/нефтегазовое дело)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140015729",
+   "first": "2026-12-01",
+   "last": "2026-12-18",
+   "count": 49
   },
   {
    "title": "Уплотнение оперативной памяти на Linux-узлах: стендовые замеры и расчёт экономики для ЦОД",
@@ -866,7 +864,7 @@
    "link": "https://habr.com/ru/articles/1114460/",
    "first": "2026-12-02",
    "last": "2026-12-18",
-   "count": 47
+   "count": 48
   },
   {
    "title": "Объект, тест, проверка: универсальный доменный разбор Data Quality",
@@ -875,7 +873,7 @@
    "link": "https://habr.com/ru/companies/rostelecom/articles/1114452/",
    "first": "2026-12-02",
    "last": "2026-12-18",
-   "count": 47
+   "count": 48
   },
   {
    "title": "Стоит ли переписывать критичные узлы сразу на Assembler? Взгляд сквозь призму 400+ бенчмарков",
@@ -884,7 +882,7 @@
    "link": "https://habr.com/ru/articles/1113620/",
    "first": "2026-12-02",
    "last": "2026-12-18",
-   "count": 47
+   "count": 48
   },
   {
    "title": "How do you build securely when AI is writing more of the code?",
@@ -893,7 +891,7 @@
    "link": "",
    "first": "2026-12-03",
    "last": "2026-12-18",
-   "count": 46
+   "count": 47
   },
   {
    "title": "Практическое руководство по платформе данных: Trino, Hive Metastore, ClickHouse и Redash на примерах сети кофеен",
@@ -902,7 +900,7 @@
    "link": "https://habr.com/ru/companies/selectel/articles/1115142/",
    "first": "2026-12-03",
    "last": "2026-12-18",
-   "count": 46
+   "count": 47
   },
   {
    "title": "Менеджер по персоналу",
@@ -911,7 +909,7 @@
    "link": "https://hh.ru/vacancy/140007313",
    "first": "2026-12-01",
    "last": "2026-12-18",
-   "count": 45
+   "count": 46
   },
   {
    "title": "От QR-кода до одного EXE: как я сделал программу для передачи файлов между телефоном и компьютером",
@@ -920,7 +918,7 @@
    "link": "https://habr.com/ru/articles/1114206/",
    "first": "2026-12-04",
    "last": "2026-12-18",
-   "count": 44
+   "count": 45
   },
   {
    "title": "На свое первое ML-соревнование я пришел с Claude Code и выиграл трек Cloud.ru",
@@ -929,7 +927,7 @@
    "link": "https://habr.com/ru/companies/cloud_ru/articles/1118528/",
    "first": "2026-12-10",
    "last": "2026-12-18",
-   "count": 44
+   "count": 45
   },
   {
    "title": "Записки нейроманта №01. Почему RAG для меня мёртв?",
@@ -937,6 +935,15 @@
    "reason": "нет признака ИИ",
    "link": "https://habr.com/ru/articles/1119220/",
    "first": "2026-12-13",
+   "last": "2026-12-18",
+   "count": 45
+  },
+  {
+   "title": "SMM-специалист / AI-наставник (нейросети)",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/139745617",
+   "first": "2026-12-03",
    "last": "2026-12-18",
    "count": 44
   },
@@ -959,13 +966,13 @@
    "count": 43
   },
   {
-   "title": "SMM-специалист / AI-наставник (нейросети)",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/139745617",
-   "first": "2026-12-03",
+   "title": "Новогодний баннер, который видят не все: четыре места, где ломается праздничная графика",
+   "source": "Habr Веб-дизайн",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1100228/",
+   "first": "2026-12-15",
    "last": "2026-12-18",
-   "count": 43
+   "count": 42
   },
   {
    "title": "Дизайнер машинной вышивки",
@@ -974,7 +981,7 @@
    "link": "https://hh.ru/vacancy/139640643",
    "first": "2026-12-03",
    "last": "2026-12-18",
-   "count": 40
+   "count": 41
   },
   {
    "title": "Дизайнер машинной вышивки Wilcom",
@@ -983,7 +990,7 @@
    "link": "https://hh.ru/vacancy/139687668",
    "first": "2026-12-03",
    "last": "2026-12-18",
-   "count": 40
+   "count": 41
   },
   {
    "title": "[Перевод] Qwen4-35B-A3B против Qwen3.6: тестирование на шести конфигурациях домашнего ПК",
@@ -992,25 +999,7 @@
    "link": "https://habr.com/ru/articles/1117944/",
    "first": "2026-12-10",
    "last": "2026-12-18",
-   "count": 39
-  },
-  {
-   "title": "Новогодний баннер, который видят не все: четыре места, где ломается праздничная графика",
-   "source": "Habr Веб-дизайн",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1100228/",
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 39
-  },
-  {
-   "title": "педагог дополнительного образования",
-   "source": "Работа России",
-   "reason": "не удалённая работа",
-   "link": "https://trudvsem.ru/vacancy/card/1033600022345/7155f488-493c-11f1-b4d8-b7a0ba5a93f0",
-   "first": "2026-12-09",
-   "last": "2026-12-18",
-   "count": 36
+   "count": 40
   },
   {
    "title": "Из чего складывается цифровой стек компании и за что она готова платить",
@@ -1019,7 +1008,7 @@
    "link": "https://habr.com/ru/companies/infostart/articles/1116842/",
    "first": "2026-12-08",
    "last": "2026-12-18",
-   "count": 36
+   "count": 37
   },
   {
    "title": "RAG-системы. Часть II: расчёт GPU-ресурсов для моделей векторизации",
@@ -1028,7 +1017,7 @@
    "link": "https://habr.com/ru/companies/itglobalcom/articles/1118346/",
    "first": "2026-12-10",
    "last": "2026-12-18",
-   "count": 36
+   "count": 37
   },
   {
    "title": "Личный помощник руководителя",
@@ -1036,6 +1025,15 @@
    "reason": "нет признака ИИ или ML",
    "link": "https://hh.ru/vacancy/139979602",
    "first": "2026-12-03",
+   "last": "2026-12-18",
+   "count": 37
+  },
+  {
+   "title": "педагог дополнительного образования",
+   "source": "Работа России",
+   "reason": "не удалённая работа",
+   "link": "https://trudvsem.ru/vacancy/card/1033600022345/7155f488-493c-11f1-b4d8-b7a0ba5a93f0",
+   "first": "2026-12-09",
    "last": "2026-12-18",
    "count": 36
   },
@@ -1055,7 +1053,7 @@
    "link": "",
    "first": "2026-12-08",
    "last": "2026-12-18",
-   "count": 34
+   "count": 35
   },
   {
    "title": "Figma больше не нужна, ИИ делает все. А теперь к реальности",
@@ -1063,6 +1061,24 @@
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/articles/1117496/",
    "first": "2026-12-09",
+   "last": "2026-12-18",
+   "count": 34
+  },
+  {
+   "title": "Qwen4 подмешивает чужие слова в половину ответов. Проверил движки, кванты и сэмплинг на 15 языках — дело не в них",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 34
+  },
+  {
+   "title": "Специалист по обучению (со знанием английского языка)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140549109",
+   "first": "2026-12-16",
    "last": "2026-12-18",
    "count": 33
   },
@@ -1073,25 +1089,7 @@
    "link": "",
    "first": "2026-12-15",
    "last": "2026-12-18",
-   "count": 31
-  },
-  {
-   "title": "Практикант по развитию партнёрств (Business Development)",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140484361",
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 30
-  },
-  {
-   "title": "Специалист по обучению (со знанием английского языка)",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140549109",
-   "first": "2026-12-16",
-   "last": "2026-12-18",
-   "count": 30
+   "count": 32
   },
   {
    "title": "Программист",
@@ -1100,16 +1098,16 @@
    "link": "https://hh.ru/vacancy/140556773",
    "first": "2026-12-16",
    "last": "2026-12-18",
-   "count": 30
+   "count": 32
   },
   {
-   "title": "Qwen4 подмешивает чужие слова в половину ответов. Проверил движки, кванты и сэмплинг на 15 языках — дело не в них",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-17",
+   "title": "Практикант по развитию партнёрств (Business Development)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140484361",
+   "first": "2026-12-15",
    "last": "2026-12-18",
-   "count": 30
+   "count": 31
   },
   {
    "title": "UGC-креатор / рилсмейкер / контент-креатор в онлайн-университет по нейросетям",
@@ -1118,7 +1116,7 @@
    "link": "https://hh.ru/vacancy/140077257",
    "first": "2026-12-05",
    "last": "2026-12-18",
-   "count": 29
+   "count": 30
   },
   {
    "title": "ИИ-стоматолог часть 3",
@@ -1127,7 +1125,7 @@
    "link": "https://habr.com/ru/articles/1120510/",
    "first": "2026-12-15",
    "last": "2026-12-18",
-   "count": 28
+   "count": 29
   },
   {
    "title": "Я сделал детектор ИИ-текста для русского языка и проверил его на 113 дипломах, написанных до ChatGPT",
@@ -1136,7 +1134,7 @@
    "link": "",
    "first": "2026-12-16",
    "last": "2026-12-18",
-   "count": 28
+   "count": 29
   },
   {
    "title": "Как я решаю проблему багов ИИ",
@@ -1145,7 +1143,7 @@
    "link": "https://habr.com/ru/articles/1118106/",
    "first": "2026-12-10",
    "last": "2026-12-18",
-   "count": 27
+   "count": 28
   },
   {
    "title": "Харнесс в Нейроюристе: от консультаций к решению юридических задач",
@@ -1153,6 +1151,60 @@
    "reason": "нет признака ИИ",
    "link": "https://habr.com/ru/companies/yandex/articles/1118054/",
    "first": "2026-12-11",
+   "last": "2026-12-18",
+   "count": 28
+  },
+  {
+   "title": "Update on the May 2026 GitHub security incident",
+   "source": "GitHub Blog",
+   "reason": "нет признака ИИ",
+   "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 28
+  },
+  {
+   "title": "GitHub availability report: November 2026",
+   "source": "GitHub Blog",
+   "reason": "нет признака ИИ",
+   "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 28
+  },
+  {
+   "title": "12 years of the GitHub Security Bug Bounty program",
+   "source": "GitHub Blog",
+   "reason": "нет признака ИИ",
+   "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 28
+  },
+  {
+   "title": "Шукшин не алтайский",
+   "source": "Habr NLP",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1119114/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 28
+  },
+  {
+   "title": "Кодинг-агенты, скворечники и будущее разработки",
+   "source": "Habr AI",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1119162/",
+   "first": "2026-12-13",
+   "last": "2026-12-18",
+   "count": 27
+  },
+  {
+   "title": "Рекрутер / HR-специалист в AI Edtech",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140254176",
+   "first": "2026-12-08",
    "last": "2026-12-18",
    "count": 27
   },
@@ -1166,67 +1218,13 @@
    "count": 26
   },
   {
-   "title": "Кодинг-агенты, скворечники и будущее разработки",
-   "source": "Habr AI",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1119162/",
-   "first": "2026-12-13",
-   "last": "2026-12-18",
-   "count": 26
-  },
-  {
-   "title": "Рекрутер / HR-специалист в AI Edtech",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140254176",
-   "first": "2026-12-08",
-   "last": "2026-12-18",
-   "count": 26
-  },
-  {
-   "title": "Update on the May 2026 GitHub security incident",
-   "source": "GitHub Blog",
-   "reason": "нет признака ИИ",
-   "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 26
-  },
-  {
-   "title": "GitHub availability report: November 2026",
-   "source": "GitHub Blog",
-   "reason": "нет признака ИИ",
-   "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 26
-  },
-  {
-   "title": "12 years of the GitHub Security Bug Bounty program",
-   "source": "GitHub Blog",
-   "reason": "нет признака ИИ",
-   "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 26
-  },
-  {
-   "title": "Шукшин не алтайский",
-   "source": "Habr NLP",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1119114/",
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 26
-  },
-  {
    "title": "Creative coding from algoraves to quantum computing",
    "source": "GitHub Eng",
    "reason": "повтор",
    "link": "",
    "first": "2026-12-10",
    "last": "2026-12-18",
-   "count": 25
+   "count": 26
   },
   {
    "title": "Делаем ассеты для игры в стиле ГТА с Nano Banana 2.1",
@@ -1235,7 +1233,7 @@
    "link": "https://habr.com/ru/companies/studyai/articles/1117936/",
    "first": "2026-12-11",
    "last": "2026-12-18",
-   "count": 25
+   "count": 26
   },
   {
    "title": "Четыре бланка на A4: как я автоматизировал проверку школьных работ",
@@ -1244,7 +1242,7 @@
    "link": "https://habr.com/ru/articles/1115216/",
    "first": "2026-12-15",
    "last": "2026-12-18",
-   "count": 25
+   "count": 26
   },
   {
    "title": "Новости: z-score по заголовкам и ранжирование",
@@ -1252,6 +1250,24 @@
    "reason": "нет признака ИИ",
    "link": "https://habr.com/ru/articles/1120862/",
    "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 26
+  },
+  {
+   "title": "Как поделить один GPU между несколькими LLM в Kubernetes и что получает каждая модель",
+   "source": "Habr ML",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/vktech/articles/1120432/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 25
+  },
+  {
+   "title": "Начальник автоколонны / руководитель грузового автопарка",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/139985502",
+   "first": "2026-12-03",
    "last": "2026-12-18",
    "count": 25
   },
@@ -1265,22 +1281,49 @@
    "count": 24
   },
   {
-   "title": "Как поделить один GPU между несколькими LLM в Kubernetes и что получает каждая модель",
+   "title": "Почему сжатие LLM не всегда ускоряет инференс и что с этим делать",
    "source": "Habr ML",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/vktech/articles/1120432/",
-   "first": "2026-12-15",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-17",
    "last": "2026-12-18",
    "count": 24
   },
   {
-   "title": "Начальник автоколонны / руководитель грузового автопарка",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/139985502",
-   "first": "2026-12-03",
+   "title": "Модель решений против LLM на 115 файлах с госзакупок: точнее, дешевле, но мимо порога калибровки",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-17",
    "last": "2026-12-18",
    "count": 24
+  },
+  {
+   "title": "Laya: зачем нужна нейросеть, которая не генерирует текст",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 24
+  },
+  {
+   "title": "Руководитель проектов (интернет-маркетинг)",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140339859",
+   "first": "2026-12-10",
+   "last": "2026-12-18",
+   "count": 23
+  },
+  {
+   "title": "Ассистент/младший менеджер маркетплейсов (WB|Ozon)",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140231456",
+   "first": "2026-12-10",
+   "last": "2026-12-18",
+   "count": 23
   },
   {
    "title": "Ищем хвостиков по фото: DS-инженер Авито о том, как создавался ХвостРадар",
@@ -1292,58 +1335,13 @@
    "count": 22
   },
   {
-   "title": "Руководитель проектов (интернет-маркетинг)",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140339859",
-   "first": "2026-12-10",
-   "last": "2026-12-18",
-   "count": 22
-  },
-  {
-   "title": "Ассистент/младший менеджер маркетплейсов (WB|Ozon)",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140231456",
-   "first": "2026-12-10",
-   "last": "2026-12-18",
-   "count": 22
-  },
-  {
-   "title": "Почему сжатие LLM не всегда ускоряет инференс и что с этим делать",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 22
-  },
-  {
-   "title": "Модель решений против LLM на 115 файлах с госзакупок: точнее, дешевле, но мимо порога калибровки",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 22
-  },
-  {
-   "title": "Laya: зачем нужна нейросеть, которая не генерирует текст",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 22
-  },
-  {
    "title": "Все еще Без лимитов и без привязки к ИИ-провайдеру: что выросло из Codex без лимитов",
    "source": "Habr AI",
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/articles/1120604/",
    "first": "2026-12-16",
    "last": "2026-12-18",
-   "count": 21
+   "count": 22
   },
   {
    "title": "Меньше, но точнее: как мы дообучили 26B-модель и обошли 744B-LLM в анализе клиентской обратной связи",
@@ -1351,6 +1349,51 @@
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/companies/alfa/articles/1120794/",
    "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 21
+  },
+  {
+   "title": "Надоело пропускать важные письма? — MailLens",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/articles/1120578/",
+   "first": "2026-12-16",
+   "last": "2026-12-18",
+   "count": 20
+  },
+  {
+   "title": "Хранение данных Greenplum в S3",
+   "source": "Habr Big Data",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/bcs_company/articles/1120434/",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 20
+  },
+  {
+   "title": "Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера",
+   "source": "Habr Open Source",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/aenix/articles/1121008/",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 20
+  },
+  {
+   "title": "Почему LLM никогда не перестанут врать: математика галлюцинаций без зубодробительных формул",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 20
+  },
+  {
+   "title": "Аутентичный ML для самых маленьких — нелинейная казна",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/companies/selectel/articles/1121308/",
+   "first": "2026-12-18",
    "last": "2026-12-18",
    "count": 20
   },
@@ -1364,42 +1407,6 @@
    "count": 19
   },
   {
-   "title": "Надоело пропускать важные письма? — MailLens",
-   "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1120578/",
-   "first": "2026-12-16",
-   "last": "2026-12-18",
-   "count": 19
-  },
-  {
-   "title": "Хранение данных Greenplum в S3",
-   "source": "Habr Big Data",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/bcs_company/articles/1120434/",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 18
-  },
-  {
-   "title": "Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера",
-   "source": "Habr Open Source",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/aenix/articles/1121008/",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 18
-  },
-  {
-   "title": "Почему LLM никогда не перестанут врать: математика галлюцинаций без зубодробительных формул",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 18
-  },
-  {
    "title": "llama.cpp на Vulkan и Radeon 890M: грабли, которые я собрал за полгода локального RAG",
    "source": "Habr ML",
    "reason": "повтор",
@@ -1409,10 +1416,46 @@
    "count": 18
   },
   {
-   "title": "Аутентичный ML для самых маленьких — нелинейная казна",
+   "title": "Morphism AI, часть третья: 92% виджетов переносит конвейер, а включать зеленый свет все равно пока рано",
+   "source": "Habr AI",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/glowbyte/articles/1120264/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 18
+  },
+  {
+   "title": "Как научить беспилотник смотреть по сторонам: разрабатываем компактный оптический детектор друзей в небе",
    "source": "Habr AI",
    "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/companies/selectel/articles/1121308/",
+   "link": "https://habr.com/ru/articles/1119166/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 18
+  },
+  {
+   "title": "Physical Intelligence показала π₁ — модель для управления роботами, которая выполняет задания по текстовым инструкциям",
+   "source": "Habr AI",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1121446/",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 18
+  },
+  {
+   "title": "Дайджест: новости за ноябрь и декабрь 2026",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/companies/cloud_ru/articles/1121412/",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 18
+  },
+  {
+   "title": "AvitoTech и цена автоматизации: Кривой алгоритм решил, а продавец должен угадать причину",
+   "source": "Habr AI",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1121388/",
    "first": "2026-12-18",
    "last": "2026-12-18",
    "count": 18
@@ -1445,20 +1488,29 @@
    "count": 17
   },
   {
-   "title": "Morphism AI, часть третья: 92% виджетов переносит конвейер, а включать зеленый свет все равно пока рано",
-   "source": "Habr AI",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/glowbyte/articles/1120264/",
-   "first": "2026-12-15",
+   "title": "Командный режим для нейросетей: Perplexity разрешила коллегам и ИИ‑агентам работать в одном чате",
+   "source": "Habr Веб-дизайн",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-14",
    "last": "2026-12-18",
    "count": 17
   },
   {
-   "title": "Как научить беспилотник смотреть по сторонам: разрабатываем компактный оптический детектор друзей в небе",
+   "title": "Что ChatGPT ищет в интернете, когда его спрашивают про ваш бизнес: 106 прогонов и 922 поисковых запроса",
+   "source": "Habr AI Новости",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-14",
+   "last": "2026-12-18",
+   "count": 17
+  },
+  {
+   "title": "Лучший язык для вайбкодинга",
    "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1119166/",
-   "first": "2026-12-15",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1120658/",
+   "first": "2026-12-16",
    "last": "2026-12-18",
    "count": 17
   },
@@ -1472,56 +1524,11 @@
    "count": 16
   },
   {
-   "title": "Командный режим для нейросетей: Perplexity разрешила коллегам и ИИ‑агентам работать в одном чате",
-   "source": "Habr Веб-дизайн",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-14",
-   "last": "2026-12-18",
-   "count": 16
-  },
-  {
-   "title": "Что ChatGPT ищет в интернете, когда его спрашивают про ваш бизнес: 106 прогонов и 922 поисковых запроса",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-14",
-   "last": "2026-12-18",
-   "count": 16
-  },
-  {
-   "title": "Лучший язык для вайбкодинга",
-   "source": "Habr AI",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1120658/",
-   "first": "2026-12-16",
-   "last": "2026-12-18",
-   "count": 16
-  },
-  {
-   "title": "Physical Intelligence показала π₁ — модель для управления роботами, которая выполняет задания по текстовым инструкциям",
-   "source": "Habr AI",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1121446/",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 16
-  },
-  {
-   "title": "Дайджест: новости за ноябрь и декабрь 2026",
+   "title": "10 лет назад моей профессии предсказали вымирание, но она процветает и сегодня",
    "source": "Habr AI",
    "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/companies/cloud_ru/articles/1121412/",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 16
-  },
-  {
-   "title": "AvitoTech и цена автоматизации: Кривой алгоритм решил, а продавец должен угадать причину",
-   "source": "Habr AI",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1121388/",
-   "first": "2026-12-18",
+   "link": "https://habr.com/ru/articles/1119322/",
+   "first": "2026-12-17",
    "last": "2026-12-18",
    "count": 16
   },
@@ -1531,15 +1538,6 @@
    "reason": "не удалённая работа",
    "link": "https://trudvsem.ru/vacancy/card/1212400028290/21f95c2a-e3d7-11f1-8032-372b42d702e0",
    "first": "2026-12-11",
-   "last": "2026-12-18",
-   "count": 15
-  },
-  {
-   "title": "10 лет назад моей профессии предсказали вымирание, но она процветает и сегодня",
-   "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/articles/1119322/",
-   "first": "2026-12-17",
    "last": "2026-12-18",
    "count": 15
   },
@@ -1598,6 +1596,87 @@
    "count": 14
   },
   {
+   "title": "Мне скрывать нечего: почему клики и история сайтов серьёзнее, чем слитые переписки",
+   "source": "Habr Big Data",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1119306/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 14
+  },
+  {
+   "title": "Проверка слепого прогноза по гравитации на свежих данных Gaia DR4: широкие двойные отклонились на 3,9σ",
+   "source": "Habr Python",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1120334/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 14
+  },
+  {
+   "title": "Kubernetes 1.38: новые функции безопасности",
+   "source": "Habr DevOps",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/vktech/articles/1120214/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 14
+  },
+  {
+   "title": "Порт Redis я закрыл в мае. Чужой cron-джоб всё ещё лежал в базе в декабре",
+   "source": "Habr DevOps",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1116910/",
+   "first": "2026-12-15",
+   "last": "2026-12-18",
+   "count": 14
+  },
+  {
+   "title": "Дизайнер машинной вышивки Wilcom / Вилком",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140456423",
+   "first": "2026-12-14",
+   "last": "2026-12-18",
+   "count": 14
+  },
+  {
+   "title": "Как проверить пользу скилла с помощью evals — на примере падения CI",
+   "source": "Habr AI",
+   "reason": "нет признака ИИ",
+   "link": "https://habr.com/ru/companies/avito/articles/1118918/",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 14
+  },
+  {
+   "title": "Я попросил GPT-6.2 и GPT-6.3 Astra доработать код друг друга. Обе машины поехали медленнее",
+   "source": "Habr ML",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1121054/",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 14
+  },
+  {
+   "title": "Разработчик встроил компактную LLM для исправления ошибок печати прямо в механическую клавиатуру Keychron",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 14
+  },
+  {
+   "title": "Секреты квантования: PPL, KLD и гении сжатия",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 14
+  },
+  {
    "title": "Prompt Engineering vs QLoRA: учим LLM писать в стиле Т‑Банка на RTX 3060",
    "source": "Habr ML",
    "reason": "повтор",
@@ -1607,82 +1686,19 @@
    "count": 13
   },
   {
-   "title": "Мне скрывать нечего: почему клики и история сайтов серьёзнее, чем слитые переписки",
-   "source": "Habr Big Data",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1119306/",
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 13
-  },
-  {
-   "title": "Проверка слепого прогноза по гравитации на свежих данных Gaia DR4: широкие двойные отклонились на 3,9σ",
-   "source": "Habr Python",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1120334/",
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 13
-  },
-  {
-   "title": "Kubernetes 1.38: новые функции безопасности",
-   "source": "Habr DevOps",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/vktech/articles/1120214/",
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 13
-  },
-  {
-   "title": "Порт Redis я закрыл в мае. Чужой cron-джоб всё ещё лежал в базе в декабре",
-   "source": "Habr DevOps",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1116910/",
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 13
-  },
-  {
-   "title": "Дизайнер машинной вышивки Wilcom / Вилком",
+   "title": "Логист-экспедитор / Транспортная экспедиция / Специалист отдела логистики",
    "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140456423",
-   "first": "2026-12-14",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140492890",
+   "first": "2026-12-15",
    "last": "2026-12-18",
    "count": 13
   },
   {
-   "title": "Как проверить пользу скилла с помощью evals — на примере падения CI",
+   "title": "Когда LLM общаются без слов: как работает Cache‑to‑Cache",
    "source": "Habr AI",
-   "reason": "нет признака ИИ",
-   "link": "https://habr.com/ru/companies/avito/articles/1118918/",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 13
-  },
-  {
-   "title": "Я попросил GPT-6.2 и GPT-6.3 Astra доработать код друг друга. Обе машины поехали медленнее",
-   "source": "Habr ML",
    "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1121054/",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 13
-  },
-  {
-   "title": "Разработчик встроил компактную LLM для исправления ошибок печати прямо в механическую клавиатуру Keychron",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 13
-  },
-  {
-   "title": "Секреты квантования: PPL, KLD и гении сжатия",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
+   "link": "https://habr.com/ru/companies/yandex/articles/1120336/",
    "first": "2026-12-18",
    "last": "2026-12-18",
    "count": 13
@@ -1715,11 +1731,83 @@
    "count": 12
   },
   {
-   "title": "Логист-экспедитор / Транспортная экспедиция / Специалист отдела логистики",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140492890",
-   "first": "2026-12-15",
+   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "source": "GitHub Eng",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-16",
+   "last": "2026-12-18",
+   "count": 12
+  },
+  {
+   "title": "Рой агентов с памятью 512K на одной RTX 4090",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 12
+  },
+  {
+   "title": "Как мы дали ИИ-агенту наши автотесты — и он перестал кликать наугад",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 12
+  },
+  {
+   "title": "Бесплатные биты в LLM за счёт поворотов весов",
+   "source": "Habr ML",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1121350/",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 12
+  },
+  {
+   "title": "Как мы пропатчили движок MuJoCo под tpu материалы",
+   "source": "Habr ML Новости",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 12
+  },
+  {
+   "title": "Почему вообще RAG работает: как LLM доверяет контексту больше, чем своим знаниям",
+   "source": "Habr ML Новости",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 12
+  },
+  {
+   "title": "Cozystack 1.8: свой etcd у каждого K8s-кластера, VPC на cozyplane, пароли без хранения, логи и метрики в консоли, SBOM",
+   "source": "Habr Open Source",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/aenix/articles/1120980/",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 12
+  },
+  {
+   "title": "Итоги исследования State of Cloud Native Russia: технологии распространяются быстрее, чем растёт эффективность команд",
+   "source": "Habr DevOps",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/companies/open-aot/articles/1121452/",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 12
+  },
+  {
+   "title": "Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению",
+   "source": "Habr AI",
+   "reason": "стоп-слово (бытовая техника)",
+   "link": "https://habr.com/ru/articles/1121730/",
+   "first": "2026-12-18",
    "last": "2026-12-18",
    "count": 12
   },
@@ -1733,29 +1821,20 @@
    "count": 11
   },
   {
-   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-   "source": "GitHub Eng",
-   "reason": "повтор",
-   "link": "",
+   "title": "Менеджер-универсал по логистике удалённо",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/138747827",
    "first": "2026-12-16",
    "last": "2026-12-18",
    "count": 11
   },
   {
-   "title": "Рой агентов с памятью 512K на одной RTX 4090",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 11
-  },
-  {
-   "title": "Как мы дали ИИ-агенту наши автотесты — и он перестал кликать наугад",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-18",
+   "title": "Куратор по работе с входящими заявками в переписке (без звонков)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140571019",
+   "first": "2026-12-16",
    "last": "2026-12-18",
    "count": 11
   },
@@ -1764,24 +1843,6 @@
    "source": "hh.ru",
    "reason": "нет признака ИИ или ML",
    "link": "https://hh.ru/vacancy/140559972",
-   "first": "2026-12-16",
-   "last": "2026-12-18",
-   "count": 10
-  },
-  {
-   "title": "Менеджер-универсал по логистике удалённо",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/138747827",
-   "first": "2026-12-16",
-   "last": "2026-12-18",
-   "count": 10
-  },
-  {
-   "title": "Куратор по работе с входящими заявками в переписке (без звонков)",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140571019",
    "first": "2026-12-16",
    "last": "2026-12-18",
    "count": 10
@@ -1796,15 +1857,6 @@
    "count": 10
   },
   {
-   "title": "Бесплатные биты в LLM за счёт поворотов весов",
-   "source": "Habr ML",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1121350/",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 10
-  },
-  {
    "title": "По следам космических нейтрино: зачем байкальскому телескопу трансформеры",
    "source": "Habr ML",
    "reason": "стоп-слово (бытовая техника)",
@@ -1814,56 +1866,20 @@
    "count": 10
   },
   {
-   "title": "Как мы пропатчили движок MuJoCo под tpu материалы",
-   "source": "Habr ML Новости",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "source": "GitHub Eng",
    "reason": "повтор",
    "link": "",
-   "first": "2026-12-18",
+   "first": "2026-12-17",
    "last": "2026-12-18",
    "count": 10
   },
   {
-   "title": "Почему вообще RAG работает: как LLM доверяет контексту больше, чем своим знаниям",
-   "source": "Habr ML Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 10
-  },
-  {
-   "title": "Cozystack 1.8: свой etcd у каждого K8s-кластера, VPC на cozyplane, пароли без хранения, логи и метрики в консоли, SBOM",
-   "source": "Habr Open Source",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/aenix/articles/1120980/",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 10
-  },
-  {
-   "title": "Итоги исследования State of Cloud Native Russia: технологии распространяются быстрее, чем растёт эффективность команд",
+   "title": "Ограничения ИИ-агентов и мультиагентных систем: ожидания и инженерная реальность на Python",
    "source": "Habr DevOps",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/open-aot/articles/1121452/",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 10
-  },
-  {
-   "title": "Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению",
-   "source": "Habr AI",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/articles/1121730/",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 10
-  },
-  {
-   "title": "Когда LLM общаются без слов: как работает Cache‑to‑Cache",
-   "source": "Habr AI",
-   "reason": "стоп-слово (бытовая техника)",
-   "link": "https://habr.com/ru/companies/yandex/articles/1120336/",
-   "first": "2026-12-18",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-17",
    "last": "2026-12-18",
    "count": 10
   },
@@ -1873,24 +1889,6 @@
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/companies/flant/articles/1117190/",
    "first": "2026-12-15",
-   "last": "2026-12-18",
-   "count": 9
-  },
-  {
-   "title": "How to use evals to make GitHub Copilot more effective",
-   "source": "GitHub Eng",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 9
-  },
-  {
-   "title": "Ограничения ИИ-агентов и мультиагентных систем: ожидания и инженерная реальность на Python",
-   "source": "Habr DevOps",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-17",
    "last": "2026-12-18",
    "count": 9
   },
@@ -2030,19 +2028,46 @@
    "count": 8
   },
   {
-   "title": "Upcoming Critical PHP Security Release",
-   "source": "Hacker News",
-   "reason": "нет признака ИИ",
-   "link": "https://www.php.net/archive/2026.php",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 7
-  },
-  {
    "title": "Менеджер по продажам (EdTech/нейросети)",
    "source": "hh.ru",
    "reason": "не ИИ-профессия",
    "link": "https://hh.ru/vacancy/140603031",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 8
+  },
+  {
+   "title": "Маркетолог полного цикла (EdTech)",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140598780",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 8
+  },
+  {
+   "title": "Старший креативный дизайнер",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/139564553",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 8
+  },
+  {
+   "title": "Почему сжатие LLM не всегда ускоряет инференс и что с этим делать — часть 2",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 8
+  },
+  {
+   "title": "Upcoming Critical PHP Security Release",
+   "source": "Hacker News",
+   "reason": "нет признака ИИ",
+   "link": "https://www.php.net/archive/2026.php",
    "first": "2026-12-17",
    "last": "2026-12-18",
    "count": 7
@@ -2057,20 +2082,74 @@
    "count": 7
   },
   {
-   "title": "Маркетолог полного цикла (EdTech)",
+   "title": "Специалист по карточкам товаров и инфографике (Wildberries, Ozon)",
    "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140598780",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140630584",
    "first": "2026-12-17",
    "last": "2026-12-18",
    "count": 7
   },
   {
-   "title": "Старший креативный дизайнер",
+   "title": "Senior backend developer (PHP, Symfony) в Fintech",
    "source": "hh.ru",
    "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/139564553",
+   "link": "https://hh.ru/vacancy/140591018",
    "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 7
+  },
+  {
+   "title": "Графический дизайнер",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140627309",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 7
+  },
+  {
+   "title": "Сценарист для Instagram-контента",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140620340",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 7
+  },
+  {
+   "title": "Менеджер по подбору оборудования для пищевых производств",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140610407",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 7
+  },
+  {
+   "title": "Старший Менеджер Ozon",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140620042",
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 7
+  },
+  {
+   "title": "Anthropic выделила $100 млн на проверку десятков тысяч биологических открытий ИИ",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 7
+  },
+  {
+   "title": "Операционная система для корпоративного ИИ: разбираем архитектуру «Т1 Сайбокс» по модулям",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-18",
    "last": "2026-12-18",
    "count": 7
   },
@@ -2115,78 +2194,6 @@
    "source": "Habr AI",
    "reason": "стоп-слово (бытовая техника)",
    "link": "https://habr.com/ru/articles/1121402/",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 6
-  },
-  {
-   "title": "Специалист по карточкам товаров и инфографике (Wildberries, Ozon)",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140630584",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 6
-  },
-  {
-   "title": "Senior backend developer (PHP, Symfony) в Fintech",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140591018",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 6
-  },
-  {
-   "title": "Графический дизайнер",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140627309",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 6
-  },
-  {
-   "title": "Сценарист для Instagram-контента",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140620340",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 6
-  },
-  {
-   "title": "Менеджер по подбору оборудования для пищевых производств",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140610407",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 6
-  },
-  {
-   "title": "Старший Менеджер Ozon",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140620042",
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "count": 6
-  },
-  {
-   "title": "Anthropic выделила $100 млн на проверку десятков тысяч биологических открытий ИИ",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 6
-  },
-  {
-   "title": "Операционная система для корпоративного ИИ: разбираем архитектуру «Т1 Сайбокс» по модулям",
-   "source": "Habr ML",
-   "reason": "повтор",
-   "link": "",
    "first": "2026-12-18",
    "last": "2026-12-18",
    "count": 6
@@ -2251,6 +2258,15 @@
    "reason": "нет признака ИИ или ML",
    "link": "https://hh.ru/vacancy/140619812",
    "first": "2026-12-17",
+   "last": "2026-12-18",
+   "count": 5
+  },
+  {
+   "title": "Модель уже знает на 45-м слое, что вы правы (ROC AUC 0,995), но всё равно спорит: разбираем Concession Aversion в LLM",
+   "source": "Habr ML",
+   "reason": "повтор",
+   "link": "",
+   "first": "2026-12-18",
    "last": "2026-12-18",
    "count": 5
   },
@@ -2597,7 +2613,7 @@
    "count": 4
   },
   {
-   "title": "Почему сжатие LLM не всегда ускоряет инференс и что с этим делать — часть 2",
+   "title": "День первый с Gemini Decision 2: память ИИ-агентов для 5 IDE быстрее в 1.77x, 0/40 - 40/40 и отказ от реранкера",
    "source": "Habr ML",
    "reason": "повтор",
    "link": "",
@@ -2831,24 +2847,6 @@
    "count": 3
   },
   {
-   "title": "Как я приручил Claude, ChatGPT и Codex на роутере SNR с помощью AmneziaWG и PBR",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 3
-  },
-  {
-   "title": "В Южной Кореи запустили бесплатные ИИ‑сервисы для всех",
-   "source": "Habr AI Новости",
-   "reason": "повтор",
-   "link": "",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 3
-  },
-  {
    "title": "Разработать комплект конструкторской документации",
    "source": "FL.ru",
    "reason": "нет признака ИИ или сайта",
@@ -2925,6 +2923,24 @@
    "source": "FL.ru",
    "reason": "нет признака ИИ или сайта",
    "link": "https://www.fl.ru/projects/5532756/vektor-dlya-tekstilya.html",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 3
+  },
+  {
+   "title": "Менеджер проекта | AI Product Engineer (AI, Vibe Coding, UX/UI)",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140678866",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 3
+  },
+  {
+   "title": "Капитан финансового планирования / Специалист по финансам",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140476411",
    "first": "2026-12-18",
    "last": "2026-12-18",
    "count": 3
@@ -3020,24 +3036,6 @@
    "count": 2
   },
   {
-   "title": "Менеджер проекта | AI Product Engineer (AI, Vibe Coding, UX/UI)",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140678866",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 2
-  },
-  {
-   "title": "Капитан финансового планирования / Специалист по финансам",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140476411",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 2
-  },
-  {
    "title": "Ищу частного (для себя) репетитора по английскому. (Бюджет: 1 000 ₽)",
    "source": "FL.ru",
    "reason": "нет признака ИИ или сайта",
@@ -3119,6 +3117,60 @@
    "count": 2
   },
   {
+   "title": "Специалист по разработке образовательного контента",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140690501",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 2
+  },
+  {
+   "title": "Менеджер по международным продажам промышленного оборудования (со знанием английского языка)",
+   "source": "hh.ru",
+   "reason": "не ИИ-профессия",
+   "link": "https://hh.ru/vacancy/140298557",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 2
+  },
+  {
+   "title": "Оценщик",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140694229",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 2
+  },
+  {
+   "title": "Python-разработчик (Middle)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140702565",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 2
+  },
+  {
+   "title": "Application Security Engineer",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140694638",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 2
+  },
+  {
+   "title": "Backend-разработчик (API и интеграции)",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140691170",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 2
+  },
+  {
    "title": "Исправить текст на картинке (Бюджет: 500 ₽)",
    "source": "FL.ru",
    "reason": "нет признака ИИ или сайта",
@@ -3141,60 +3193,6 @@
    "source": "hh.ru",
    "reason": "не ИИ-профессия",
    "link": "https://hh.ru/vacancy/140683741",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 1
-  },
-  {
-   "title": "Специалист по разработке образовательного контента",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140690501",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 1
-  },
-  {
-   "title": "Менеджер по международным продажам промышленного оборудования (со знанием английского языка)",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140298557",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 1
-  },
-  {
-   "title": "Оценщик",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140694229",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 1
-  },
-  {
-   "title": "Python-разработчик (Middle)",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140702565",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 1
-  },
-  {
-   "title": "Application Security Engineer",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140694638",
-   "first": "2026-12-18",
-   "last": "2026-12-18",
-   "count": 1
-  },
-  {
-   "title": "Backend-разработчик (API и интеграции)",
-   "source": "hh.ru",
-   "reason": "нет признака ИИ или ML",
-   "link": "https://hh.ru/vacancy/140691170",
    "first": "2026-12-18",
    "last": "2026-12-18",
    "count": 1
@@ -3294,6 +3292,15 @@
    "source": "FL.ru",
    "reason": "нет признака ИИ или сайта",
    "link": "https://www.fl.ru/projects/5532870/nakrutit-sint-v-fl.html",
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "count": 1
+  },
+  {
+   "title": "Старший инженер управления уязвимостями",
+   "source": "hh.ru",
+   "reason": "нет признака ИИ или ML",
+   "link": "https://hh.ru/vacancy/140318795",
    "first": "2026-12-18",
    "last": "2026-12-18",
    "count": 1
@@ -3618,15 +3625,6 @@
    "source": "hh.ru",
    "reason": "нет признака ИИ или ML",
    "link": "https://hh.ru/vacancy/140125696",
-   "first": "2026-12-17",
-   "last": "2026-12-17",
-   "count": 1
-  },
-  {
-   "title": "Старший менеджер по продажам на теплые входящие заявки (EdTech, Ai)",
-   "source": "hh.ru",
-   "reason": "не ИИ-профессия",
-   "link": "https://hh.ru/vacancy/140126271",
    "first": "2026-12-17",
    "last": "2026-12-17",
    "count": 1
