@@ -1,5 +1,15 @@
 [
   {
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "desc": "",
+    "date": "2026-12-18",
+    "source": "Hugging Face",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
     "link": "https://www.workatastartup.com/jobs/131519",
     "desc": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
@@ -12,19 +22,9 @@
   {
     "title": "Goodbye Electron: Native desktop and web on Rune",
     "link": "https://opencode.ai/changelog/v2.6.0",
-    "desc": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 808 # Comments: 471",
+    "desc": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 878 # Comments: 508",
     "date": "2026-12-17",
     "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "desc": "",
-    "date": "2026-12-17",
-    "source": "Hugging Face",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -42,6 +42,16 @@
   {
     "title": "Audited ZDR is now live on AI Gateway",
     "link": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+    "desc": "",
+    "date": "2026-12-17",
+    "source": "Vercel",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Muse Realtime Voice 1.0 now available on AI Gateway",
+    "link": "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway",
     "desc": "",
     "date": "2026-12-17",
     "source": "Vercel",
@@ -95,6 +105,16 @@
     "desc": "",
     "date": "2026-12-17",
     "source": "UX Collective",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "desc": "",
+    "date": "2026-12-17",
+    "source": "Hugging Face",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -157,6 +177,26 @@
     "source": "Hacker News",
     "cat": "misc",
     "lang": "en",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Агент может сделать всё. А должен?",
+    "link": "https://habr.com/ru/companies/sberbank/articles/1119954/",
+    "desc": "« Попросил агент проверять все PR и проводить ревью », « У меня рой агентов: один управляет процессом, второй пишет код, третий — тесты, четвёртый проверяет », « Запустил агент на сервере, теперь он у меня по ночам разбирает падающие тесты и переписывает код ». Подобные высказывания всё чаще стан...",
+    "date": "2026-12-17",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Привлечь целевую аудиторию на мероприятие (для всех)",
+    "link": "https://www.fl.ru/projects/5532735/privlech-tselevuyu-auditoriyu-na-meropriyatie.html",
+    "desc": "Мы учебный центр, организуем мастер‑классы для парикмахеров и колористов по России и за рубежом. 27.01.2027 проводим мастер‑класс в Нижнем Новгороде. Ищем исполнителя для точечного информирования целевой аудитории. Что нужно сделать: Формирование релевантной выборки контактов целевой аудитории в ...",
+    "date": "2026-12-17",
+    "source": "FL.ru",
+    "cat": "misc",
+    "lang": "ru",
     "misc_type": "unfiltered"
   },
   {
@@ -655,6 +695,16 @@
     "desc": "При изменении вывода фоновой задачи Antigravity CLI (agy) переписывает лог целиком, до одного раза в секунду, а не дописывает новые строки. В issue #1641 репозитория google-antigravity/antigravity-cli лог на 25 МБ превратился в 287 ГБ записи на SSD. Issue открыт 18 ноября 2026 года, на 14 декабря...",
     "date": "2026-12-15",
     "source": "Tproger",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Две минуты музыки за 26 секунд на RTX 4090: как я выбирал движок для ACE Music V1 Flash в Ultimate Music Studio 6",
+    "link": "https://habr.com/ru/articles/1120568/",
+    "desc": "Всем привет! Когда я писал один из первых русскоязычных гайдов по Udio, мне и в голову не приходило, что через пару лет я там собственную песню скачать не смогу. А в сентябре ещё и Suno ограничили скачивание, причём даже на платных тарифах. Хотя мне, если честно, в последнее время и сами песни у ...",
+    "date": "2026-12-15",
+    "source": "Habr Open Source",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
