@@ -1,8 +1,8 @@
 [
   {
-    "title": "What Should Students of Machine Learning Still Learn?",
-    "link": "https://arxiv.org/abs/2612.28743",
-    "desc": "Article URL: https://arxiv.org/abs/2612.28743 Comments URL: https://news.ycombinator.com/item?id=50948271 Points: 8 # Comments: 3",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "link": "https://hamel.dev/blog/posts/benchmarks/",
+    "desc": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 169 # Comments: 68",
     "date": "2026-12-18",
     "source": "Hacker News",
     "cat": "misc",
@@ -20,14 +20,44 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "Goodbye Electron: Native desktop and web on Rune",
-    "link": "https://opencode.ai/changelog/v2.6.0",
-    "desc": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 913 # Comments: 535",
-    "date": "2026-12-17",
+    "title": "Nvidia будет контролировать GPU даже после передачи партнёрам",
+    "link": "https://habr.com/ru/companies/ruvds/articles/1121816/",
+    "desc": "16 декабря руководители США и Китая договорились сотрудничать, экспортировать больше американских чипов в Поднебесную. В частности, это предусматривает сотрудничество в экспорте чипов США в Китай. Добрая весть? Увы, никакой конкретики: будут ли ослаблены запреты на поставку топовых GPU Nvidia в К...",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "What Should Students of Machine Learning Still Learn?",
+    "link": "https://arxiv.org/abs/2612.28743",
+    "desc": "Article URL: https://arxiv.org/abs/2612.28743 Comments URL: https://news.ycombinator.com/item?id=50948271 Points: 8 # Comments: 3",
+    "date": "2026-12-18",
     "source": "Hacker News",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
+  },
+  {
+    "title": "Более 50 млн загрузок ежедневно: итоги года RuStore",
+    "link": "https://hi-tech.mail.ru/news/163821-itogi-goda-rustore/",
+    "desc": "RuStore стал основным магазином приложений для россиян: число загрузок приложений и игр превышает 50 млн в сутки. За год каталог вырос до 140 тыс. приложений и игр, а число паблишеров удвоилось и достигло 30 тыс. Что скачивают россияне Чаще всего загружают приложения, которые нужны каждый день: п...",
+    "date": "2026-12-18",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "На планете более 8 млрд людей: сколько еще выдержит Земля",
+    "link": "https://hi-tech.mail.ru/news/60733-na-zemle-8-mlrd-lyudey-skolko-vyderzhit-planeta/",
+    "desc": "Ученые назвали важную отметку, после которой на планете не будет ресурсов для выживания. Уже к 2080 году нас может стать «слишком много». Население Земли достигло отметки в 8 млрд человек еще в ноябре 2022 года. Сегодня, если верить специальным онлайн-счетчикам , это количество уже превысило отме...",
+    "date": "2026-12-18",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
   },
   {
     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -70,16 +100,6 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "Компания X5 закупит 96 серверов с чипами Nvidia — расходы могут достичь 6 млрд рублей",
-    "link": "https://rb.ru/news/kompaniya-x5-zakupit-96-serverov-s-chipami-nvidia-rashody-mogut-dostich-6-mlrd-rublej/",
-    "desc": "Компания X5, управляющая торговыми сетями «Пятёрочка», «Перекрёсток» и «Чижик», объявила закупку 96 серверов с графическими процессорами американской Nvidia, пишут «Ведомости». По оценкам собеседников издания, оборудование может обойтись ретейлеру в 3–6 млрд рублей. Официальную стоимость закупки ...",
-    "date": "2026-12-17",
-    "source": "Rusbase",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
     "title": "Новый год сквозь годы: как сделать ролик, где ваша семья встречает праздник от 80-х до 2027-го",
     "link": "https://vc.ru/ai/3305678-kak-sozdat-rolik-o-novom-gode-dlya-semi?from=rss",
     "desc": "Ролик, где одна и та же семья встречает Новый год в 1987-м, в 1996-м, в 2005-м и в 2027-м, я собрал за один запуск тренда «Новый год сквозь годы» на сайте cyhub.ai. От вас нужны только годы и фото каждого, кто тогда сидел за столом, а готовое видео можно подарить родителям к 31 декабря.",
@@ -107,6 +127,26 @@
     "source": "UX Collective",
     "cat": "misc",
     "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "link": "https://opencode.ai/changelog/v2.6.0",
+    "desc": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 913 # Comments: 535",
+    "date": "2026-12-17",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Компания X5 закупит 96 серверов с чипами Nvidia — расходы могут достичь 6 млрд рублей",
+    "link": "https://rb.ru/news/kompaniya-x5-zakupit-96-serverov-s-chipami-nvidia-rashody-mogut-dostich-6-mlrd-rublej/",
+    "desc": "Компания X5, управляющая торговыми сетями «Пятёрочка», «Перекрёсток» и «Чижик», объявила закупку 96 серверов с графическими процессорами американской Nvidia, пишут «Ведомости». По оценкам собеседников издания, оборудование может обойтись ретейлеру в 3–6 млрд рублей. Официальную стоимость закупки ...",
+    "date": "2026-12-17",
+    "source": "Rusbase",
+    "cat": "misc",
+    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
@@ -225,6 +265,26 @@
     "desc": "В ответ на фразу «Siri 112» голосовой помощник может набрать местным службам спасения. В соцсетях снова распространяется розыгрыш, участникам которого предлагают произнести фразу «Hey Siri 112». В ответ голосовой помощник Apple может вызвать экстренные службы, предупреждает Mashable. 112 — единый...",
     "date": "2026-12-17",
     "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Вышел бесплатный фильтр для генерации кадров при просмотре видео в MPC-HC",
+    "link": "https://hi-tech.mail.ru/news/163819-dlya-mpc-hc-vyshel-besplatnyi-filtr-dlya-generatsii-kadrov-v/",
+    "desc": "На видеокартах GeForce RTX 40 и 50 фильтр Media Enhancement позволяет увеличить частоту кадров в 2-10 раз. Он автоматически подстраивает ее под частоту обновления экрана. Независимый разработчик FHD81 выпустил бесплатный фильтр Media Enhancement для видеоплеера Media Player Classic Home Cinema. Н...",
+    "date": "2026-12-17",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Привлечь целевую аудиторию на мероприятие (для всех)",
+    "link": "https://www.fl.ru/projects/5532735/privlech-tselevuyu-auditoriyu-na-meropriyatie.html",
+    "desc": "Мы учебный центр, организуем мастер‑классы для парикмахеров и колористов по России и за рубежом. 27.01.2027 проводим мастер‑класс в Нижнем Новгороде. Ищем исполнителя для точечного информирования целевой аудитории. Что нужно сделать: Формирование релевантной выборки контактов целевой аудитории в ...",
+    "date": "2026-12-17",
+    "source": "FL.ru",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"

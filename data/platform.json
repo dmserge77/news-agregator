@@ -1,5 +1,50 @@
 [
   {
+    "title": "Ask HN: Should HN have its own /meet page?",
+    "link": "https://news.ycombinator.com/item?id=50950472",
+    "desc": "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even ...",
+    "date": "2026-12-18",
+    "source": "Hacker News",
+    "cat": "platform",
+    "lang": "en"
+  },
+  {
+    "title": "Moth представила платформу для игры в го с привлечением квантового компьютера",
+    "link": "https://habr.com/ru/articles/1121966/",
+    "desc": "Компания Moth, специализирующаяся на разработке квантовых приложений для креативных индустрий, запустила MothGo — систему искусственного интеллекта для игры в го — на базе двух передовых квантовых компьютеров: Helios от компании Quantinuum и Nighthawk r2 от IBM. Теперь любой желающий может сыграт...",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Разрабатываем почтовый клиент с агентами на Flutter для ОС Аврора",
+    "link": "https://habr.com/ru/companies/rostelecom/articles/1121970/",
+    "desc": "Меня зовут Никита Красавин, я работаю в Открытой мобильной платформе и занимаюсь развитием фреймворков для разработки приложений под ОС Аврора, лидирую направление Flutter. Одна из целей моей команды — сократить путь разработчика от пустого репозитория до приложения для ОС Аврора, которым можно п...",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "В OpenCode откажутся от Electron в пользу Rust",
+    "link": "https://habr.com/ru/articles/1121878/",
+    "desc": "ИИ‑инструмент для написания кода OpenCode отказывается от использования фреймворка Electron при разработке настольных приложений в пользу языка программирования Rust. Читать далее",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "«Группа Астра» предложила увеличить лимит субсидий на разработку российских ИИ‑чипов",
+    "link": "https://habr.com/ru/articles/1121870/",
+    "desc": "Один из крупнейших российских разработчиков ПО — «Группа Астра» — предложила Минпромторгу, Минцифры и Минфину сделать гибким лимит субсидии на разработку российских чипов и модулей‑ускорителей для ИИ в зависимости от затрат на конкретный проект. То есть чтобы размер субсидии увеличивался, если во...",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
     "title": "Как реестр ИИ‑инструментов помогает ускорить разработку",
     "link": "https://habr.com/ru/specials/1121740/",
     "desc": "Поручить ИИ написание кода или провести ревью — обычная практика любой команды разработчиков. Делегировать задачу может даже джун, но как понять, какой из инструментов справится с ней лучше? Чтобы упростить этот выбор, Хабр запустил реестр ИИ‑инструментов для разработки . Под катом расскажем, что...",
@@ -9,11 +54,11 @@
     "lang": "ru"
   },
   {
-    "title": "Обновление поддержки Spring в OpenIDE: SQL в мапперах MyBatis и Spring MCP для AI-агентов",
-    "link": "https://habr.com/ru/companies/haulmont/articles/1120166/",
-    "desc": "Выпустили обновление Amplicode , плагина для Spring в OpenIDE . SQL в XML-мапперах MyBatis теперь подсвечивается как SQL, Spring MCP подключается к агенту для одного проекта, а мастер Spring Boot создаёт проекты на Gradle. Читать далее",
-    "date": "2026-12-17",
-    "source": "Habr AI",
+    "title": "Как написать регламенты, которые будут соблюдать люди и ИИ-агенты",
+    "link": "https://tproger.ru/articles/kak-napisat-reglamenty-kotorye-budut-soblyudat-lyudi-i-ii-agent",
+    "desc": "Как выстроить совместную работу сотрудников и ИИ-агентов, контролировать качество результатов и избежать ошибок. 8 этапов разработки регламентов для команды. — Читать дальше « Как написать регламенты, которые будут соблюдать люди и ИИ-агенты »",
+    "date": "2026-12-18",
+    "source": "Tproger",
     "cat": "platform",
     "lang": "ru"
   },
@@ -27,11 +72,11 @@
     "lang": "ru"
   },
   {
-    "title": "Вышел бесплатный фильтр для генерации кадров при просмотре видео в MPC-HC",
-    "link": "https://hi-tech.mail.ru/news/163819-dlya-mpc-hc-vyshel-besplatnyi-filtr-dlya-generatsii-kadrov-v/",
-    "desc": "На видеокартах GeForce RTX 40 и 50 фильтр Media Enhancement позволяет увеличить частоту кадров в 2-10 раз. Он автоматически подстраивает ее под частоту обновления экрана. Независимый разработчик FHD81 выпустил бесплатный фильтр Media Enhancement для видеоплеера Media Player Classic Home Cinema. Н...",
+    "title": "Обновление поддержки Spring в OpenIDE: SQL в мапперах MyBatis и Spring MCP для AI-агентов",
+    "link": "https://habr.com/ru/companies/haulmont/articles/1120166/",
+    "desc": "Выпустили обновление Amplicode , плагина для Spring в OpenIDE . SQL в XML-мапперах MyBatis теперь подсвечивается как SQL, Spring MCP подключается к агенту для одного проекта, а мастер Spring Boot создаёт проекты на Gradle. Читать далее",
     "date": "2026-12-17",
-    "source": "Hi-Tech Mail",
+    "source": "Habr AI",
     "cat": "platform",
     "lang": "ru"
   },
