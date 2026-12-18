@@ -79,9 +79,9 @@ header h1 {
   -webkit-background-clip: text; -webkit-text-fill-color: transparent;
   background-clip: text;
 }
-header p { color: var(--text2); margin-top: 4px; font-size: 1.1rem; }
+header p { color: var(--text2); margin-top: 0; font-size: 1.1rem; }
 #lastUpdated { font-size: .85rem; color: var(--text2); margin-top: 4px; }
-.build-credit { font-size: .78rem; color: var(--text2); margin-top: 2px; }
+.build-credit { font-size: .78rem; color: var(--text2); margin: 14px 0 16px; }
 .build-credit a { color: var(--accent); text-decoration: none; }
 .build-credit a:hover { text-decoration: underline; }
 
@@ -809,9 +809,9 @@ def generate_main_page(all_news):
 <div class="container">
   <header>
     <h1>{SITE_NAME}</h1>
+    <div class="build-credit">{WORKBUDDY_CREDIT}</div>
     <p>{SITE_TAGLINE}</p>
     <div id="lastUpdated">{updated}</div>
-    <div class="build-credit">{WORKBUDDY_CREDIT}</div>
   </header>
 
   <div class="search-wrap">

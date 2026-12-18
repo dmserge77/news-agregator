@@ -182,6 +182,12 @@ class TestCategoryPage(unittest.TestCase):
             r"<header>[\s\S]*?>WORKBUDDY AI ↗</a>[\s\S]*?</header>",
         )
 
+    def test_credit_sits_between_heading_and_tagline(self):
+        """Порядок в шапке: заголовок, подпись, потом остальное."""
+        header = re.search(r"<header>[\s\S]*?</header>", self.html).group(0)
+        self.assertLess(header.index("</h1>"), header.index("WORKBUDDY AI"))
+        self.assertLess(header.index("WORKBUDDY AI"), header.index(SITE_TAGLINE))
+
 
 class TestSearchIndex(unittest.TestCase):
     """Индекс поиска: файл, который читает браузер посетителя."""
@@ -276,12 +282,18 @@ class TestMainPage(unittest.TestCase):
         self.assertIn("rss.xml", self.html)
 
     def test_workbuddy_credit_in_header(self):
-        """Та же подпись, что и в рубриках, стоит под строкой обновления."""
+        """Та же подпись, что и в рубриках, стоит сразу под заголовком."""
         self.assertIn(WORKBUDDY_URL, self.html)
         self.assertRegex(
             self.html,
             r"<header>[\s\S]*?>WORKBUDDY AI ↗</a>[\s\S]*?</header>",
         )
+
+    def test_credit_sits_between_heading_and_tagline(self):
+        """Порядок в шапке: заголовок, подпись, потом остальное."""
+        header = re.search(r"<header>[\s\S]*?</header>", self.html).group(0)
+        self.assertLess(header.index("</h1>"), header.index("WORKBUDDY AI"))
+        self.assertLess(header.index("WORKBUDDY AI"), header.index(SITE_TAGLINE))
 
     def test_search_field_present(self):
         self.assertIn('id="q"', self.html)
