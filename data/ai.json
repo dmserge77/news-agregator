@@ -1,5 +1,14 @@
 [
   {
+    "title": "Экономика беговой дорожки: что будет, если ИИ оправдает ожидания",
+    "link": "https://habr.com/ru/articles/1121698/",
+    "desc": "Две компании внедряют ИИ, обе становятся производительнее — и обе стоят меньше, чем до него. Обычно спрашивают, что будет, если искусственный интеллект не оправдает ожиданий. Я разбираю обратный сценарий: ИИ работает ровно так, как обещали, и именно поэтому бизнес попадает в гонку, где дешевеющие...",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Перенёс танец из ролика на своё фото в Kling Motion 3.0: что подготовить, чтобы движение легло ровно",
     "link": "https://vc.ru/ai/3329950-kak-perenesti-dvizhenie-iz-video-na-foto-s-pomoshchyu-kling-motion?from=rss",
     "desc": "Kling Motion 3.0 берёт движение из любого ролика и переносит его на человека с фотографии, а комнату и одежду оставляет с фото. Я проверил это в студии Cyber AI на cyhub.ai, модель есть и в боте в Telegram и MAX. Восемь секунд чужого танца легли на девушку в джинсах ровно, а дольше всего я готови...",
@@ -27,9 +36,9 @@
     "lang": "ru"
   },
   {
-    "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-    "link": "https://whiteboard.build/",
-    "desc": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom dow...",
+    "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+    "link": "https://lukstei.com/dsh-plugins/",
+    "desc": "Article URL: https://lukstei.com/dsh-plugins/ Comments URL: https://news.ycombinator.com/item?id=50943885 Points: 32 # Comments: 3",
     "date": "2026-12-17",
     "source": "Hacker News",
     "cat": "ai",
@@ -38,7 +47,7 @@
   {
     "title": "Mistral 5 Nano and Flash",
     "link": "https://mistral.ai/news/mistral-5/",
-    "desc": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 696 # Comments: 200",
+    "desc": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 953 # Comments: 259",
     "date": "2026-12-17",
     "source": "Hacker News",
     "cat": "ai",
@@ -47,16 +56,7 @@
   {
     "title": "Claude Conjectures",
     "link": "https://www.anthropic.com/conjectures",
-    "desc": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 402 # Comments: 230",
-    "date": "2026-12-17",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-    "link": "https://openii.gs/",
-    "desc": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 1984 dollars, a doz...",
+    "desc": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 488 # Comments: 283",
     "date": "2026-12-17",
     "source": "Hacker News",
     "cat": "ai",
@@ -90,18 +90,18 @@
     "lang": "en"
   },
   {
+    "title": "Mistral 5 Flash and Nano now available on AI Gateway",
+    "link": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+    "desc": "",
+    "date": "2026-12-17",
+    "source": "Vercel",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
     "title": "Как Google проверяла Gemini Titanium на коде Chromium и в тестовых сетях",
     "link": "https://habr.com/ru/articles/1121660/",
     "desc": "Команда Chrome нашла с помощью Gemini Titanium 140 ранее неизвестных уязвимостей в Chromium. В тесте на воспроизведение ошибок движков JavaScript модель опередила Gemini 4 Neon всего на 1,7 процентного пункта. Когда для зачёта потребовалось выполнить произвольный код в Chrome, разрыв составил уже...",
-    "date": "2026-12-17",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить",
-    "link": "https://habr.com/ru/articles/1121656/",
-    "desc": "Сколько кода в вашем проекте сейчас пишут агенты, и что вы им принципиально не отдаёте? Я автор redb, redb.Route, Tsak и redb.Identity: это библиотеки для .NET, которые выходят на nuget.org . Выкладывать их я начал, когда ими стало можно пользоваться не только внутри компаний, но и снаружи. Код я...",
     "date": "2026-12-17",
     "source": "Habr AI",
     "cat": "ai",
@@ -297,15 +297,6 @@
     "lang": "ru"
   },
   {
-    "title": "Код написан, тесты зелёные. А теперь сломайте приложение",
-    "link": "https://habr.com/ru/companies/hexlet/articles/1121310/",
-    "desc": "Привет, Хабр! В Хекслете заканчивается очередной поток курса «ИИ для разработчиков 2.0» . По вопросам в чате было видно, что многие ребята уже вовсю работают с агентами в своих командах. На занятиях мы разбирали, как выстроить работу с ними в команде: где хранить требования, как передавать контек...",
-    "date": "2026-12-17",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Как мы пропатчили движок MuJoCo под tpu материалы",
     "link": "https://habr.com/ru/articles/1121594/",
     "desc": "Привет, Хабр! Сейчас в лаборатории создаём двуногого робота для тестирования наших разработок и перед нами встала проблема: при ударе ребром плоская стопа из tpu получает завышенную в 4 раза жёсткость, а при попытке компенсировать кривую физику резины в физическом симуляторе, задавая огромный раз...",
@@ -419,6 +410,33 @@
     "desc": "Марк нажал «Согласовать» и получил 403. Что изменится, если ту же смету отправит его коллега? С этого вопроса началась перепроверка тестовой CRM, которую я написал с помощью нейросети. Разберём два разных отказа и случай, когда после 403 в базе обязательно должна появиться новая запись. Разобрать...",
     "date": "2026-12-17",
     "source": "Habr API",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Пользователи проверили, что GPT-6.3 Astra извлекает из видео и сканов",
+    "link": "https://tproger.ru/news/polzovateli-proverili-chto-gpt-6-3-astra-izvlekaet-iz-video-i-s",
+    "desc": "Почерк по движению руки, код телефона при скрытом экране и 89,7% обрезков из шредера: что показали авторы опытов и как защитить записи созвонов. — Читать дальше « Пользователи проверили, что GPT-6.3 Astra извлекает из видео и сканов »",
+    "date": "2026-12-17",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Модель решений Koa от Salesforce возглавила рейтинг, превью бесплатное",
+    "link": "https://tproger.ru/news/model-rewenij-koa-ot-salesforce-vozglavila-rejting-prevyu-besp",
+    "desc": "Модель решений Koa Decisions набрала 81 балл в Decision Index, но на научных статьях отвечает 12,7 с против 0,5 с у Gemini Decision 2. Превью бесплатное. — Читать дальше « Модель решений Koa от Salesforce возглавила рейтинг, превью бесплатное »",
+    "date": "2026-12-17",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Anthropic перенесла лучшие практики Claude Code из промпта в настройки",
+    "link": "https://tproger.ru/news/anthropic-perenesla-luchwie-praktiki-claude-code-iz-prompta-v-nas",
+    "desc": "Старое правило Bash(git push *) может пропустить git push --force мимо auto mode, а Stop-хук с кодом 1 не держит Claude. Что настроить по совету Anthropic. — Читать дальше « Anthropic перенесла лучшие практики Claude Code из промпта в настройки »",
+    "date": "2026-12-17",
+    "source": "Tproger",
     "cat": "ai",
     "lang": "ru"
   },
@@ -684,15 +702,6 @@
     "lang": "ru"
   },
   {
-    "title": "Шпионский скандал вокруг Nvidia разгорается всё сильнее — прокуратура Нью-Йорка запустила расследование против совета директоров",
-    "link": "https://3dnews.ru/1152763",
-    "desc": "Генеральный прокурор штата Нью-Йорк Летиция Джеймс (Letitia James) открыла расследование в отношении совета директоров Nvidia. Надзорное ведомство выясняет, что именно руководство компании знало о внебрачных связях её главы Дженсена Хуанга (Jensen Huang), в том числе с женщиной, которую подозрева...",
-    "date": "2026-12-17",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Путин призвал ускорить цифровую трансформацию Вооруженных сил России",
     "link": "https://hi-tech.mail.ru/news/163820-putin-prizval-uskorit-cifrovuyu-transformaciyu-vooruzhennyh-sil-rossii/",
     "desc": "Президент отметил, что необходимо внедрять ИИ-технологии. Президент России Владимир Путин заявил о необходимости ускорить цифровую трансформацию Вооруженных сил и внедрение технологий искусственного интеллекта. Как пишет ТАСС, об этом он сообщил на расширенном заседании коллегии Министерства обор...",
@@ -752,6 +761,33 @@
     "desc": "В ответ на фразу «Siri 112» голосовой помощник может набрать местным службам спасения. В соцсетях снова распространяется розыгрыш, участникам которого предлагают произнести фразу «Hey Siri 112». В ответ голосовой помощник Apple может вызвать экстренные службы, предупреждает Mashable. 112 — единый...",
     "date": "2026-12-17",
     "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "link": "https://whiteboard.build/",
+    "desc": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom dow...",
+    "date": "2026-12-17",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить",
+    "link": "https://habr.com/ru/articles/1121656/",
+    "desc": "Сколько кода в вашем проекте сейчас пишут агенты, и что вы им принципиально не отдаёте? Я автор redb, redb.Route, Tsak и redb.Identity: это библиотеки для .NET, которые выходят на nuget.org . Выкладывать их я начал, когда ими стало можно пользоваться не только внутри компаний, но и снаружи. Код я...",
+    "date": "2026-12-17",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Шпионский скандал вокруг Nvidia разгорается всё сильнее — прокуратура Нью-Йорка запустила расследование против совета директоров",
+    "link": "https://3dnews.ru/1152763",
+    "desc": "Генеральный прокурор штата Нью-Йорк Летиция Джеймс (Letitia James) открыла расследование в отношении совета директоров Nvidia. Надзорное ведомство выясняет, что именно руководство компании знало о внебрачных связях её главы Дженсена Хуанга (Jensen Huang), в том числе с женщиной, которую подозрева...",
+    "date": "2026-12-17",
+    "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
   },
@@ -1737,15 +1773,6 @@
     "lang": "ru"
   },
   {
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "desc": "",
-    "date": "2026-12-15",
-    "source": "Hugging Face",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
     "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
     "link": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
     "desc": "",
@@ -1834,6 +1861,15 @@
     "source": "vc.ru",
     "cat": "ai",
     "lang": "ru"
+  },
+  {
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "desc": "",
+    "date": "2026-12-15",
+    "source": "Hugging Face",
+    "cat": "ai",
+    "lang": "en"
   },
   {
     "title": "Угадайте надпись по движению руки: ChatGPT думал над этим роликом 10 минут",
