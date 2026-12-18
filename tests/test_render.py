@@ -16,7 +16,7 @@ from unittest import mock
 from news import render
 from news.config import (
     CATEGORIES, CATEGORY_DESCRIPTIONS, OG_IMAGE, SITE_NAME, SITE_TAGLINE,
-    SITE_URL,
+    SITE_URL, WORKBUDDY_URL,
 )
 from news.util import now_msk
 
@@ -174,6 +174,14 @@ class TestCategoryPage(unittest.TestCase):
     def test_rss_link_present(self):
         self.assertIn('type="application/rss+xml"', self.html)
 
+    def test_workbuddy_credit_in_header(self):
+        """Подпись о сборке живёт в шапке и ведёт по рабочей ссылке."""
+        self.assertIn(WORKBUDDY_URL, self.html)
+        self.assertRegex(
+            self.html,
+            r"<header>[\s\S]*?>WORKBUDDY AI ↗</a>[\s\S]*?</header>",
+        )
+
 
 class TestSearchIndex(unittest.TestCase):
     """Индекс поиска: файл, который читает браузер посетителя."""
@@ -266,6 +274,14 @@ class TestMainPage(unittest.TestCase):
 
     def test_rss_link_present(self):
         self.assertIn("rss.xml", self.html)
+
+    def test_workbuddy_credit_in_header(self):
+        """Та же подпись, что и в рубриках, стоит под строкой обновления."""
+        self.assertIn(WORKBUDDY_URL, self.html)
+        self.assertRegex(
+            self.html,
+            r"<header>[\s\S]*?>WORKBUDDY AI ↗</a>[\s\S]*?</header>",
+        )
 
     def test_search_field_present(self):
         self.assertIn('id="q"', self.html)

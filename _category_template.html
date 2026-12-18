@@ -48,6 +48,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 header{text-align:center;padding:30px 0 10px}
 header h1{font-size:2rem;font-weight:700;background:linear-gradient(135deg,#0071e3,#5856d6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 header p{color:var(--text2);font-size:1rem;margin-top:4px}
+.build-credit{font-size:.78rem;color:var(--text2);margin-top:2px}
+.build-credit a{color:var(--accent);text-decoration:none}
+.build-credit a:hover{text-decoration:underline}
 .nav-bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0 10px}
 .nav-btn{padding:8px 18px;border-radius:20px;border:1.5px solid var(--border);background:var(--card-bg);color:var(--text);text-decoration:none;font-size:.85rem;transition:all .2s}
 .nav-btn:hover{border-color:var(--accent);color:var(--accent)}
@@ -113,6 +116,7 @@ footer{text-align:center;padding:40px 0 20px;color:var(--text2);font-size:.85rem
 <header>
 <h1><a href="../index.html" style="color:inherit;text-decoration:none">%%SITE%%</a></h1>
 <p>%%TAGLINE%%</p>
+<div class="build-credit">%%WORKBUDDY%%</div>
 </header>
 <nav class="nav-bar">
 <a href="../ai/index.html" class="nav-btn %%ACT_ai%%">🧠 Нейросети</a>

@@ -18,7 +18,7 @@ from xml.sax.saxutils import escape as xml_escape
 from .config import (
     ABOUT_DIR, BASE_DIR, CATEGORIES, CATEGORY_DESCRIPTIONS, DOCS_DIR,
     MAX_AGE_DAYS, OG_IMAGE, SITE_DESCRIPTION, SITE_FOOTER, SITE_ICON, SITE_NAME,
-    SITE_TAGLINE, SITE_TITLE, SITE_URL, TEMPLATE_PATH,
+    SITE_TAGLINE, SITE_TITLE, SITE_URL, TEMPLATE_PATH, WORKBUDDY_CREDIT,
 )
 from .store import write_if_changed
 from .util import now_msk, safe_link
@@ -81,6 +81,9 @@ header h1 {
 }
 header p { color: var(--text2); margin-top: 4px; font-size: 1.1rem; }
 #lastUpdated { font-size: .85rem; color: var(--text2); margin-top: 4px; }
+.build-credit { font-size: .78rem; color: var(--text2); margin-top: 2px; }
+.build-credit a { color: var(--accent); text-decoration: none; }
+.build-credit a:hover { text-decoration: underline; }
 
 .cat-grid {
   display: grid;
@@ -725,6 +728,7 @@ def generate_category_page(cat_key, cat_info):
         html = f.read()
     html = html.replace("%%SITE%%", SITE_NAME)
     html = html.replace("%%TAGLINE%%", SITE_TAGLINE)
+    html = html.replace("%%WORKBUDDY%%", WORKBUDDY_CREDIT)
     html = html.replace("%%ICON%%", FAVICON)
     html = html.replace("%%TITLE%%", cat_info["emoji"] + " " + cat_info["label"])
     html = html.replace("%%ACCENT%%", cat_info["accent"])
@@ -807,6 +811,7 @@ def generate_main_page(all_news):
     <h1>{SITE_NAME}</h1>
     <p>{SITE_TAGLINE}</p>
     <div id="lastUpdated">{updated}</div>
+    <div class="build-credit">{WORKBUDDY_CREDIT}</div>
   </header>
 
   <div class="search-wrap">
