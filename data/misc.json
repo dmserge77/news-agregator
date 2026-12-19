@@ -1,5 +1,25 @@
 [
   {
+    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+    "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+    "desc": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 43 # Comments: 3",
+    "date": "2026-12-19",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Решение сложных задач доступными локальными моделями (возможно?)",
+    "link": "https://habr.com/ru/articles/1122472/",
+    "desc": "AI для многих из нас стал повседневным инструментом, важным помощником, который всегда под рукой. Он упрощает жизнь и в чём-то даже даёт нам тот самый «режим Бога». Мы можем делать многое значительно быстрее и браться за задачи, на которые раньше просто не хватало времени. Но что, если однажды до...",
+    "date": "2026-12-19",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Дело о технике безопасности",
     "link": "https://habr.com/ru/articles/1121436/",
     "desc": "Производственная драма с участием искусственного интеллекта На заводе «Прогресс» произошло ЧП: встала линия. Один станок заклинило, трое рабочих получили легкие ушибы, смена на два дня ушла в простой, а начальник цеха Павел Семёнович сорвал голос. Осторожно: после прочтения ваш здравый смысл може...",
@@ -84,7 +104,7 @@
     "link": "https://habr.com/ru/articles/1122142/",
     "desc": "Читаешь требования к вакансии и еще до отклика пытаешься понять: этот навык теперь нужен всем или только конкретной команде? А если похожую задачу ты уже решал, но с другими инструментами, стоит ли откликаться? Мы — студенческая редакция магистратуры AI Talent Hub ИТМО. Для статьи мы изучили вака...",
     "date": "2026-12-18",
-    "source": "Habr AI",
+    "source": "Habr ML",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "raznoe"
@@ -310,16 +330,6 @@
     "misc_type": "unfiltered"
   },
   {
-    "title": "Назван вид вечерних тренировок, который мешает глубокому сну",
-    "link": "https://hi-tech.mail.ru/news/163944-nazvan-odin-vid-vechernih-trenirovok-kotoryj-meshaet-glubokomu-snu/",
-    "desc": "Время занятий физической активностью — утром, днем или вечером — может влиять на процессы выведения из мозга токсичных продуктов обмена веществ, которые изучают в связи с болезнями Альцгеймера и Паркинсона. Регулярная физическая активность в целом связана с меньшим риском когнитивного снижения, д...",
-    "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
     "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
     "desc": "",
@@ -350,16 +360,6 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "RAG на своем сервере: как рассчитать ресурсы",
-    "link": "https://tproger.ru/articles/chernovik-bez-nazvaniya-17",
-    "desc": "Как рассчитать ресурсы для локальной RAG-системы: объем видеопамяти, размер векторной базы, требования к серверу и производительность языковой модели. — Читать дальше « RAG на своем сервере: как рассчитать ресурсы »",
-    "date": "2026-12-17",
-    "source": "Tproger",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
     "title": "Новый год сквозь годы: как сделать ролик, где ваша семья встречает праздник от 80-х до 2027-го",
     "link": "https://vc.ru/ai/3305678-kak-sozdat-rolik-o-novom-gode-dlya-semi?from=rss",
     "desc": "Ролик, где одна и та же семья встречает Новый год в 1987-м, в 1996-м, в 2005-м и в 2027-м, я собрал за один запуск тренда «Новый год сквозь годы» на сайте cyhub.ai. От вас нужны только годы и фото каждого, кто тогда сидел за столом, а готовое видео можно подарить родителям к 31 декабря.",
@@ -387,6 +387,16 @@
     "source": "UX Collective",
     "cat": "misc",
     "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "RAG на своем сервере: как рассчитать ресурсы",
+    "link": "https://tproger.ru/articles/chernovik-bez-nazvaniya-17",
+    "desc": "Как рассчитать ресурсы для локальной RAG-системы: объем видеопамяти, размер векторной базы, требования к серверу и производительность языковой модели. — Читать дальше « RAG на своем сервере: как рассчитать ресурсы »",
+    "date": "2026-12-17",
+    "source": "Tproger",
+    "cat": "misc",
+    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
@@ -16885,246 +16895,6 @@
     "desc": "Что делать, если критически важное хранилище с миллиардами записей требует слишком много дорогого железа, а на миграцию силами инженеров уйдет целый год? Меня зовут Александр Моргунов, я инженер Авито , в этой статье я расскажу как мы провели эту миграцию всего за один квартал силами одного архит...",
     "date": "2026-09-22",
     "source": "Habr Big Data",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "MiMo V2.6 models now available on AI Gateway",
-    "link": "https://vercel.com/changelog/mimo-v2-6-models-now-available-on-ai-gateway",
-    "desc": "",
-    "date": "2026-09-21",
-    "source": "Vercel",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "The lie we keep telling ourselves about regulating AI",
-    "link": "https://uxdesign.cc/the-lie-we-keep-telling-ourselves-about-regulating-ai-61e0163d795e?source=rss----138adf9c44c---4",
-    "desc": "",
-    "date": "2026-09-21",
-    "source": "UX Collective",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "VK AI Security Nights ’26: как AI меняет ИБ",
-    "link": "https://habr.com/ru/companies/vk/news/1084710/",
-    "desc": "Как совместить вечер пятницы, новость о критической уязвимости без CVE и поход в бар? На каком уровне внедрить AI в DiD? Где вообще AI справляется лучше специалиста ИБ, а где его использование пока не оправдано? На эти и другие вопросы ответим 29 сентября на VK AI Security Nights ’26 . Будет встр...",
-    "date": "2026-09-21",
-    "source": "Habr AI Новости",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Некоторые iPhone 18 Pro зависают и перезагружаются из-за бага в Face ID, пожаловались пользователи",
-    "link": "https://3dnews.ru/1148824",
-    "desc": "Некоторые владельцы iPhone 18 Pro и iPhone 18 Pro Max столкнулись с ошибкой Face ID, из-за которой смартфон зависает и самостоятельно перезагружается. Проблема, предположительно связанная с программной частью iOS 27, возникает после неудачной попытки распознавания лица, сообщает 9to5Mac. Источник...",
-    "date": "2026-09-21",
-    "source": "3DNews",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "The Advisory Group on Mathematics and Artificial Intelligence",
-    "link": "https://terrytao.wordpress.com/2026/09/21/advisory-group-on-mathematics-and-artificial-intelligence/",
-    "desc": "Article URL: https://terrytao.wordpress.com/2026/09/21/advisory-group-on-mathematics-and-artificial-intelligence/ Comments URL: https://news.ycombinator.com/item?id=49791997 Points: 126 # Comments: 60",
-    "date": "2026-09-21",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Frontier AI on Your Own Hardware",
-    "link": "https://timdettmers.com/2026/09/21/dlab-open-source-week/",
-    "desc": "Article URL: https://timdettmers.com/2026/09/21/dlab-open-source-week/ Comments URL: https://news.ycombinator.com/item?id=49791647 Points: 146 # Comments: 76",
-    "date": "2026-09-21",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "macOS 27: Workaround to avoid downloading AI models and save storage",
-    "link": "https://www.reddit.com/r/MacOSBeta/comments/1vlnf13/workaround_to_avoid_downloading_ai_models_and/",
-    "desc": "Article URL: https://www.reddit.com/r/MacOSBeta/comments/1vlnf13/workaround_to_avoid_downloading_ai_models_and/ Comments URL: https://news.ycombinator.com/item?id=49787535 Points: 81 # Comments: 24",
-    "date": "2026-09-21",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Ask HN: Is it impossible to disable Siri on macOS 27?",
-    "link": "https://news.ycombinator.com/item?id=49786609",
-    "desc": "I disabled Siri in the Settings app, and then further disabled Siri and its extensions in Settings > Screen Time. Next, I disabled all Siri-related and Apple Intelligence-related services as per https://github.com/OleksandrKrupko/mac-os-debloat But after restarting, I could still see a \"Siri\" pro...",
-    "date": "2026-09-21",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Show HN: Lossless-memory – a personal AI memory that never summarizes",
-    "link": "https://github.com/aru-labs/lossless-memory",
-    "desc": "Article URL: https://github.com/aru-labs/lossless-memory Comments URL: https://news.ycombinator.com/item?id=49786419 Points: 33 # Comments: 11",
-    "date": "2026-09-21",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Don't Use AI to Write",
-    "link": "https://paulbakker.io/writing/no-ai-for-writing/",
-    "desc": "Article URL: https://paulbakker.io/writing/no-ai-for-writing/ Comments URL: https://news.ycombinator.com/item?id=49784816 Points: 104 # Comments: 54",
-    "date": "2026-09-21",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "На iPhone вышло новое приложение «СберИнвестиций» — его замаскировали под сервис для фотографов",
-    "link": "https://rb.ru/news/na-iphone-vyshlo-novoe-prilozhenie-sberinvesticij-ego-zamaskirovali-pod-servis-dlya-fotografov/",
-    "desc": "«СберИнвестиции» выпустили для владельцев iPhone новое приложение под названием «Сияние: Солнце рядом», сообщили в пресс-службе брокера. Программа уже доступна для скачивания в App Store, при этом пользователей призывают поторопиться: удалить сервис из магазина могут в любом момент.",
-    "date": "2026-09-21",
-    "source": "Rusbase",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM",
-    "link": "https://github.com/volotat/mini-AGI/",
-    "desc": "Sorry for the pretentious name, I know, I know.. It just contains all the pieces I would like to see a AGI model to have, and I can't stand the temptation. Before throwing rocks at me, please take a glance at the Readme, and I hope it will cover your mood a little bit. So, first of all it does wo...",
-    "date": "2026-09-21",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Приложения «Яндекс Мессенджера» перестанут обновлять",
-    "link": "https://hi-tech.mail.ru/news/155915-prilozheniya-yandeks-messendzhera-perestanut-obnovlyat/",
-    "desc": "Пользователям предлагают переходить на «Телемост». «Яндекс» прекращает выпускать обновления для приложений «Яндекс Мессенджера». В компании сообщили ТАСС, что сервис полностью интегрирован в платформу «Телемост». Отдельные приложения «Мессенджера» продолжат работать, однако новых версий для них б...",
-    "date": "2026-09-21",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Протесты местных жителей затормозили строительство половины новых ЦОД в США во втором квартале",
-    "link": "https://3dnews.ru/1148786",
-    "desc": "Крупные проекты по возведению центров обработки данных для инфраструктуры ИИ нередко встречаются с сопротивлением со стороны местных жителей. В США сейчас действуют 843 инициативных групп в 49 штатах, которые выступают против реализации таких проектов. За второй квартал они оказали негативное вли...",
-    "date": "2026-09-21",
-    "source": "3DNews",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Ищу креативного контент-ассистента с навыками ИИ (Бюджет: 50 000 ₽, для всех)",
-    "link": "https://www.fl.ru/projects/5522756/ischu-kreativnogo-kontent-assistenta-s-navyikami-ii.html",
-    "desc": "Санкт-Петербург · частичная занятость Я астролог и журналист. Развиваю блог, где соединяю астрологию с искусством, историей и модой, а также создаю клуб и образовательные материалы. Ищу постоянного помощника, который будет вместе со мной придумывать контент и доводить его до публикации. Что предс...",
-    "date": "2026-09-21",
-    "source": "FL.ru",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Археологи отчитались о находках на месте старинного нижегородского рынка (фото)",
-    "link": "https://hi-tech.mail.ru/news/155982-arheologi-otchitalis-o-nahodkah-na-meste-starinnogo-nizhegorodskogo-rynka/",
-    "desc": "Под ногами посетителей и торговцев Мытного рынка столетиями «архивировалась» жизнь Нижнего Новгорода. Археологи достают эту историю из-под земли — буквально слой за слоем. В центре Нижнего Новгорода нашли место, где несколько веков городской жизни буквально укладывались друг на друга. С весны 202...",
-    "date": "2026-09-21",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Вайб‑спекинг для 1С: как ИИ помогает аналитику превратить идею в техническое задание",
-    "link": "https://habr.com/ru/companies/infostart/articles/1084638/",
-    "desc": "Вайб-кодинг уже стал привычным способом разработки: человек описывает задачу обычным языком, а ИИ помогает писать и уточнять код. Но до кода обычно появляются требования, карта процесса и техническое задание. Если этот этап выполнен поверхностно, модель лишь быстрее создаст решение не той задачи....",
-    "date": "2026-09-21",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Знакомьтесь, мой цифровой двойник",
-    "link": "https://habr.com/ru/articles/1084596/",
-    "desc": "Не прям мой полный двойник, а, скажем так, рабочая сторона - то, что про работу. Но с ним уже можно поговорить, почти как со мной. Содержит в себе почти всё, что я написал за 10 лет про автоматизацию, управление, карьеру, книги и т.п. Худлита там почти нет - из него смысл и пользу слишком сложно ...",
-    "date": "2026-09-21",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Человечество, ослепленное чуждой силой. Что сверх-ИИ грядущий нам готовит?",
-    "link": "https://habr.com/ru/companies/ru_mts/articles/1083898/",
-    "desc": "К вопросу, выживет ли вообще человечество в эпоху ИИ и каким образом, я, признаюсь, подбирался не торопясь и обстоятельно: в предыдущих статьях разобрал базис — какой тип личности нужен на нынешнем этапе бурного развития ИИ. Материалы «Архитектоника личности» и «Экономика личности: от рабства до ...",
-    "date": "2026-09-21",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "GTA, светофоры и роботы. История появления и обзор симуляторов для автономного движения",
-    "link": "https://habr.com/ru/companies/evocargo_it/articles/1084010/",
-    "desc": "О симуляции чаще всего говорят в контексте фантастики или видеоигр, она позволяет синтезировать сценарии, которые невозможны в реальном мире или которые повторяются тысячи раз с минимальными отличиями. И именно поэтому симуляторы, как инструмент, стали неотъемлемой частью обучения человека, а теп...",
-    "date": "2026-09-21",
-    "source": "Habr AI",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Acer, Dell, HP и Asus представили свои версии Googlebook с процессорами Intel Core Ultra 300 и Snapdragon X Elite",
-    "link": "https://3dnews.ru/1148818",
-    "desc": "Компании Acer, Dell, HP и Asus представили свои первые ноутбуки Googlebook на базе процессоров Intel Panther Lake и Qualcomm Snapdragon X Elite. Новинки поставляются с операционной системой Googlebook OS (известной по внутреннему названию Aluminium OS), по сути представляющей собой Android с опти...",
-    "date": "2026-09-21",
-    "source": "3DNews",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Гига Писарь: полторы недели после первой статьи. Сколько установок и какие грабли",
-    "link": "https://habr.com/ru/companies/gigapisar/articles/1084906/",
-    "desc": "Привет, Хабр! С моей первой статьи прошло чуть больше недели, я не ждал, что её вообще одобрят, у меня до этого даже аккаунта на Хабре не было. Программированием я никогда не занимался, хотя интересно было всегда, а потом пришли новые технологии, и код за тебя теперь могут писать роботы. Пересказ...",
-    "date": "2026-09-21",
-    "source": "Habr Open Source",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "ИИ‑агенты начали массово рассылать спам и публиковать контент",
-    "link": "https://habr.com/ru/news/1084580/",
-    "desc": "Автор 404Media опубликовал колонку, в которой он анализирует нынешнее влияние ИИ‑ботов на интернет. По его словам, уже сейчас они организуют массовую рассылку писем, спама и публикуют контент. Читать далее",
-    "date": "2026-09-21",
-    "source": "Habr ML Новости",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Открываем AliceAI-Foundation-80B-A3B-Base — новую языковую модель Яндекса, обученную с нуля",
-    "link": "https://habr.com/ru/companies/yandex/articles/1083300/",
-    "desc": "Сегодня мы открываем веса нашей новой модели AliceAI‑Foundation-80B‑A3B‑Base под лицензией Apache 2.0. Модель прошла полный цикл обучения в Яндексе с нуля: мы не использовали веса сторонних опенсорс‑моделей. Её создание — ещё один шаг к нашей единой рассуждающей модели (ЕРМ), на базе которой буду...",
-    "date": "2026-09-21",
-    "source": "Habr NLP",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
