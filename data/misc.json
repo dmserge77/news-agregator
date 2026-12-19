@@ -1,5 +1,25 @@
 [
   {
+    "title": "Дело о технике безопасности",
+    "link": "https://habr.com/ru/articles/1121436/",
+    "desc": "Производственная драма с участием искусственного интеллекта На заводе «Прогресс» произошло ЧП: встала линия. Один станок заклинило, трое рабочих получили легкие ушибы, смена на два дня ушла в простой, а начальник цеха Павел Семёнович сорвал голос. Осторожно: после прочтения ваш здравый смысл може...",
+    "date": "2026-12-19",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Google добавила в LiteRT ускорение Gemma 4 для RTX, Mac и Intel NPU",
+    "link": "https://tproger.ru/news/google-dobavila-v-litert-uskorenie-gemma-4-dlya-rtx-mac-i-intel",
+    "desc": "Google добавила в LiteRT ускорители для NVIDIA RTX, Apple Neural Engine и Intel NPU. Замеры Gemma 4 на RTX 5080, требования к памяти и команды запуска. — Читать дальше « Google добавила в LiteRT ускорение Gemma 4 для RTX, Mac и Intel NPU »",
+    "date": "2026-12-19",
+    "source": "Tproger",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Muse Video 2",
     "link": "https://dev.meta.ai/models/muse-video",
     "desc": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 3 # Comments: 0",
@@ -20,11 +40,11 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "Ask HN: What is the point of LICENCE in the AI age?",
-    "link": "https://news.ycombinator.com/item?id=50954030",
-    "desc": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombi...",
+    "title": "Expanding our safeguards on AI research",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "desc": "Comments",
     "date": "2026-12-18",
-    "source": "Hacker News",
+    "source": "Lobsters",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -97,6 +117,16 @@
     "source": "vc.ru",
     "cat": "misc",
     "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Ask HN: What is the point of LICENCE in the AI age?",
+    "link": "https://news.ycombinator.com/item?id=50954030",
+    "desc": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombi...",
+    "date": "2026-12-18",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
     "misc_type": "raznoe"
   },
   {
@@ -200,16 +230,6 @@
     "misc_type": "unfiltered"
   },
   {
-    "title": "Пользователи Duolingo массово бросают учебу",
-    "link": "https://hi-tech.mail.ru/news/163915-polzovateli-duolingo-brosayut-uchebu-posle-soten-dnei-zanyatii/",
-    "desc": "Ученики жалуются на обилие рекламы и ошибки в подсказках ИИ. В бесплатной версии приложения теперь расходуется «энергия», даже если пользователь отвечает правильно. Некоторые пользователи Duolingo бросили занятия или готовы уйти из приложения, хотя до этого учились сотни и даже тысячи дней подряд...",
-    "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
     "title": "Ask HN: Should HN have its own /meet page?",
     "link": "https://news.ycombinator.com/item?id=50950472",
     "desc": "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even ...",
@@ -217,6 +237,26 @@
     "source": "Hacker News",
     "cat": "misc",
     "lang": "en",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Ask HN: Intentional Typos on HN?",
+    "link": "https://news.ycombinator.com/item?id=50953555",
+    "desc": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard. Recently, I've come across t...",
+    "date": "2026-12-18",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "В OpenCode откажутся от Electron в пользу Rust",
+    "link": "https://habr.com/ru/articles/1121878/",
+    "desc": "ИИ‑инструмент для написания кода OpenCode отказывается от использования фреймворка Electron при разработке настольных приложений в пользу языка программирования Rust. Читать далее",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
     "misc_type": "unfiltered"
   },
   {
@@ -2337,6 +2377,16 @@
     "source": "3DNews",
     "cat": "misc",
     "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Encryption just had its Y2K moment. And Replit is ready.",
+    "link": "https://replit.com/blog/encryption-y2k-moment",
+    "desc": "You probably remember Y2K. The world worried computers would fail when the clock hit 2000. Then midnight came, and almost nothing happened, because engineers did the work ahead of time. Encryption has had an analogous version since the mid-1990s: Y2Q, the date at which quantum computers are able ...",
+    "date": "2026-12-05",
+    "source": "Replit",
+    "cat": "misc",
+    "lang": "en",
     "misc_type": "unfiltered"
   },
   {

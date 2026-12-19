@@ -1,5 +1,50 @@
 [
   {
+    "title": "Рейдерский захват цифровой среды обитания",
+    "link": "https://habr.com/ru/articles/1122272/",
+    "desc": "Давайте вспомним, с какими нарративами и в какой обёртке искусственный интеллект изначально преподносился человечеству какие-то пять лет назад? Венец творения! Наш карманный супергерой и защитник, который по первому требованию подлечит, поддержит, а мимоходом, пока делает за нас всю работу, ещё и...",
+    "date": "2026-12-19",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Что может локальный Qwen4 35B Oblitirated",
+    "link": "https://habr.com/ru/articles/1122040/",
+    "desc": "Мой сетап: Qwen4 35B Ablitiratd (уточнить какой именно) + Basalt Это uncensored версия, отказов: 0% Мое оборудование (5060 TI 16GB VRAM + 64GB RAM) Скорость токенов в секунду: ____ Зачем мне это: многие вещи обычные модели делать отазываются. Даже безобидные - проверка собственного когда на уязви...",
+    "date": "2026-12-19",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "OpenAI выпустила голосовую модель GPT-Live-1.2 с живым видео и API",
+    "link": "https://tproger.ru/news/openai-vypustila-golosovuyu-model-gpt-live-1-2-s-zhivym-video-i-a",
+    "desc": "GPT-Live-1.2 одновременно слушает, говорит и видит. На каких тарифах ChatGPT есть живое видео, сколько стоит минута в API и где модель ошибается. — Читать дальше « OpenAI выпустила голосовую модель GPT-Live-1.2 с живым видео и API »",
+    "date": "2026-12-19",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Anthropic подорожала до $2 трлн — акции создателя Claude взлетели на 87 % всего за месяц после IPO",
+    "link": "https://3dnews.ru/1152852",
+    "desc": "Акции Anthropic в пятницу подорожали на 12,8 %, до $155,07 за штуку, в результате чего рыночная капитализация разработчика ИИ-моделей Claude впервые по итогам торгов превысила $2 трлн и достигла $2,07 трлн. Всего за месяц с момента выхода компании на биржу её акции прибавили в цене 87 % относител...",
+    "date": "2026-12-19",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "ИИ-агент OpenAI Skydive для управления ПК «со скоростью мысли» добрался до Windows",
+    "link": "https://3dnews.ru/1152851",
+    "desc": "OpenAI выпустила для Windows ИИ-агента Skydive, позволяющего управлять компьютером с помощью голосовых команд. Одновременно компания временно расширила доступ к новинке — до 2 января опробовать её без дополнительной платы смогут подписчики ChatGPT Plus и Business Standard. Источник изображения: x...",
+    "date": "2026-12-19",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Pathway придумала, как «бесплатно» ускорить ИИ на GPU NVIDIA и AMD на треть с лишним",
     "link": "https://3dnews.ru/1152831",
     "desc": "Pathway анонсировала программный метод, позволяющий ускорить умножение матриц на величину 20–37 % на флагманских GPU NVIDIA и AMD, которые уже используются в ЦОД, сообщает HPCwire. Эта математическая операция является ключевой при обучении и инференсе ИИ-моделей. При внесении соответствующих корр...",
@@ -11,45 +56,9 @@
   {
     "title": "Three bugs in Anthropic's verified Rattle parser",
     "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "desc": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 215 # Comments: 50",
+    "desc": "Comments",
     "date": "2026-12-18",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-    "link": "https://github.com/V3sr/chonk.cpp",
-    "desc": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 204 # Comments: 75",
-    "date": "2026-12-18",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Gemini Helium",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 613 # Comments: 485",
-    "date": "2026-12-18",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Ask HN: Intentional Typos on HN?",
-    "link": "https://news.ycombinator.com/item?id=50953555",
-    "desc": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard. Recently, I've come across t...",
-    "date": "2026-12-18",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Anthropic's Rattle Language",
-    "link": "https://github.com/anthropics/rattle",
-    "desc": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 573 # Comments: 356",
-    "date": "2026-12-18",
-    "source": "Hacker News",
+    "source": "Lobsters",
     "cat": "ai",
     "lang": "en"
   },
@@ -216,11 +225,11 @@
     "lang": "ru"
   },
   {
-    "title": "[Перевод] Как разрабатывать приложения с Claude Code: 10 советов",
-    "link": "https://habr.com/ru/companies/hexlet/articles/1121876/",
-    "desc": "Разрабатывая браузерную 3D-игру про сноубординг, Claude Code добавил автопилот и возможность тестировать игру без отрисовки кадров. За десять секунд агент провёл 36 тестовых заездов и выяснил, что за двух персонажей можно победить, просто зажав одну клавишу. Другой баг, из-за которого игрок терял...",
+    "title": "Устал выбирать кино по 40 минут и собрал рекомендатель на 36 тысяч фильмов: 5 слоев на CPU и проблема «я это уже видел»",
+    "link": "https://habr.com/ru/articles/1122188/",
+    "desc": "Собрал свой рекомендатель полнометражного кино на 36 425 фильмов, где при кликах пользователя LLM не вызывается вообще: 5 слоев на CPU за ~50 мс, Qdrant, граф репутаций на Empirical Bayes и решения главной боли “система угадывает отлично, но я все это уже видел”. Делюсь архитектурой и реальными г...",
     "date": "2026-12-18",
-    "source": "Habr AI",
+    "source": "Habr ML",
     "cat": "ai",
     "lang": "ru"
   },
@@ -228,15 +237,6 @@
     "title": "Почему сжатие LLM не всегда ускоряет инференс и что с этим делать — часть 2",
     "link": "https://habr.com/ru/companies/ru_mts/articles/1121826/",
     "desc": "В первой части интервью со Стаматисом Лефкиммиатисом, руководителем Центра фундаментальных исследований MWS AI, мы разобрали ограничения низкоранговых разложений и математические преимущества разреженных словарей. Теперь поговорим о том, что даёт этот подход на практике: насколько сильно удаётся ...",
-    "date": "2026-12-18",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Устал выбирать кино по 40 минут и собрал рекомендатель на 36 тысяч фильмов: 5 слоев на CPU и проблема «я это уже видел»",
-    "link": "https://habr.com/ru/articles/1122188/",
-    "desc": "Собрал свой рекомендатель полнометражного кино на 36 425 фильмов, где при кликах пользователя LLM не вызывается вообще: 5 слоев на CPU за ~50 мс, Qdrant, граф репутаций на Empirical Bayes и решения главной боли “система угадывает отлично, но я все это уже видел”. Делюсь архитектурой и реальными г...",
     "date": "2026-12-18",
     "source": "Habr ML",
     "cat": "ai",
@@ -603,6 +603,60 @@
     "lang": "ru"
   },
   {
+    "title": "LG представила приложение для вывода подсказок ИИ рядом с игрой",
+    "link": "https://hi-tech.mail.ru/news/163918-lg-predstavila-prilozhenie-dlya-vyvoda-podskazok-ii-ryadom-s/",
+    "desc": "По запросу пользователя AIbyME проанализирует происходящее на экране и учтет это при подготовке ответа. Игрок сможет узнать, как победить противника, не делая скриншот. LG представила приложение AIbyME для Windows 11, которое позволит выводить ответы ChatGPT или Gemini на отдельный участок экрана...",
+    "date": "2026-12-18",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Пользователи Duolingo массово бросают учебу",
+    "link": "https://hi-tech.mail.ru/news/163915-polzovateli-duolingo-brosayut-uchebu-posle-soten-dnei-zanyatii/",
+    "desc": "Ученики жалуются на обилие рекламы и ошибки в подсказках ИИ. В бесплатной версии приложения теперь расходуется «энергия», даже если пользователь отвечает правильно. Некоторые пользователи Duolingo бросили занятия или готовы уйти из приложения, хотя до этого учились сотни и даже тысячи дней подряд...",
+    "date": "2026-12-18",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "link": "https://github.com/V3sr/chonk.cpp",
+    "desc": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 204 # Comments: 75",
+    "date": "2026-12-18",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Gemini Helium",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 613 # Comments: 485",
+    "date": "2026-12-18",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Anthropic's Rattle Language",
+    "link": "https://github.com/anthropics/rattle",
+    "desc": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 573 # Comments: 356",
+    "date": "2026-12-18",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "[Перевод] Как разрабатывать приложения с Claude Code: 10 советов",
+    "link": "https://habr.com/ru/companies/hexlet/articles/1121876/",
+    "desc": "Разрабатывая браузерную 3D-игру про сноубординг, Claude Code добавил автопилот и возможность тестировать игру без отрисовки кадров. За десять секунд агент провёл 36 тестовых заездов и выяснил, что за двух персонажей можно победить, просто зажав одну клавишу. Другой баг, из-за которого игрок терял...",
+    "date": "2026-12-18",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "GPT‑Live‑1.2 with full-duplex video",
     "link": "https://openai.com/index/introducing-gpt-live-1-2/",
     "desc": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 353 # Comments: 162",
@@ -689,15 +743,6 @@
     "desc": "Российские компании предложили Минпромторгу, Минцифры и Минфину пересмотреть условия субсидирования разработки чипов для искусственного интеллекта, сообщили «Ведомости» со ссылкой на группу компаний «Астра». Сейчас максимальный размер господдержки составляет 1,5 млрд ₽ в год на один проект. При э...",
     "date": "2026-12-18",
     "source": "Rusbase",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "LG представила приложение для вывода подсказок ИИ рядом с игрой",
-    "link": "https://hi-tech.mail.ru/news/163918-lg-predstavila-prilozhenie-dlya-vyvoda-podskazok-ii-ryadom-s/",
-    "desc": "По запросу пользователя AIbyME проанализирует происходящее на экране и учтет это при подготовке ответа. Игрок сможет узнать, как победить противника, не делая скриншот. LG представила приложение AIbyME для Windows 11, которое позволит выводить ответы ChatGPT или Gemini на отдельный участок экрана...",
-    "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
     "cat": "ai",
     "lang": "ru"
   },
@@ -790,15 +835,6 @@
     "source": "Hi-Tech Mail",
     "cat": "ai",
     "lang": "ru"
-  },
-  {
-    "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
-    "link": "https://replit.com/blog/openai-daybreak-early-access",
-    "desc": "In October, critical vulnerabilities surfaced across software that much of the internet depends on. AI is making flaws faster to find and faster to exploit, and every company now faces the same two questions about its own code: what is vulnerable, and how quickly can it be fixed? As teams ship co...",
-    "date": "2026-12-17",
-    "source": "Replit",
-    "cat": "ai",
-    "lang": "en"
   },
   {
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -1053,24 +1089,6 @@
     "lang": "ru"
   },
   {
-    "title": "Google выпустила Gemini Live Duplex 1: ИИ слушает и говорит одновременно",
-    "link": "https://tproger.ru/news/google-vypustila-gemini-live-duplex-1-ii-sluwaet-i-govorit-odno",
-    "desc": "16 декабря Google представила две голосовые модели для разговора в реальном времени: Gemini Live 1 и Gemini Live Duplex 1. Duplex 1 компания называет своей первой полнодуплексной моделью: она одновременно видит картинку с камеры или экрана, слушает собеседника и говорит сама. Live 1 обновляет про...",
-    "date": "2026-12-17",
-    "source": "Tproger",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Google DeepMind выпустила Gemini Titanium для поиска уязвимостей",
-    "link": "https://tproger.ru/news/google-deepmind-vypustila-gemini-titanium-dlya-poiska-uyazvimostej",
-    "desc": "Google DeepMind представила Gemini Titanium: 140 новых уязвимостей в Chromium, 92,2% на SEC-bench Pro и доступ только через Fairwind Beacon. — Читать дальше « Google DeepMind выпустила Gemini Titanium для поиска уязвимостей »",
-    "date": "2026-12-17",
-    "source": "Tproger",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "11 видеокарт в семи странах объединили через интернет для запуска DeepSeek V4 Pro",
     "link": "https://thecode.media/11-gpu-v-7-stranah-obedinili-cherez-internet-dlya-zapuska-deepseek-v4-pro/",
     "desc": "Настоящий p2p Сообщение 11 видеокарт в семи странах объединили через интернет для запуска DeepSeek V4 Pro появились сначала на Журнал «Код» программирование без снобизма .",
@@ -1202,6 +1220,33 @@
     "desc": "Американские школы смогут пользоваться поиском Google без ИИ Gemini — компания была вынуждена ответить на обвинения в том, что она навязывает учащимся ИИ. Для урегулирования соответствующих претензий со стороны Федеральной торговой комиссии (FTC) США Google также согласилась выплатить $1 млрд. Ис...",
     "date": "2026-12-17",
     "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
+    "link": "https://replit.com/blog/openai-daybreak-early-access",
+    "desc": "In October, critical vulnerabilities surfaced across software that much of the internet depends on. AI is making flaws faster to find and faster to exploit, and every company now faces the same two questions about its own code: what is vulnerable, and how quickly can it be fixed? As teams ship co...",
+    "date": "2026-12-17",
+    "source": "Replit",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Google выпустила Gemini Live Duplex 1: ИИ слушает и говорит одновременно",
+    "link": "https://tproger.ru/news/google-vypustila-gemini-live-duplex-1-ii-sluwaet-i-govorit-odno",
+    "desc": "16 декабря Google представила две голосовые модели для разговора в реальном времени: Gemini Live 1 и Gemini Live Duplex 1. Duplex 1 компания называет своей первой полнодуплексной моделью: она одновременно видит картинку с камеры или экрана, слушает собеседника и говорит сама. Live 1 обновляет про...",
+    "date": "2026-12-17",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Google DeepMind выпустила Gemini Titanium для поиска уязвимостей",
+    "link": "https://tproger.ru/news/google-deepmind-vypustila-gemini-titanium-dlya-poiska-uyazvimostej",
+    "desc": "Google DeepMind представила Gemini Titanium: 140 новых уязвимостей в Chromium, 92,2% на SEC-bench Pro и доступ только через Fairwind Beacon. — Читать дальше « Google DeepMind выпустила Gemini Titanium для поиска уязвимостей »",
+    "date": "2026-12-17",
+    "source": "Tproger",
     "cat": "ai",
     "lang": "ru"
   },
@@ -1692,15 +1737,6 @@
     "lang": "ru"
   },
   {
-    "title": "Запускаем Qwen4-35B (54.6 tok/s) и Qwen3.8-Flash-Next 125B на AMD RX 6650 XT (8 ГБ) и 32 ГБ ОЗУ через Strata Engine",
-    "link": "https://habr.com/ru/articles/1120972/",
-    "desc": "Локальный запуск языковых моделей (LLM) размером 35B–125B параметров традиционно ассоциируется с видеокартами NVIDIA на 24–48 ГБ видеопамяти или серверными сборками с большим объёмом ОЗУ. Однако архитектура Mixture-of-Experts (MoE) меняет требования к железу: несмотря на общий объём весов в 24–75...",
-    "date": "2026-12-16",
-    "source": "Habr Open Source",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "GPT-6.3 Astra за 20 минут восстановила четыре документа, уничтоженных в шредере",
     "link": "https://thecode.media/gpt-63-astra-vosstanovila-dokumenty-unichtozhennye-v-shredere/",
     "desc": "Звучит очень опасно Сообщение GPT-6.3 Astra за 20 минут восстановила четыре документа, уничтоженных в шредере появились сначала на Журнал «Код» программирование без снобизма .",
@@ -1760,6 +1796,15 @@
     "desc": "Четыре штата США подали иск против ряда крупнейших мировых компаний в области искусственного интеллекта, в числе которых OpenAI, Anthropic, Google, M**a и SpaceX. Цель иска — остановить разработку мощных моделей ИИ, которые плохо поддаются контролю и представляют угрозу для общественной безопасно...",
     "date": "2026-12-16",
     "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Запускаем Qwen4-35B (54.6 tok/s) и Qwen3.8-Flash-Next 125B на AMD RX 6650 XT (8 ГБ) и 32 ГБ ОЗУ через Strata Engine",
+    "link": "https://habr.com/ru/articles/1120972/",
+    "desc": "Локальный запуск языковых моделей (LLM) размером 35B–125B параметров традиционно ассоциируется с видеокартами NVIDIA на 24–48 ГБ видеопамяти или серверными сборками с большим объёмом ОЗУ. Однако архитектура Mixture-of-Experts (MoE) меняет требования к железу: несмотря на общий объём весов в 24–75...",
+    "date": "2026-12-16",
+    "source": "Habr Open Source",
     "cat": "ai",
     "lang": "ru"
   },
