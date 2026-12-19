@@ -1,8 +1,26 @@
 [
   {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "link": "https://twitter.com/mark_k/status/2134189805395120497",
+    "desc": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 115 # Comments: 37",
+    "date": "2026-12-19",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "desc": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 67 # Comments: 53",
+    "date": "2026-12-19",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
     "title": "Ask HN: How can one help improve open models?",
     "link": "https://news.ycombinator.com/item?id=50960937",
-    "desc": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 298 # Comments: 101",
+    "desc": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 336 # Comments: 116",
     "date": "2026-12-19",
     "source": "Hacker News",
     "cat": "ai",
@@ -11,11 +29,29 @@
   {
     "title": "Expanding our safeguards on AI research",
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "desc": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 583 # Comments: 615",
+    "desc": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 621 # Comments: 650",
     "date": "2026-12-19",
     "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
+  },
+  {
+    "title": "Как превратить книгу в ИИ-агента, который применяет её идеи к вашим задачам",
+    "link": "https://habr.com/ru/articles/1122382/",
+    "desc": "Папа всегда говорил мне: «Если хочешь разобраться в чём-то, просто прочитай несколько книг на эту тему». Я всегда следовал этому принципу. В итоге я прочитал разные книги на очень практичные темы: как выжить в тюрьме, как выбивать долги, как торговаться и вести переговоры, как инвестировать личны...",
+    "date": "2026-12-19",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "BB изнутри и снаружи: зачем нужна открытая IDE для агентов",
+    "link": "https://habr.com/ru/companies/bothub/articles/1122376/",
+    "desc": "К нашему 2026 году все популярнее становятся мультиагентные системы. В одном терминале правит код Claude Code, во втором Codex гоняет тесты, где-то рядом открыт Cursor со своим агентом, Gemini CLI подхватывает мелочи. История тредов размазана по всему этому хозяйству — часть лежит в одной IDE, ча...",
+    "date": "2026-12-19",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
   },
   {
     "title": "Уже доказано, что ИИ скоро заменит 21 фундаментальную профессию",
@@ -153,6 +189,15 @@
     "lang": "ru"
   },
   {
+    "title": "Anthropic создала язык программирования Rattle, чтобы заставить ИИ доказывать корректность своего кода",
+    "link": "https://3dnews.ru/1152862",
+    "desc": "В Anthropic считают, что в будущем большую часть программного кода будут писать большие языковые модели. Но чем больше работы программисты поручают искусственному интеллекту, тем сложнее им самостоятельно проверять её результаты. Решить эту проблему разработчик Claude предлагает с помощью математ...",
+    "date": "2026-12-19",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Anthropic запретит Claude помогать в создании новых ИИ-моделей — но для себя сделает исключение",
     "link": "https://3dnews.ru/1152858",
     "desc": "Компания Anthropic начнёт блокировать в следующей версии Claude Opus запросы, связанные с исследованиями в области предварительного обучения языковых моделей. Компания опасается, что искусственный интеллект может настолько ускорить разработку собственных преемников, что контролировать этот процес...",
@@ -218,7 +263,7 @@
   {
     "title": "Three bugs in Anthropic's verified Rattle parser",
     "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "desc": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 505 # Comments: 129",
+    "desc": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 522 # Comments: 136",
     "date": "2026-12-18",
     "source": "Hacker News",
     "cat": "ai",
@@ -227,7 +272,7 @@
   {
     "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
     "link": "https://github.com/V3sr/chonk.cpp",
-    "desc": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 345 # Comments: 102",
+    "desc": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 369 # Comments: 107",
     "date": "2026-12-18",
     "source": "Hacker News",
     "cat": "ai",
@@ -236,7 +281,7 @@
   {
     "title": "Gemini Helium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 739 # Comments: 608",
+    "desc": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 763 # Comments: 620",
     "date": "2026-12-18",
     "source": "Hacker News",
     "cat": "ai",
@@ -245,7 +290,7 @@
   {
     "title": "Anthropic's Rattle Language",
     "link": "https://github.com/anthropics/rattle",
-    "desc": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 709 # Comments: 402",
+    "desc": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 738 # Comments: 408",
     "date": "2026-12-18",
     "source": "Hacker News",
     "cat": "ai",
@@ -254,7 +299,7 @@
   {
     "title": "GPT‑Live‑1.2 with full-duplex video",
     "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-    "desc": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 453 # Comments: 203",
+    "desc": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 459 # Comments: 204",
     "date": "2026-12-18",
     "source": "Hacker News",
     "cat": "ai",
@@ -363,15 +408,6 @@
     "title": "О суверенном ИИ",
     "link": "https://habr.com/ru/articles/1122072/",
     "desc": "К концу 2026 года так называемый «суверенный искусственный интеллект» (Sovereign AI) перестал быть чисто маркетинговым лозунгом и стал частью геоэкономической политики крупнейших держав. За этим понятием стоит стремление государств контролировать критические звенья полного цикла создания и эксплу...",
-    "date": "2026-12-18",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Продолжение опытов с Алисой и не только с ней",
-    "link": "https://habr.com/ru/articles/1122032/",
-    "desc": "Борис Цирлин Эта статья не является продолжением предыдущей, хотя и носит похожее название: продолжены опыты с Алисой. Для лучшего понимания результатов такие же эксперименты были проведены и с виртуальными помощниками ГигаЧат от Сбера и Gemini от Google. Как и предыдущие, эти опыты могут быть по...",
     "date": "2026-12-18",
     "source": "Habr AI",
     "cat": "ai",
@@ -657,6 +693,42 @@
     "lang": "ru"
   },
   {
+    "title": "Продажи компакт-дисков в США стремительно растут — зумеры устали от бездушных соцсетей и жадности стримингов",
+    "link": "https://3dnews.ru/1152846",
+    "desc": "В США в 2026 году наметился неожиданный всплеск продаж компакт-дисков: продажи CD выросли на фоне интереса поколения зуммеров к физическим музыкальным носителям и усталости от стриминговых сервисов. Аналитики отмечают, что такое положение дел играет на руку исполнителям, которые в ином случае уст...",
+    "date": "2026-12-18",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Huawei собралась удвоить поставки ИИ-чипов — но просит покупателей приносить свою память",
+    "link": "https://3dnews.ru/1152837",
+    "desc": "Huawei намерена поставить более 2 млн ИИ-чипов в 2027 году, что примерно вдвое превышает объём текущего года, и рассчитывает воспользоваться ограничениями США, мешающими Nvidia полноценно работать на китайском рынке. Однако достижению цели может помешать нехватка памяти HBM и недостаточные произв...",
+    "date": "2026-12-18",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Пятилетняя GeForce RTX 3070 Ti вернулась в продажу — новинка Gainward получила урезанный чип от RTX 3080 Ti и цену $544",
+    "link": "https://3dnews.ru/1152836",
+    "desc": "Слухи о том, что компания Nvidia собирается вернуть в продажу одну из видеокарт предыдущего поколения, подтвердились. Компания Gainward, дочерняя структура Palit, представила в Китае новую версию GeForce RTX 3070 Ti. Это уже вторая модель из серии Ampere, вернувшаяся на рынок. Источник изображени...",
+    "date": "2026-12-18",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Первым гаджетом OpenAI станет «умный пончик» — утечка раскрыла новые подробности устройства Джони Айва",
+    "link": "https://3dnews.ru/1152820",
+    "desc": "OpenAI готовится выпустить своё первое устройство, и уже появилась достаточно подробная информация о сроках его выпуска, дизайне, интеграции приложений и обо многом другом. Свежая порция представленных ресурсом The Information сведений подтвердила то, что было известно ранее, выяснились и новые д...",
+    "date": "2026-12-18",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Человек собаке друг: глава Anthropic назвал ИИ золотистым ретривером и запретил над ним издеваться",
     "link": "https://3dnews.ru/1152845",
     "desc": "Дарио Амодеи (Dario Amodei) сравнил ИИ-модель Claude с золотистым ретривером, объяснив это её дружелюбным характером. В интервью известному видеоблогеру HUGE* Conversations Клео Абраму (Cleo Abram) он также заявил, что наука о сознании — это не до конца изученная область, поэтому к ИИ следует отн...",
@@ -693,42 +765,6 @@
     "lang": "ru"
   },
   {
-    "title": "Никаких секретов: GPT-6.3 Astra научилась читать по губам и восстанавливать уничтоженные документы — но не всегда точно",
-    "link": "https://3dnews.ru/1152801",
-    "desc": "У новой флагманской ИИ-модели OpenAI GPT-6.3 Astra обнаружилась поразительная способность извлекать информацию, которую люди предпочли бы хранить в тайне. Она якобы восстанавливает измельчённые документы, расшифровывает рукописный текст по движениям ручки, читает по губам и угадывает пароли. Исто...",
-    "date": "2026-12-18",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Продажи компакт-дисков в США стремительно растут — зумеры устали от бездушных соцсетей и жадности стримингов",
-    "link": "https://3dnews.ru/1152846",
-    "desc": "В США в 2026 году наметился неожиданный всплеск продаж компакт-дисков: продажи CD выросли на фоне интереса поколения зуммеров к физическим музыкальным носителям и усталости от стриминговых сервисов. Аналитики отмечают, что такое положение дел играет на руку исполнителям, которые в ином случае уст...",
-    "date": "2026-12-18",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Huawei собралась удвоить поставки ИИ-чипов — но просит покупателей приносить свою память",
-    "link": "https://3dnews.ru/1152837",
-    "desc": "Huawei намерена поставить более 2 млн ИИ-чипов в 2027 году, что примерно вдвое превышает объём текущего года, и рассчитывает воспользоваться ограничениями США, мешающими Nvidia полноценно работать на китайском рынке. Однако достижению цели может помешать нехватка памяти HBM и недостаточные произв...",
-    "date": "2026-12-18",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Пятилетняя GeForce RTX 3070 Ti вернулась в продажу — новинка Gainward получила урезанный чип от RTX 3080 Ti и цену $544",
-    "link": "https://3dnews.ru/1152836",
-    "desc": "Слухи о том, что компания Nvidia собирается вернуть в продажу одну из видеокарт предыдущего поколения, подтвердились. Компания Gainward, дочерняя структура Palit, представила в Китае новую версию GeForce RTX 3070 Ti. Это уже вторая модель из серии Ampere, вернувшаяся на рынок. Источник изображени...",
-    "date": "2026-12-18",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Представлены Mistral 5 Nano и Flash: флагманские модели из Европы",
     "link": "https://hi-tech.mail.ru/news/163953-mistral-nano-i-flash-oboshli-prezhnij-flagship/",
     "desc": "Mistral AI выпустила в предпросмотр модели Mistral 5 Nano и Flash. По оценкам Artificial Analysis, они обходят прежний флагман Mistral Large 4 по общему интеллекту, хотя содержат в 2,5-11 раз меньше параметров. Mistral AI выпустила в предпросмотр две открытые модели — Mistral 5 Flash и Mistral 5 ...",
@@ -747,18 +783,27 @@
     "lang": "ru"
   },
   {
-    "title": "Эксперт объяснила, почему россияне доверяют ИИ выбор товаров",
-    "link": "https://hi-tech.mail.ru/news/163943-kak-rossiyane-vybirajut-tovary-s-pomoshchyu-ii/",
-    "desc": "Нейросети помогают сравнивать модели, искать цену ниже и разбираться в характеристиках, но окончательное решение покупатели принимают с оглядкой на отзывы и знакомых. Примерно каждый третий российский интернет-покупатель уже использует ИИ при выборе товаров, а среди молодежи — почти половина, соо...",
+    "title": "Продолжение опытов с Алисой и не только с ней",
+    "link": "https://habr.com/ru/articles/1122032/",
+    "desc": "Борис Цирлин Эта статья не является продолжением предыдущей, хотя и носит похожее название: продолжены опыты с Алисой. Для лучшего понимания результатов такие же эксперименты были проведены и с виртуальными помощниками ГигаЧат от Сбера и Gemini от Google. Как и предыдущие, эти опыты могут быть по...",
     "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
+    "source": "Habr AI",
     "cat": "ai",
     "lang": "ru"
   },
   {
-    "title": "Назван вид вечерних тренировок, который мешает глубокому сну",
-    "link": "https://hi-tech.mail.ru/news/163944-nazvan-odin-vid-vechernih-trenirovok-kotoryj-meshaet-glubokomu-snu/",
-    "desc": "Время занятий физической активностью — утром, днем или вечером — может влиять на процессы выведения из мозга токсичных продуктов обмена веществ, которые изучают в связи с болезнями Альцгеймера и Паркинсона. Регулярная физическая активность в целом связана с меньшим риском когнитивного снижения, д...",
+    "title": "Никаких секретов: GPT-6.3 Astra научилась читать по губам и восстанавливать уничтоженные документы — но не всегда точно",
+    "link": "https://3dnews.ru/1152801",
+    "desc": "У новой флагманской ИИ-модели OpenAI GPT-6.3 Astra обнаружилась поразительная способность извлекать информацию, которую люди предпочли бы хранить в тайне. Она якобы восстанавливает измельчённые документы, расшифровывает рукописный текст по движениям ручки, читает по губам и угадывает пароли. Исто...",
+    "date": "2026-12-18",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Эксперт объяснила, почему россияне доверяют ИИ выбор товаров",
+    "link": "https://hi-tech.mail.ru/news/163943-kak-rossiyane-vybirajut-tovary-s-pomoshchyu-ii/",
+    "desc": "Нейросети помогают сравнивать модели, искать цену ниже и разбираться в характеристиках, но окончательное решение покупатели принимают с оглядкой на отзывы и знакомых. Примерно каждый третий российский интернет-покупатель уже использует ИИ при выборе товаров, а среди молодежи — почти половина, соо...",
     "date": "2026-12-18",
     "source": "Hi-Tech Mail",
     "cat": "ai",
@@ -824,15 +869,6 @@
     "desc": "Если завтра рядом с Москвой приземлятся инопланетяне, какую из больших языковых моделей мы будем использовать как переводчика? Спойлер: одной «лучшей» нет - есть вещатель и слушатель. А пока они не прилетели, тот же подход для выбора LLM может оказаться полезен при работе с субагентами. Читать далее",
     "date": "2026-12-18",
     "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Первым гаджетом OpenAI станет «умный пончик» — утечка раскрыла новые подробности устройства Джони Айва",
-    "link": "https://3dnews.ru/1152820",
-    "desc": "OpenAI готовится выпустить своё первое устройство, и уже появилась достаточно подробная информация о сроках его выпуска, дизайне, интеграции приложений и обо многом другом. Свежая порция представленных ресурсом The Information сведений подтвердила то, что было известно ранее, выяснились и новые д...",
-    "date": "2026-12-18",
-    "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
   },
