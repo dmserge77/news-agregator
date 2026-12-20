@@ -18,20 +18,20 @@
     "lang": "ru"
   },
   {
-    "title": "Может ли мой продукт развиваться без моего участия? Как AI-агенты меняют архитектуру SaaS",
-    "link": "https://habr.com/ru/articles/1122154/",
-    "desc": "«А у кого остался скрипт, которым мы в прошлый раз собирали отчёт?» Пока вы ищете старый скрипт в переписке, AI-агент успевает написать новый. Допустим, для проверки вы запускаете его на той же выгрузке из трекера. В старом отчёте за ноябрь — 47 закрытых багов. В новом — 52. Пять багов за месяц у...",
-    "date": "2026-12-19",
-    "source": "Habr AI",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
     "title": "Маша в MAX, Петя в Telegram: как я сделал одну игру на четыре платформы",
     "link": "https://habr.com/ru/articles/1122448/",
     "desc": "Маша создала Тайного Санту в MAX, Петя открыл приглашение в Telegram — и они играют в одной комнате, с одной жеребьёвкой. Без \"скачай еще один мессенджер ради одной игры\". Так появился \"Праздничный Тайник\": бот, в котором люди из Telegram, VK, MAX и Алисы играют вместе. Бот и фреймворк umbot, на ...",
     "date": "2026-12-19",
     "source": "Habr Open Source",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Может ли мой продукт развиваться без моего участия? Как AI-агенты меняют архитектуру SaaS",
+    "link": "https://habr.com/ru/articles/1122154/",
+    "desc": "«А у кого остался скрипт, которым мы в прошлый раз собирали отчёт?» Пока вы ищете старый скрипт в переписке, AI-агент успевает написать новый. Допустим, для проверки вы запускаете его на той же выгрузке из трекера. В старом отчёте за ноябрь — 47 закрытых багов. В новом — 52. Пять багов за месяц у...",
+    "date": "2026-12-19",
+    "source": "Habr AI",
     "cat": "platform",
     "lang": "ru"
   },
@@ -2095,14 +2095,5 @@
     "source": "3DNews",
     "cat": "platform",
     "lang": "ru"
-  },
-  {
-    "title": "Show HN: JevBench, a reproducible benchmark for typed decision models",
-    "link": "https://benchmarkheaven.com/jev-models",
-    "desc": "Hi HN! I built JevBench because Jev kicks ass, and the world deserves to know how the serious open source and fake lookalike projects really perform in comparison. Jev-class models return bounded choices and probabilities instead of text, and are disruptively faster and cheaper than LLMs, while b...",
-    "date": "2026-09-22",
-    "source": "Hacker News",
-    "cat": "platform",
-    "lang": "en"
   }
 ]
