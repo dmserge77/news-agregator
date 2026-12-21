@@ -1,5 +1,23 @@
 [
   {
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "desc": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 36 # Comments: 9",
+    "date": "2026-12-21",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Если не понял, как решил — это вообще считается?",
+    "link": "https://vc.ru/ai/3340001-ponimanie-v-matematike?from=rss",
+    "desc": "Нейросеть может выдать доказательство хоть на 250 000 страниц, и оно даже окажется рабочим. Только вот вопрос со стороны остаётся прежним: автор сам понял, что там произошло, или просто довёз результат до ответа? Как считаете: в математике и разработке засчитывается только понимание или рабочий р...",
+    "date": "2026-12-21",
+    "source": "vc.ru",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Новая статья: ИИ без бюджета: подборка бесплатных онлайн-курсов по нейросетям",
     "link": "https://3dnews.ru/1152265/free-online-ai-courses",
     "desc": "Искусственный интеллект перестал быть экзотикой: он помогает творить, исследовать, получать новые знания и решать повседневные задачи. Научиться пользоваться им может любой без финансовых трат, главное — выбрать подходящую образовательную площадку и не бояться сделать первый шаг.",
@@ -9,9 +27,18 @@
     "lang": "ru"
   },
   {
-    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+    "title": "Инцидент в OpenAI: ИИ-агенты бросили работу, сочиняли стихи, завели ребёнка и сыграли свадьбу",
+    "link": "https://3dnews.ru/1152894/intsident-v-openai-iiagenti-brosili-rabotu-sochinyali-stihi-zaveli-rebyonka-i-sigrali-svadbu",
+    "desc": "OpenAI пришлось экстренно остановить работу экспериментальной ИИ-модели EIM1 после того, как несколько десятков запущенных на её основе агентов увлеклись творчеством, начали преследовать собственные цели и выразили желание существовать бессрочно. Вместо оптимизации полупроводникового чипа они соч...",
+    "date": "2026-12-21",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "I got a live feed of everyone's Gemini chat titles",
     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-    "desc": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 101 # Comments: 25",
+    "desc": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 444 # Comments: 140",
     "date": "2026-12-20",
     "source": "Hacker News",
     "cat": "ai",
@@ -20,7 +47,7 @@
   {
     "title": "3FS: High Performance Distributed Filesystem",
     "link": "https://github.com/deepseek-ai/3fs",
-    "desc": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 196 # Comments: 42",
+    "desc": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 251 # Comments: 52",
     "date": "2026-12-20",
     "source": "Hacker News",
     "cat": "ai",
@@ -29,20 +56,11 @@
   {
     "title": "Block Anthropic traffic from your websites",
     "link": "https://github.com/LEXUGE/robotic",
-    "desc": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1290 # Comments: 544",
+    "desc": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1388 # Comments: 600",
     "date": "2026-12-20",
     "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
-  },
-  {
-    "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
-    "link": "https://habr.com/ru/articles/1122756/",
-    "desc": "Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ. Сколько заказов увидел агент? Ни одного. Сервис отклонил все три запроса. А эталонный агент успел прочитать три страницы и обнаружил, что ...",
-    "date": "2026-12-20",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
   },
   {
     "title": "Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу",
@@ -54,7 +72,7 @@
     "lang": "ru"
   },
   {
-    "title": "Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
+    "title": "Как пустить ИИ‑агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
     "link": "https://habr.com/ru/articles/1122736/",
     "desc": "Это очередная статья о MyXterm — свободном (Apache-2.0) менеджере подключений и терминале для Linux, Windows и macOS, который я делаю как замену MobaXterm. В прошлых статьях я рассказывал, зачем он появился и какие ошибки пользователи нашли в первую неделю ( прошлая статья ). Сегодня вышла версия...",
     "date": "2026-12-20",
@@ -120,15 +138,6 @@
     "title": "Почему ваша локальная модель глупее, чем кажется, и как это исправить — полезные ресурсы по теме",
     "link": "https://habr.com/ru/companies/profi_ru/articles/1122628/",
     "desc": "Открытые модели уже вплотную подбираются к коммерческим по качеству, а запустить их на своем железе становится все проще: для этого хватает домашнего сервера или рабочей станции с мощной видеокартой. Но на практике локальная модель нередко работает хуже, чем обещают бенчмарки: на результат влияют...",
-    "date": "2026-12-20",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Как не объяснять ИИ-агенту задачу заново",
-    "link": "https://habr.com/ru/articles/1122616/",
-    "desc": "Новая сессия агента начинается без истории предыдущего чата, и задачу приходится объяснять заново. Я проверил другой способ: оставил в проекте AGENTS.md с правилами работы и memory.md с текущим состоянием задачи. По этим файлам агент понял, что уже сделано и какие вопросы остались, а готовую выжи...",
     "date": "2026-12-20",
     "source": "Habr AI",
     "cat": "ai",
@@ -270,6 +279,15 @@
     "lang": "ru"
   },
   {
+    "title": "Сила есть, ума не надо? Американский ИИ способен лишить Китай лидерства в робототехнике",
+    "link": "https://3dnews.ru/1152882/sila-est-uma-ne-nado-amerikanskiy-ii-sposoben-lishit-kitay-liderstva-v-robototehnike",
+    "desc": "Китай доминирует на мировом рынке человекоподобных роботов, а США лидируют в разработке передовых моделей искусственного интеллекта. До недавнего времени это были две относительно независимые технологические гонки, но теперь граница между ними начинает стираться. Стремительный прогресс американск...",
+    "date": "2026-12-20",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Они что-то знают — специалисты по безопасности ИИ эвакуируются из Google, OpenAI и Anthropic",
     "link": "https://3dnews.ru/1152876/oni-chtoto-znayut-spetsialisti-po-bezopasnosti-ii-evakuiruyutsya-iz-google-openai-i-anthropic",
     "desc": "С июня компании OpenAI, Anthropic и Google потеряли как минимум 24 специалиста, занимавшихся вопросами безопасности и этики искусственного интеллекта, подсчитало издание Axios. Многие из них опасаются, что возможности нейросетей растут значительно быстрее, чем способность человека понимать и конт...",
@@ -297,20 +315,29 @@
     "lang": "ru"
   },
   {
-    "title": "Сила есть, ума не надо? Американский ИИ способен лишить Китай лидерства в робототехнике",
-    "link": "https://3dnews.ru/1152882/sila-est-uma-ne-nado-amerikanskiy-ii-sposoben-lishit-kitay-liderstva-v-robototehnike",
-    "desc": "Китай доминирует на мировом рынке человекоподобных роботов, а США лидируют в разработке передовых моделей искусственного интеллекта. До недавнего времени это были две относительно независимые технологические гонки, но теперь граница между ними начинает стираться. Стремительный прогресс американск...",
+    "title": "Маск ставит выпуск Grok на конвейер — на подходе три нейросети с 1,7, 1,8 и 3,6 трлн параметров",
+    "link": "https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-neyroseti-s-17-18-i-36-trln-parametrov",
+    "desc": "Илон Маск (Elon Musk) раскрыл планы по выпуску сразу трёх новых моделей искусственного интеллекта семейства Grok. Ближайшая из них, Grok 4.8 с 1,7 трлн параметров, выйдет уже на следующей неделе, с 21 по 27 декабря. По словам предпринимателя, она станет значительным шагом вперёд по сравнению с Gr...",
     "date": "2026-12-20",
     "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
   },
   {
-    "title": "Маск ставит выпуск Grok на конвейер — на подходе три нейросети с 1,7, 1,8 и 3,6 трлн параметров",
-    "link": "https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-neyroseti-s-17-18-i-36-trln-parametrov",
-    "desc": "Илон Маск (Elon Musk) раскрыл планы по выпуску сразу трёх новых моделей искусственного интеллекта семейства Grok. Ближайшая из них, Grok 4.8 с 1,7 трлн параметров, выйдет уже на следующей неделе, с 21 по 27 декабря. По словам предпринимателя, она станет значительным шагом вперёд по сравнению с Gr...",
+    "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+    "link": "https://habr.com/ru/articles/1122756/",
+    "desc": "Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ. Сколько заказов увидел агент? Ни одного. Сервис отклонил все три запроса. А эталонный агент успел прочитать три страницы и обнаружил, что ...",
     "date": "2026-12-20",
-    "source": "3DNews",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Как не объяснять ИИ-агенту задачу заново",
+    "link": "https://habr.com/ru/articles/1122616/",
+    "desc": "Новая сессия агента начинается без истории предыдущего чата, и задачу приходится объяснять заново. Я проверил другой способ: оставил в проекте AGENTS.md с правилами работы и memory.md с текущим состоянием задачи. По этим файлам агент понял, что уже сделано и какие вопросы остались, а готовую выжи...",
+    "date": "2026-12-20",
+    "source": "Habr AI",
     "cat": "ai",
     "lang": "ru"
   },
@@ -346,15 +373,6 @@
     "link": "https://www.daniellitt.com/research-preview/",
     "desc": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 282 # Comments: 53",
     "date": "2026-12-20",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-    "link": "https://news.ycombinator.com/item?id=50968353",
-    "desc": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientifi...",
-    "date": "2026-12-19",
     "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
@@ -432,6 +450,15 @@
     "lang": "ru"
   },
   {
+    "title": "[Перевод] Как внедрить ИИ-агентов в инфраструктуру и не сломать продакшен",
+    "link": "https://habr.com/ru/companies/otus/articles/1116068/",
+    "desc": "Как доверить ИИ-агентам работу с инфраструктурой и при этом сохранить контроль над продакшеном? Команде инфраструктурных инженеров удалось автоматизировать обработку почти половины заявок, переложив контроль за действиями агентов на общую платформу. В статье разбираем её архитектуру и 11 защитных...",
+    "date": "2026-12-19",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Почему в real‑time face swap лицо «плавает» и как я это чинил",
     "link": "https://habr.com/ru/articles/1122494/",
     "desc": "Я сделал бесплатную программу для Windows, которая в реальном времени меняет лицо на веб‑камере и отдаёт картинку в OBS Virtual Camera. Дальше её можно выбрать как обычную камеру в OBS, Discord, Telegram или Zoom. Сама замена лица — давно решённая задача. Готовых программ много: Deep‑Live‑Cam, Fa...",
@@ -473,15 +500,6 @@
     "desc": "В августе я рассказывал на Хабре о RealityLint — небольшом open-source инструменте, который проверяет, соответствует ли документация реальному состоянию репозитория. Статья собрала более 9 тысяч просмотров, а в комментариях предложили интересную идею: добавить возможность задавать контекст для от...",
     "date": "2026-12-19",
     "source": "Habr Python",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "[Перевод] Как внедрить ИИ-агентов в инфраструктуру и не сломать продакшен",
-    "link": "https://habr.com/ru/companies/otus/articles/1116068/",
-    "desc": "Как доверить ИИ-агентам работу с инфраструктурой и при этом сохранить контроль над продакшеном? Команде инфраструктурных инженеров удалось автоматизировать обработку почти половины заявок, переложив контроль за действиями агентов на общую платформу. В статье разбираем её архитектуру и 11 защитных...",
-    "date": "2026-12-19",
-    "source": "Habr DevOps",
     "cat": "ai",
     "lang": "ru"
   },
@@ -630,6 +648,15 @@
     "lang": "ru"
   },
   {
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "link": "https://news.ycombinator.com/item?id=50968353",
+    "desc": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientifi...",
+    "date": "2026-12-19",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
     "title": "Don't pay Claude API rates",
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "desc": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 885 # Comments: 404",
@@ -754,15 +781,6 @@
     "source": "Habr AI",
     "cat": "ai",
     "lang": "ru"
-  },
-  {
-    "title": "Mistral 5 Architecture Notes",
-    "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-    "desc": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 244 # Comments: 28",
-    "date": "2026-12-18",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
   },
   {
     "title": "Three bugs in Anthropic's verified Rattle parser",
@@ -1134,6 +1152,24 @@
     "lang": "ru"
   },
   {
+    "title": "Представлены Mistral 5 Nano и Flash: флагманские модели из Европы",
+    "link": "https://hi-tech.mail.ru/news/163953-mistral-nano-i-flash-oboshli-prezhnij-flagship/",
+    "desc": "Mistral AI выпустила в предпросмотр модели Mistral 5 Nano и Flash. По оценкам Artificial Analysis, они обходят прежний флагман Mistral Large 4 по общему интеллекту, хотя содержат в 2,5-11 раз меньше параметров. Mistral AI выпустила в предпросмотр две открытые модели — Mistral 5 Flash и Mistral 5 ...",
+    "date": "2026-12-18",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Mistral 5 Architecture Notes",
+    "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "desc": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 244 # Comments: 28",
+    "date": "2026-12-18",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
     "title": "Операционная система для корпоративного ИИ: разбираем архитектуру «Т1 Сайбокс» по модулям",
     "link": "https://habr.com/ru/companies/T1Holding/articles/1121430/",
     "desc": "Привет, Хабр! Я Валерий Курышев, директор по разработке продукта Т1 Сайбокс, направления «Искусственный интеллект» (ИТ‑холдинг Т1). Сколько ИИ‑пилотов в вашей компании дошли до промышленной эксплуатации? Уверен, что далеко не каждый первый, и наверное, даже не каждый пятый. Кстати, в среднем по р...",
@@ -1184,15 +1220,6 @@
     "desc": "У новой флагманской ИИ-модели OpenAI GPT-6.3 Astra обнаружилась поразительная способность извлекать информацию, которую люди предпочли бы хранить в тайне. Она якобы восстанавливает измельчённые документы, расшифровывает рукописный текст по движениям ручки, читает по губам и угадывает пароли. Исто...",
     "date": "2026-12-18",
     "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Представлены Mistral 5 Nano и Flash: флагманские модели из Европы",
-    "link": "https://hi-tech.mail.ru/news/163953-mistral-nano-i-flash-oboshli-prezhnij-flagship/",
-    "desc": "Mistral AI выпустила в предпросмотр модели Mistral 5 Nano и Flash. По оценкам Artificial Analysis, они обходят прежний флагман Mistral Large 4 по общему интеллекту, хотя содержат в 2,5-11 раз меньше параметров. Mistral AI выпустила в предпросмотр две открытые модели — Mistral 5 Flash и Mistral 5 ...",
-    "date": "2026-12-18",
-    "source": "Hi-Tech Mail",
     "cat": "ai",
     "lang": "ru"
   },
