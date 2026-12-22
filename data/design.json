@@ -1,14 +1,5 @@
 [
   {
-    "title": "A Language Model Built by Hand",
-    "link": "https://www.vals.ai/research/hand-built-language-model",
-    "desc": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 42 # Comments: 12",
-    "date": "2026-12-22",
-    "source": "Hacker News",
-    "cat": "design",
-    "lang": "en"
-  },
-  {
     "title": "Investigating Pangram's false positives and building my own AI detector",
     "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
     "desc": "Comments",
@@ -18,6 +9,15 @@
     "lang": "en"
   },
   {
+    "title": "Представлен проект Open UI — каталог из лучших UI‑решений для дизайнеров и ИИ-агентов",
+    "link": "https://habr.com/ru/articles/1123720/",
+    "desc": "На GitHub вышел проект Open UI — каталог из 500 лучших UI‑решений из 500 реальных приложений для дизайнеров и ИИ‑агентов. Внутри к каждому дизайну есть инструкции, по которым ИИ‑агенты адаптируют существующий проект для нового сайта или приложения. Читать далее",
+    "date": "2026-12-22",
+    "source": "Habr AI",
+    "cat": "design",
+    "lang": "ru"
+  },
+  {
     "title": "Устал повторять определения к собеседованиям и написал свой AI-помощник",
     "link": "https://habr.com/ru/articles/1123644/",
     "desc": "Собирался посмотреть, как сейчас проходят технические собеседования, но не захотел снова учить формулировки ради формулировок. Рассказываю, как устроил в Quiet Helper единый диалог, историю и тестирование контекста между разными провайдерами Читать далее",
@@ -25,6 +25,24 @@
     "source": "Habr AI",
     "cat": "design",
     "lang": "ru"
+  },
+  {
+    "title": "Designing AI Recommendations Users Can Own",
+    "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+    "desc": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, an...",
+    "date": "2026-12-22",
+    "source": "Smashing Magazine",
+    "cat": "design",
+    "lang": "en"
+  },
+  {
+    "title": "A Language Model Built by Hand",
+    "link": "https://www.vals.ai/research/hand-built-language-model",
+    "desc": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 42 # Comments: 12",
+    "date": "2026-12-22",
+    "source": "Hacker News",
+    "cat": "design",
+    "lang": "en"
   },
   {
     "title": "Show HN: ML News – Hacker News for machine learning related content",
@@ -313,15 +331,6 @@
     "source": "Hacker News",
     "cat": "design",
     "lang": "en"
-  },
-  {
-    "title": "Вайбкодинг для дизайнеров: разрешить нельзя запретить",
-    "link": "https://habr.com/ru/articles/1113430/",
-    "desc": "Раньше дизайнер приносил макет в Figma и гифку с Dribbble: «Тут карточка выезжает с пружинкой, а при свайпе — лёгкий хаптик». Программист вздыхал и угадывал, сколько миллисекунд длится «приятная пружинка» и на каком Android она взорвёт батарейку. Но на дворе ИИ-трансформация, надо меняться. Что в...",
-    "date": "2026-11-27",
-    "source": "Habr Дизайн",
-    "cat": "design",
-    "lang": "ru"
   },
   {
     "title": "Liquid AI выпустила d1.3-ultra и разделила первое место с Bison 31B",
