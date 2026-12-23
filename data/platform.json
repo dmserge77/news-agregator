@@ -4,16 +4,7 @@
     "link": "https://habr.com/ru/companies/runity/articles/1123534/",
     "desc": "Привет, Хабр! На связи команда Рег.облака. Декабрь — пожалуй, единственный месяц в году, когда можно с чистой совестью отложить бэклог и посмотреть, сколько задач за последние 12 месяцев переехало в Done. Для нас 2026-й заканчивается приятными новостями. По данным iKS-Consulting, за первые три кв...",
     "date": "2026-12-22",
-    "source": "Habr AI",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "Начинаю переводить серверы на Rust: чем заменить Kafka, BuildKit и другой тяжёлый софт",
-    "link": "https://habr.com/ru/articles/1123832/",
-    "desc": "Серверное железо резко подорожало, а мои серверы уже пора расширять. Anthropic, когда нагрузка переросла её API на Python, переписала его на Rust и сократила расход процессора на запрос на 70 %. Вот и я решил не покупать железо, а начать переводить свои серверы на Rust. Сначала я выяснил, что наг...",
-    "date": "2026-12-22",
-    "source": "Habr Open Source",
+    "source": "Habr Облака",
     "cat": "platform",
     "lang": "ru"
   },
@@ -2050,41 +2041,5 @@
     "source": "Hacker News",
     "cat": "platform",
     "lang": "en"
-  },
-  {
-    "title": "AI-powered fuzzing with the GitHub Security Lab Taskflow Agent",
-    "link": "https://github.blog/security/application-security/ai-powered-fuzzing-with-the-github-security-lab-taskflow-agent/",
-    "desc": "In this blog post, I explain how to use the new fuzzing taskflow based on the GitHub Security Lab Taskflow Agent AI framework. The post AI-powered fuzzing with the GitHub Security Lab Taskflow Agent appeared first on The GitHub Blog .",
-    "date": "2026-09-24",
-    "source": "GitHub Blog",
-    "cat": "platform",
-    "lang": "en"
-  },
-  {
-    "title": "workerd 1.20260924.1 добавил веб-поиск для Workers AI и обновил обработку байтовых потоков",
-    "link": "https://tproger.ru/news/workerd-1-20260924-1-dobavil-veb-poisk-dlya-workers-ai-i-obnovil",
-    "desc": "Cloudflare выпустила JavaScript/Wasm-среду workerd 1.20260924.1 для приложений Workers. В релизе появились веб-поиск Workers AI и изменения в обработке байтовых потоков. — Читать дальше « workerd 1.20260924.1 добавил веб-поиск для Workers AI и обновил обработку байтовых потоков »",
-    "date": "2026-09-24",
-    "source": "Tproger",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "[Перевод] AI пишет код быстрее, но ревью становится тяжелее: откуда берётся когнитивный долг",
-    "link": "https://habr.com/ru/companies/otus/articles/1085730/",
-    "desc": "Возможности AI-инструментов для разработки растут, и вместе с этим меняется привычный процесс работы с кодом: генерация занимает меньше времени, но понимание результата всё чаще становится задачей ревьюера. Разберемся, почему проверка AI-кода создаёт дополнительную когнитивную нагрузку, как из эт...",
-    "date": "2026-09-24",
-    "source": "Habr AI",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "«Активировать инфракрасный порт и войти в астрал»: пермский робот на МФМ составляет гороскопы",
-    "link": "https://hi-tech.mail.ru/news/156268-aktivirovat-infrakrasnyj-port-i-vojti-v-astral-permskij-robot-na-mfm-sostavlyaet-goroskopy/",
-    "desc": "На Международном фестивале молодежи в Екатеринбурге пермская компания «ЭР-Телеком» показала гуманоидного робота Арди, который с помощью искусственного интеллекта составляет персональные астрологические прогнозы. Это первый российский серийный человекообразный робот. На это обратил внимание коррес...",
-    "date": "2026-09-24",
-    "source": "Hi-Tech Mail",
-    "cat": "platform",
-    "lang": "ru"
   }
 ]

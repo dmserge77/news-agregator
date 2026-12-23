@@ -10,6 +10,16 @@
     "misc_type": "raznoe"
   },
   {
+    "title": "Batch processing now available in beta on AI Gateway",
+    "link": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+    "desc": "",
+    "date": "2026-12-22",
+    "source": "Vercel",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Как спрашивать GigaChat: укажи регион, или не получишь толкового ответа",
     "link": "https://habr.com/ru/articles/1123792/",
     "desc": "Интересную закономерность обнаружили в ответах Гигачата. Если задавать вопрос с упоминанием города (любого, хоть Москва, хоть Мухосранск), он дает хорошие ответы и нормальные локальные источники. На вопрос с регионом “Россия” он моментально застегивается на все пуговицы и выдает очень бедные отве...",
@@ -280,6 +290,16 @@
     "misc_type": "unfiltered"
   },
   {
+    "title": "Поиск контактов в продуктовых сетях и алкомаркетах (Бюджет: 50 000 ₽, для всех)",
+    "link": "https://www.fl.ru/projects/5530431/poisk-kontaktov-v-produktovyih-setyah-i-alkomarketah.html",
+    "desc": "для России и Казахстана Задача: Нужно вывести наш продукт (запатентованные цифровые видеошелфстопперы) на ЛПР в продуктовом ритейле (федеральные и местные сети) и алкомаркетах. • Форматы для сетей: продажа оборудования или бесплатная установка за наш счет (разделение рекламного дохода). Кого ищем...",
+    "date": "2026-12-21",
+    "source": "FL.ru",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
     "title": "MAX просит отключить автоблокировку Samsung ради обновления",
     "link": "https://tproger.ru/news/max-prosit-otklyuchit-avtoblokirovku-samsung-radi-obnovleniya",
     "desc": "Разбор встроенных обновлений на Samsung: MAX ведёт к отключению автоблокировки, Т‑Банк скачивает APK в «Загрузки», Сбер открывает Galaxy Store. — Читать дальше « MAX просит отключить автоблокировку Samsung ради обновления »",
@@ -323,6 +343,16 @@
     "title": "Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M",
     "link": "https://habr.com/ru/articles/1122692/",
     "desc": "В первой статье я собрал домашний сервер на двух серверных ускорителях AMD Instinct MI50 16 ГБ (прошитых в Radeon VII) за 32 000 рублей подружил их со свежей Ubuntu 26.04 через Distrobox и запустил MoE-модель Qwen4-35B-A3B (UD-Q4_K_XL) на контексте 131K со скоростью ~61 ток/с. Публикация собрала ...",
+    "date": "2026-12-20",
+    "source": "Habr Open Source",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Как пустить ИИ‑агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
+    "link": "https://habr.com/ru/articles/1122736/",
+    "desc": "Это очередная статья о MyXterm — свободном (Apache-2.0) менеджере подключений и терминале для Linux, Windows и macOS, который я делаю как замену MobaXterm. В прошлых статьях я рассказывал, зачем он появился и какие ошибки пользователи нашли в первую неделю ( прошлая статья ). Сегодня вышла версия...",
     "date": "2026-12-20",
     "source": "Habr Open Source",
     "cat": "misc",
@@ -1955,6 +1985,16 @@
     "desc": "Ещё в октябре компании Red Hat и IBM сообщили об обнаружении более 400 новых уязвимостей, выявленных в реальном коде на языке Java. Теперь в рамках инициативы Lightwell — проекта с открытым исходным кодом, использующего ИИ для анализа цепочек поставок программного обеспечения, — сообщается о выяв...",
     "date": "2026-12-11",
     "source": "Habr Open Source",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Ваши интересы раскрыты. Узнайте, как Ozon решает, какой пуш вам отправить",
+    "link": "https://habr.com/ru/companies/ozontech/articles/1117192/",
+    "desc": "Всем привет! Меня зовут Нурлан, я ведущий математик-разработчик в команде рекомендаций Ozon. В этой статье расскажу, как и зачем мы каждый день генерируем миллионы кандидатов для рекомендательной системы пуш-рассылок. Разберём, почему мы отказались от ручной подготовки промо-рассылок, как формиру...",
+    "date": "2026-12-11",
+    "source": "Habr NLP",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -16515,276 +16555,6 @@
     "desc": "Каждая профессиональная область деятельности должна иметь своих специалистов, говорящих на своем «птичьем» языке. Иначе, какая же она профессиональная. Язык этот не является попыткой выделиться и набить себе цену. Нет, он появляется по причине необходимости собственных устоявшихся понятий. Так фо...",
     "date": "2026-09-25",
     "source": "Habr Big Data",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Vercel Connect now supports TanStack AI",
-    "link": "https://vercel.com/changelog/vercel-connect-tanstack-ai",
-    "desc": "",
-    "date": "2026-09-24",
-    "source": "Vercel",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Accelerating vision-language models with LFM2.5-VL-DSpark",
-    "link": "https://huggingface.co/blog/LiquidAI/lfm2-5-vl-dspark",
-    "desc": "",
-    "date": "2026-09-24",
-    "source": "Hugging Face",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "What the Bible got right about AI",
-    "link": "https://uxdesign.cc/what-the-bible-got-right-about-ai-340d32b82b5c?source=rss----138adf9c44c---4",
-    "desc": "",
-    "date": "2026-09-24",
-    "source": "UX Collective",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Представлена беспроводная внешняя видеокарта WiCi One — с Wi-Fi 7 и SSD на 4 Тбайт",
-    "link": "https://3dnews.ru/1148992",
-    "desc": "Устройство WiCi One разработано для локального запуска больших языковых моделей искусственного интеллекта — внешняя видеокарта предусматривает беспроводное подключение по протоколу Wi-Fi 7, встроенный SSD объёмом 4 Тбайт и поддержку нескольких устройств. Начальная цена — $1999. Источник изображен...",
-    "date": "2026-09-24",
-    "source": "3DNews",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Китайская видеокарта Lisuan LX 7G100 должна была стать конкурентом RTX 4060 — но в играх едва обошла девятилетнюю RX 580",
-    "link": "https://3dnews.ru/1148988",
-    "desc": "Несмотря на успешный старт продаж, видеокарта Lisuan Tech LX 7G100 оказалась скорее местным достижением для Китая, чем конкурентом лидерам мирового рынка. Согласно результатам независимых тестов, проведённых профильным немецким изданием PC Games Hardware, новая LX 7G100 оказалась лишь немногим мо...",
-    "date": "2026-09-24",
-    "source": "3DNews",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Google’s Project Suncatcher to put ML infrastructure in space",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/",
-    "desc": "https://www.nytimes.com/2026/09/24/technology/google-suncatc... ( https://archive.ph/BGFnP ) Comments URL: https://news.ycombinator.com/item?id=49830606 Points: 174 # Comments: 332",
-    "date": "2026-09-24",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Сергей Брин. Как мальчик из семьи эмигрантов построил Google и заработал $256 млрд",
-    "link": "https://rb.ru/neuro/sergey-brin-google/",
-    "desc": "В шесть лет Сергей Брин приехал в США почти без английского, а в 25 вместе с Ларри Пейджем превратил университетский проект в Google. Потом были четверть триллиона долларов состояния, провал Google Glass, уход из ежедневного управления и возвращение ради искусственного интеллекта. Разбираемся, по...",
-    "date": "2026-09-24",
-    "source": "Rusbase",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "curio"
-  },
-  {
-    "title": "Tutoring company tells parents to save their money and 'use AI instead'",
-    "link": "https://www.afr.com/policy/health-and-education/tutoring-company-tell-parents-to-save-their-money-and-use-ai-instead-20260923-p60z0r",
-    "desc": "Article URL: https://www.afr.com/policy/health-and-education/tutoring-company-tell-parents-to-save-their-money-and-use-ai-instead-20260923-p60z0r Comments URL: https://news.ycombinator.com/item?id=49831690 Points: 103 # Comments: 170",
-    "date": "2026-09-24",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Jev Is Not a Language Model, but It Breaks Like One",
-    "link": "https://blog.checkpoint.com/ai-security/jev-is-not-a-language-model-but-it-breaks-like-one-prompt-injection-against-a-typed-decision-model/",
-    "desc": "Article URL: https://blog.checkpoint.com/ai-security/jev-is-not-a-language-model-but-it-breaks-like-one-prompt-injection-against-a-typed-decision-model/ Comments URL: https://news.ycombinator.com/item?id=49830172 Points: 25 # Comments: 2",
-    "date": "2026-09-24",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Meta takes down a critical video about meta AI Glasses after filming at Meta",
-    "link": "https://www.reddit.com/r/facebook/comments/1wotwrk/meta_takes_down_a_critical_video_about_meta_ai/",
-    "desc": "Article URL: https://www.reddit.com/r/facebook/comments/1wotwrk/meta_takes_down_a_critical_video_about_meta_ai/ Comments URL: https://news.ycombinator.com/item?id=49827794 Points: 491 # Comments: 275",
-    "date": "2026-09-24",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Contrastive Language Models",
-    "link": "https://contrastive-lm.notion.site/",
-    "desc": "Article URL: https://contrastive-lm.notion.site/ Comments URL: https://news.ycombinator.com/item?id=49826221 Points: 124 # Comments: 33",
-    "date": "2026-09-24",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Virtio-nvgpu: Near-native Nvidia GPU access inside a KVM guest",
-    "link": "https://github.com/nestrilabs/virtio-nvgpu",
-    "desc": "Article URL: https://github.com/nestrilabs/virtio-nvgpu Comments URL: https://news.ycombinator.com/item?id=49824864 Points: 137 # Comments: 56",
-    "date": "2026-09-24",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Combining Machine Learning and Homomorphic Encryption in the Apple Ecosystem",
-    "link": "https://machinelearning.apple.com/research/homomorphic-encryption",
-    "desc": "Comments",
-    "date": "2026-09-24",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Стали известны любимые бренды россиян: в лидерах — Ozon, Яндекс и Сбер",
-    "link": "https://rb.ru/news/stali-izvestny-lyubimye-brendy-rossiyan-v-liderah-ozon-yandeks-i-sber/",
-    "desc": "По итогам рейтинга любимых брендов россиян Ozon занял первое место, сообщает РБК со ссылкой на исследование аналитического центра НАФИ. Вторую строчку занял Яндекс, третью — Сбер. Samsung опустился на четвертое место.",
-    "date": "2026-09-24",
-    "source": "Rusbase",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Feds Target AI Critics as \"Foreign Agents\"",
-    "link": "https://www.kenklippenstein.com/p/feds-think-ai-critics-are-foreign",
-    "desc": "Article URL: https://www.kenklippenstein.com/p/feds-think-ai-critics-are-foreign Comments URL: https://news.ycombinator.com/item?id=49824686 Points: 272 # Comments: 270",
-    "date": "2026-09-24",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "FLAWED's Flaws and What This Means for Industry Research",
-    "link": "https://suhacker.ai/p/flaweds-flaws-and-what-this-means-for-industry-research/",
-    "desc": "Article URL: https://suhacker.ai/p/flaweds-flaws-and-what-this-means-for-industry-research/ Comments URL: https://news.ycombinator.com/item?id=49824969 Points: 19 # Comments: 4",
-    "date": "2026-09-24",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "ИИ-актриса сорвалась на интервью и неожиданно перешла на китайский язык",
-    "link": "https://hi-tech.mail.ru/news/156194-ii-aktrisa-sorvalas-na-intervyu-i-neozhidanno-pereshla-na-kitajskij-yazyk/",
-    "desc": "Ранее против ее появления уже выступил профсоюз SAG-AFTRA и несколько голливудских звезд. ИИ-«актриса» Тилли Норвуд сорвалась прямо в прямом эфире британского телеведущего Пирса Моргана. Во время интервью она неожиданно и без всякой видимой причины перешла на китайский язык. Норвуд — цифровая акт...",
-    "date": "2026-09-24",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Microsoft вернула легендарную мышь спустя 10 лет — теперь с виброотдачей",
-    "link": "https://hi-tech.mail.ru/news/156234-microsoft-vernula-legendarnuyu-mysh-spustya-10-let-teper-s-vibrootdachej/",
-    "desc": "Новая Surface Mouse (2nd Edition) получила виброотдачу для Windows, настраиваемую кнопку и подключение сразу к трем устройствам. Microsoft впервые за 10 лет представила новую Surface Mouse. Главной особенностью Surface Mouse (2nd Edition) стала встроенная виброотдача: она дает тактильный отклик п...",
-    "date": "2026-09-24",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Атомные часы побили рекорд точности — на сцену вышел тяжёлый лютеций",
-    "link": "https://3dnews.ru/1148968",
-    "desc": "Учёные из Национального университета Сингапура создали новый тип сверхточных атомных часов, отказавшись от давно используемых веществ вроде цезия и рубидия. Физики впервые показали возможность работать с атомами лютеция — истинного «тяжеловеса» среди других элементов для атомных оптических часов....",
-    "date": "2026-09-24",
-    "source": "3DNews",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Альфа-Банк и VK Tech договорились о развитии цифровых решений для бизнеса",
-    "link": "https://hi-tech.mail.ru/news/156254-alfa-bank-i-vk-tech-dogovorilis-o-razvitii-cifrovyh-reshenij-dlya-biznesa/",
-    "desc": "Альфа-Банк и VK Tech заключили соглашение о сотрудничестве в области развития и совместного продвижения цифровых решений. Меморандум подписали в ходе конференции для руководителей цифровой трансформации и топ-менеджмента компаний VK WorkSpace Conf 2026. В центре сотрудничества — технологии, котор...",
-    "date": "2026-09-24",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Компания WiCi представила беспроводную видеокарту с подключением по Wi-Fi",
-    "link": "https://hi-tech.mail.ru/news/156266-wici-one-besprovodnoi-egpu-wi-fi-7-dlya-lokalnogo-ii/",
-    "desc": "Внешний GPU-блок отображается в системе как обычная локальная видеокарта, позволяет запускать игры и работать с ИИ. Компания WiCi анонсировала беспроводной внешний GPU-блок WiCi One. Устройство подключается к ПК или ноутбуку через Wi-Fi 7 и с помощью фирменного протокола отображается в операционн...",
-    "date": "2026-09-24",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Онлайн-шутер Quake Champions стал платным",
-    "link": "https://hi-tech.mail.ru/news/156262-quake-champions-stala-platnoi-i-ushla-iz-microsoft-store/",
-    "desc": "Шутер от id Software и Bethesda покинул Microsoft Store и стал платным в Steam. Действующие игроки сохраняют доступ бесплатно, а вся монетизация — боевые пропуска, лутбоксы, магазин — убрана. Quake Champions стала платной после восьми лет в режиме free-to-play. С 23 сентября 2026 года шутер досту...",
-    "date": "2026-09-24",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Show HN: Koi.rest – watch some fish and regain your balance",
-    "link": "https://koi.rest",
-    "desc": "Hi there. My name is Paul. I’m a developer, an explorer and I’ve got ADHD. As of the beginning of August, I’m also unemployed. This last part, along with everything else this past year, has caused me a great deal of stress. While our balcony zen garden project is yet to be completed, I had an ide...",
-    "date": "2026-09-24",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Show HN: Whiteboard (YC W26) – An open-source IDE for thoughtful software design",
-    "link": "https://github.com/devdotfast/whiteboard",
-    "desc": "Hello! We’re Sid, Alex, Ketan, and Milan. We’re building Whiteboard ( https://whiteboard.dev.fast/ ), an open-source desktop app where humans and agents can architect software together in a common workspace. Here’s our repo: https://github.com/devdotfast/whiteboard . We were missing the feeling o...",
-    "date": "2026-09-24",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Помощь с диссертацией, разбита на 4 этапа (Бюджет: 50 000 ₽, для всех)",
-    "link": "https://www.fl.ru/projects/5523250/pomosch-s-dissertatsiey-razbita-na-4-etapa.html",
-    "desc": "Требуется помочь с диссертацией для технического вуза.Тема связана с оптимизацией состава смешанного хладагента на ср производстве СПГ (технология одинарного цикла СХ с воздушным охлаждением). Оригинальность: от 80% по Антиплагиат.ВУЗ.Сроки: 1-1.5 месяца (готовы разбить на 4 этапа с пошаговой опл...",
-    "date": "2026-09-24",
-    "source": "FL.ru",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "When chat is the wrong UI",
-    "link": "https://github.blog/ai-and-ml/github-copilot/when-chat-is-the-wrong-ui/",
-    "desc": "What is a developer to do when they need something more tangible than a chat box? Enter canvases. The post When chat is the wrong UI appeared first on The GitHub Blog .",
-    "date": "2026-09-24",
-    "source": "GitHub Blog",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Рынок вычислений в России, Казахстане и Беларуси",
-    "link": "https://habr.com/ru/articles/1086402/",
-    "desc": "Сколько вычислительной мощности реально у России, Казахстана и Беларуси — и что из этого доступно CTO прямо сейчас. Прайсы: аренда H100 от 342 ₽/час, серая карта от 2,65 млн ₽; порог, когда выгоднее купить, чем платить за API. Господдержка: 243-ФЗ уже в силе, пакет 71,7 млрд ₽ обсуждается, платны...",
-    "date": "2026-09-24",
-    "source": "Habr Облака",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
