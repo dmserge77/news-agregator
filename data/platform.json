@@ -1,19 +1,19 @@
 [
   {
-    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "link": "https://news.ycombinator.com/item?id=51020354",
-    "desc": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks mac...",
-    "date": "2026-12-23",
-    "source": "Hacker News",
-    "cat": "platform",
-    "lang": "en"
-  },
-  {
     "title": "HurriCache MCP: Координатор состояния для AI агентов",
     "link": "https://habr.com/ru/articles/1124312/",
     "desc": "Предположим, у нас есть набор агентов (разных и с разной стоимостью), каждому агенту нужно поставить задачу, получить результат и убедится в том что в процессе выполнения он не упал или не вышел за бюджет. После анализа существующих решений я пришёл к выводу, что ни одно из готовых решений не реш...",
     "date": "2026-12-23",
     "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Google собрала 70 советов по ИИ: шесть для разработчиков",
+    "link": "https://tproger.ru/news/google-sobrala-70-sovetov-po-ii-west-dlya-razrabotchikov",
+    "desc": "Из 70 советов Google за 2026 год выбрали шесть для разработки: MCP с документацией Gemini, чтение частей файла, /swarm в Antigravity, AI Studio и Gemma 4. — Читать дальше « Google собрала 70 советов по ИИ: шесть для разработчиков »",
+    "date": "2026-12-23",
+    "source": "Tproger",
     "cat": "platform",
     "lang": "ru"
   },
@@ -25,6 +25,15 @@
     "source": "Tproger",
     "cat": "platform",
     "lang": "ru"
+  },
+  {
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "link": "https://news.ycombinator.com/item?id=51020354",
+    "desc": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks mac...",
+    "date": "2026-12-23",
+    "source": "Hacker News",
+    "cat": "platform",
+    "lang": "en"
   },
   {
     "title": "Рецензия на книгу «Трансформеры в действии»: от механизма внимания до QLoRA и защиты языковых моделей",
@@ -2041,41 +2050,5 @@
     "source": "vc.ru",
     "cat": "platform",
     "lang": "ru"
-  },
-  {
-    "title": "Векторный поиск: деплой без GPU на Triton Inference Server",
-    "link": "https://habr.com/ru/companies/magnit/articles/1083418/",
-    "desc": "Перед каждым ML-разработчиком, после обучения прекрасной модели, которая поднимет бизнесу метрики, а тебе годовую премию, возникает вопрос: а как ее задеплоить в сервисе, чтоб она начала работать? А ты пошел отдыхать. Читать далее",
-    "date": "2026-09-25",
-    "source": "Habr ML",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "Релиз OpenIDE: Claude Code, Codex, OpenCode и Cursor прямо в IDE",
-    "link": "https://habr.com/ru/companies/haulmont/news/1086598/",
-    "desc": "Вышла новая версия OpenIDE . Главное изменение: AI-плагин стал доступен всем пользователям OpenIDE Pro . Теперь с Claude Code, Codex, OpenCode и Cursor можно работать прямо в среде разработки: поставить задачу агенту, посмотреть изменения в коде, запустить приложение и проверить результат во встр...",
-    "date": "2026-09-25",
-    "source": "Habr AI Новости",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "Почему AI-агент не цифровой сотрудник",
-    "link": "https://habr.com/ru/companies/tn_digital/articles/1086454/",
-    "desc": "AI-агент уже выполняет часть работы, которую раньше делал человек. Но это ещё не делает его цифровым сотрудником. Человек приходит в организацию не только со знаниями, но и с профессиональными нормами, пониманием контекста правил и границами, которые не нужно дополнительно прописывать. У агента э...",
-    "date": "2026-09-25",
-    "source": "Habr AI",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "Show HN: Doom or Bloom, map your AI worldview",
-    "link": "https://www.doom-or-bloom.com",
-    "desc": "Map your AI worldview by answering a few questions, and see how you compare with others. only takes a few minutes && free & open source && private by default && powered by Jev I think this is a really important question for everyone to be asking themselves, and my hope is that this lil project he...",
-    "date": "2026-09-25",
-    "source": "Hacker News",
-    "cat": "platform",
-    "lang": "en"
   }
 ]
