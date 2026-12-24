@@ -1,8 +1,48 @@
 [
   {
-    "title": "Perplexity for Engineering",
-    "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-    "desc": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 33 # Comments: 13",
+    "title": "Открытые модели для скрытия персональных данных: что разрешает лицензия и почему каждая выигрывает на своём тесте",
+    "link": "https://habr.com/ru/articles/1124464/",
+    "desc": "На ai4privacy, своих собственных обучающих данных, популярная модель скрывает 0.947 спанов, что является лучшим результатом на этом тестовом наборе. На Gretel finance она скрывает 0.385. На новом отложенном наборе 0.537. Если бы вы тестировали только на своих собственных данных, то вы бы разверну...",
+    "date": "2026-12-24",
+    "source": "Habr ML",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "«Алиса AI» начала сама заполнять формы в «Яндекс Браузере»",
+    "link": "https://tproger.ru/news/alisa-ai-nachala-sama-zapolnyat-formy-v-yandeks-brauzere",
+    "desc": "Агент «Действуй на сайтах» нажимает кнопки и заполняет формы там, где вы уже вошли в аккаунт. Что он делает сам, что подтверждаете вы и с чего начать. — Читать дальше « «Алиса AI» начала сама заполнять формы в «Яндекс Браузере» »",
+    "date": "2026-12-24",
+    "source": "Tproger",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Открытый драйвер обогнал драйвер Nvidia в 46 вычислительных тестах из 63",
+    "link": "https://tproger.ru/news/otkrytyj-drajver-obognal-drajver-nvidia-v-46-vychislitelnyh-test",
+    "desc": "Открытый драйвер NVDRIVER на Rust обошёл драйвер Nvidia в 46 из 63 вычислительных тестов. Что уже работает, чего нет и кому стоит его пробовать. — Читать дальше « Открытый драйвер обогнал драйвер Nvidia в 46 вычислительных тестах из 63 »",
+    "date": "2026-12-24",
+    "source": "Tproger",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "ServiceNow закрыла уязвимость AI Platform, через которую уже шли атаки",
+    "link": "https://tproger.ru/news/servicenow-zakryla-uyazvimost-ai-platform-cherez-kotoruyu-uzhe-wli",
+    "desc": "В ServiceNow AI Platform закрыли уязвимость CVE-2026-138442 с оценкой 9,3 из 10. Её использовали в атаках до исправления. Список версий и порядок действий. — Читать дальше « ServiceNow закрыла уязвимость AI Platform, через которую уже шли атаки »",
+    "date": "2026-12-24",
+    "source": "Tproger",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "link": "https://devin.ai/blog/neon-vs-opus",
+    "desc": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 326 # Comments: 115",
     "date": "2026-12-23",
     "source": "Hacker News",
     "cat": "misc",
@@ -12,17 +52,7 @@
   {
     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
     "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "desc": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 296 # Comments: 145",
-    "date": "2026-12-23",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Inference engineering for decision models",
-    "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-    "desc": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 96 # Comments: 9",
+    "desc": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 435 # Comments: 196",
     "date": "2026-12-23",
     "source": "Hacker News",
     "cat": "misc",
@@ -65,6 +95,26 @@
     "desc": "",
     "date": "2026-12-23",
     "source": "UX Collective",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Perplexity for Engineering",
+    "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "desc": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 33 # Comments: 13",
+    "date": "2026-12-23",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Inference engineering for decision models",
+    "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+    "desc": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 96 # Comments: 9",
+    "date": "2026-12-23",
+    "source": "Hacker News",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -410,16 +460,6 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "Лучшая инвестиция в продуктивность сейчас - учить своего AI-агента",
-    "link": "https://vc.ru/id16565/3342982-kak-obuchit-ai-agenta-dlya-povysheniya-produktivnosti?from=rss",
-    "desc": "Мне кажется, самое ценное, во что сейчас можно вкладываться, чтобы перейти на AI-native подход, - это собственный AI-агент. Причем техническая часть тут вторична. Основная работа - в интеграциях, скиллах и обучении: своем и в первую очередь агента.",
-    "date": "2026-12-21",
-    "source": "vc.ru",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
     "title": "Ego, not AI, will be the downfall of the designer",
     "link": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
     "desc": "",
@@ -427,6 +467,16 @@
     "source": "UX Collective",
     "cat": "misc",
     "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Лучшая инвестиция в продуктивность сейчас - учить своего AI-агента",
+    "link": "https://vc.ru/id16565/3342982-kak-obuchit-ai-agenta-dlya-povysheniya-produktivnosti?from=rss",
+    "desc": "Мне кажется, самое ценное, во что сейчас можно вкладываться, чтобы перейти на AI-native подход, - это собственный AI-агент. Причем техническая часть тут вторична. Основная работа - в интеграциях, скиллах и обучении: своем и в первую очередь агента.",
+    "date": "2026-12-21",
+    "source": "vc.ru",
+    "cat": "misc",
+    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
