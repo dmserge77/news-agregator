@@ -1,5 +1,14 @@
 [
   {
+    "title": "Show HN: Zr – Ruby compiler written in Ruby",
+    "link": "https://github.com/ryanseys/zr",
+    "desc": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can...",
+    "date": "2026-12-25",
+    "source": "Hacker News",
+    "cat": "platform",
+    "lang": "en"
+  },
+  {
     "title": "Blood: системный язык программирования от создателей OpenCode",
     "link": "https://habr.com/ru/companies/selectel/articles/1125056/",
     "desc": "Команда Anomaly, стоящая за ИИ-агентом OpenCode, представила Blood — системный язык программирования общего назначения, компилируемый в нативный код и WebAssembly. Хотя авторы позиционируют его как универсальный инструмент, его архитектура и тулчейн изначально адаптированы под быстрый цикл разраб...",
@@ -2131,23 +2140,5 @@
     "source": "Hacker News",
     "cat": "platform",
     "lang": "en"
-  },
-  {
-    "title": "Buda 1.29.1 добавила редактирование публикаций через API",
-    "link": "https://tproger.ru/news/buda-1-29-1-dobavila-redaktirovanie-publikacij-cherez-api",
-    "desc": "Облачная среда для команд с ИИ-агентами Buda разрешила приложениям и агентам редактировать собственные посты и ответы в Community через API. — Читать дальше « Buda 1.29.1 добавила редактирование публикаций через API »",
-    "date": "2026-09-27",
-    "source": "Tproger",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "AI API ключ для всех нейросетей: единый агрегатор ИИ API в России с бесплатным доступом",
-    "link": "https://vc.ru/services/3162127-ai-api-klyuch-dlya-neyrosetey-v-rossii?from=rss",
-    "desc": "Нейросети уже стали рабочим инструментом для разработки, маркетинга, аналитики, поддержки клиентов и создания контента. Но при подключении нескольких моделей возникает практическая проблема: у каждого провайдера собственная регистрация, авторизация, формат запросов, биллинг и набор ограничений.",
-    "date": "2026-09-27",
-    "source": "vc.ru",
-    "cat": "platform",
-    "lang": "ru"
   }
 ]

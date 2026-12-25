@@ -1,14 +1,5 @@
 [
   {
-    "title": "MCP-серверы в песочнице и при защите почты: передаем рутину аналитика ИБ агентам",
-    "link": "https://habr.com/ru/companies/pt/articles/1124626/",
-    "desc": "Почему песочница сочла файл вредоносным? Письмо не дошло до адресата — его остановил фильтр, или произошел сбой при доставке? Чтобы ответить на первый вопрос, аналитик открывает карточку задания и смотрит, какие признаки сработали при проверке файла. Для ответа на второй вопрос он ищет письмо и с...",
-    "date": "2026-12-24",
-    "source": "Habr ML",
-    "cat": "agent",
-    "lang": "ru"
-  },
-  {
     "title": "AI agents look a lot like malware",
     "link": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
     "desc": "Comments",
@@ -16,6 +7,15 @@
     "source": "Lobsters",
     "cat": "agent",
     "lang": "en"
+  },
+  {
+    "title": "MCP-серверы в песочнице и при защите почты: передаем рутину аналитика ИБ агентам",
+    "link": "https://habr.com/ru/companies/pt/articles/1124626/",
+    "desc": "Почему песочница сочла файл вредоносным? Письмо не дошло до адресата — его остановил фильтр, или произошел сбой при доставке? Чтобы ответить на первый вопрос, аналитик открывает карточку задания и смотрит, какие признаки сработали при проверке файла. Для ответа на второй вопрос он ищет письмо и с...",
+    "date": "2026-12-24",
+    "source": "Habr ML",
+    "cat": "agent",
+    "lang": "ru"
   },
   {
     "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
@@ -607,15 +607,6 @@
     "link": "https://www.cnbc.com/2026/09/28/nvidia-releases.html",
     "desc": "Article URL: https://www.cnbc.com/2026/09/28/nvidia-releases.html Comments URL: https://news.ycombinator.com/item?id=49879883 Points: 167 # Comments: 211",
     "date": "2026-09-28",
-    "source": "Hacker News",
-    "cat": "agent",
-    "lang": "en"
-  },
-  {
-    "title": "Show HN: TinyAIArena watch AI agents battle it out",
-    "link": "https://tinyaiarena.com/",
-    "desc": "Did you ever click on an “AI Arena” expecting glorious battle and instead get a boring benchmark? If so, this project is for you: proper life-or-death fights between four models on a picturesque 8×8 grid. May the most intelligent one win! Click on any of the matches to spectate them. Code: https:...",
-    "date": "2026-09-27",
     "source": "Hacker News",
     "cat": "agent",
     "lang": "en"
