@@ -1,14 +1,5 @@
 [
   {
-    "title": "Show HN: Zr – Ruby compiler written in Ruby",
-    "link": "https://github.com/ryanseys/zr",
-    "desc": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can...",
-    "date": "2026-12-25",
-    "source": "Hacker News",
-    "cat": "platform",
-    "lang": "en"
-  },
-  {
     "title": "Blood: системный язык программирования от создателей OpenCode",
     "link": "https://habr.com/ru/companies/selectel/articles/1125056/",
     "desc": "Команда Anomaly, стоящая за ИИ-агентом OpenCode, представила Blood — системный язык программирования общего назначения, компилируемый в нативный код и WebAssembly. Хотя авторы позиционируют его как универсальный инструмент, его архитектура и тулчейн изначально адаптированы под быстрый цикл разраб...",
@@ -34,6 +25,15 @@
     "source": "Tproger",
     "cat": "platform",
     "lang": "ru"
+  },
+  {
+    "title": "Show HN: Zr – Ruby compiler written in Ruby",
+    "link": "https://github.com/ryanseys/zr",
+    "desc": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can...",
+    "date": "2026-12-25",
+    "source": "Hacker News",
+    "cat": "platform",
+    "lang": "en"
   },
   {
     "title": "Состоялся релиз Swift SDK 1.0 для MCP",
