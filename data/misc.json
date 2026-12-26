@@ -1,5 +1,35 @@
 [
   {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "desc": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 14 # Comments: 2",
+    "date": "2026-12-26",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "link": "https://github.com/CyberTofue/Superintelligence-1",
+    "desc": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 99 # Comments: 55",
+    "date": "2026-12-26",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "10-411: Compilers for Machine Learning",
+    "link": "https://10-411.com/",
+    "desc": "Instructor: George Hotz Comments",
+    "date": "2026-12-26",
+    "source": "Lobsters",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Ai Боксёрские перчатки Clinch",
     "link": "https://vc.ru/id1456499/3355158-ai-boksyorskie-perchatki-clinch?from=rss",
     "desc": "На юморе и держусь",
@@ -8,16 +38,6 @@
     "cat": "misc",
     "lang": "ru",
     "misc_type": "curio"
-  },
-  {
-    "title": "Inference Cooperative",
-    "link": "https://docs.inference.coop/",
-    "desc": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 364 # Comments: 121",
-    "date": "2026-12-25",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
   },
   {
     "title": "Dev Mystery Hunt",
@@ -47,6 +67,16 @@
     "source": "vc.ru",
     "cat": "misc",
     "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Inference Cooperative",
+    "link": "https://docs.inference.coop/",
+    "desc": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 364 # Comments: 121",
+    "date": "2026-12-25",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
     "misc_type": "raznoe"
   },
   {
@@ -150,11 +180,11 @@
     "misc_type": "unfiltered"
   },
   {
-    "title": "Поиск контактов в продуктовых сетях и алкомаркетах (Бюджет: 50 000 ₽, для всех)",
-    "link": "https://www.fl.ru/projects/5530431/poisk-kontaktov-v-produktovyih-setyah-i-alkomarketah.html",
-    "desc": "для России и Казахстана Задача: Нужно вывести наш продукт (запатентованные цифровые видеошелфстопперы) на ЛПР в продуктовом ритейле (федеральные и местные сети) и алкомаркетах. • Форматы для сетей: продажа оборудования или бесплатная установка за наш счет (разделение рекламного дохода). Кого ищем...",
+    "title": "BlueVoice TTS: как я перенёс локальную озвучку на Android",
+    "link": "https://habr.com/ru/articles/1125210/",
+    "desc": "До недавнего времени я пользовался RuVoice TTS ( https://ruvoice-tts.github.io/ ). В целом программа меня устраивала. Когда я начал слушать книги, мне захотелось попробовать другие модели синтеза речи и посмотреть, какого качества озвучки можно добиться на телефоне. Позже, когда я занялся разрабо...",
     "date": "2026-12-25",
-    "source": "FL.ru",
+    "source": "Habr AI",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -1765,6 +1795,16 @@
     "desc": "А то комиссии Яндекс-Такси просто конские) Бот в ВК , чтобы соблюсти все требования законодательства. Кстати, если у кого есть опыт по юридическому оформлению хранения персональных данных и тп, буду благодарен за совет. Если что, для служб такси там много всяких тонкостей. Благо есть ИИ, хоть пом...",
     "date": "2026-12-17",
     "source": "Habr Python",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Qwen4 подмешивает чужие слова в половину ответов. Проверил движки, кванты и сэмплинг на 15 языках — дело не в них",
+    "link": "https://habr.com/ru/articles/1121356/",
+    "desc": "Если вы уже пробовали новый Qwen4-35B‑A3B, то наверняка видели такое: «По оценкам 欧盟 ской комиссии…» — китайское «Евросоюз» с русским окончанием. «Поршни соединены с коленчатым валом special ными шатунами» — склейка, повторяется в двух разных ответах. Модель пишет по‑русски, но часть слов выходит...",
+    "date": "2026-12-17",
+    "source": "Habr NLP",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
