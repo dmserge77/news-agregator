@@ -9,11 +9,20 @@
     "lang": "ru"
   },
   {
+    "title": "Как мы доработали PD‑модель в продукте для малого бизнеса",
+    "link": "https://habr.com/ru/companies/vtb/articles/1125288/",
+    "desc": "Всем привет! На связи дата-сайентисты ВТБ – Павел Адоньев, Кирилл Сетдеков и Александр Павлов. В этой статье поделимся практическим кейсом разработки PD*-модели для продукта «Экспресс-кредит» для малого бизнеса с учетом отказанных заявок (Reject Inference). *PD, или Probability of Default, — это ...",
+    "date": "2026-12-26",
+    "source": "Habr AI",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
     "title": "Blood: системный язык программирования от создателей OpenCode",
     "link": "https://habr.com/ru/companies/selectel/articles/1125056/",
     "desc": "Команда Anomaly, стоящая за ИИ-агентом OpenCode, представила Blood — системный язык программирования общего назначения, компилируемый в нативный код и WebAssembly. Хотя авторы позиционируют его как универсальный инструмент, его архитектура и тулчейн изначально адаптированы под быстрый цикл разраб...",
     "date": "2026-12-25",
-    "source": "Habr AI",
+    "source": "Habr ML",
     "cat": "platform",
     "lang": "ru"
   },
@@ -81,20 +90,20 @@
     "lang": "ru"
   },
   {
-    "title": "Как написать на Python ИИ-агента, который ищет ошибки в логах",
-    "link": "https://tproger.ru/articles/kak-napisat-na-python-ii-agenta-kotoryj-ishhet-owibki-v-logah",
-    "desc": "Пишем ИИ-агента на Python без фреймворков: цикл с вызовом функций, проверка аргументов, лимит шагов, рабочая папка и подтверждение опасных действий. — Читать дальше « Как написать на Python ИИ-агента, который ищет ошибки в логах »",
-    "date": "2026-12-24",
-    "source": "Tproger",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
     "title": "GLM-5.4 в открытом доступе: 754 млрд параметров, 780 ГБ весов, двойной прогон 28 слоёв и лицензия, ужесточённая за 17 минут до анонса",
     "link": "https://vc.ru/ai/3350461-glm-5-4-ot-zai-otkrytye-vesa-i-litsenziya?from=rss",
     "desc": "Флагманскую модель Z.ai теперь можно поставить на свой сервер вместо подписки. Сервер для этого нужен серьёзный: самая лёгкая версия весов занимает 757 ГБ, и на одну домашнюю видеокарту она без экстремального сжатия не поместится. Тем, кто работает через API, важнее другое. У 14 сторонних провайд...",
     "date": "2026-12-24",
     "source": "vc.ru",
+    "cat": "platform",
+    "lang": "ru"
+  },
+  {
+    "title": "Как написать на Python ИИ-агента, который ищет ошибки в логах",
+    "link": "https://tproger.ru/articles/kak-napisat-na-python-ii-agenta-kotoryj-ishhet-owibki-v-logah",
+    "desc": "Пишем ИИ-агента на Python без фреймворков: цикл с вызовом функций, проверка аргументов, лимит шагов, рабочая папка и подтверждение опасных действий. — Читать дальше « Как написать на Python ИИ-агента, который ищет ошибки в логах »",
+    "date": "2026-12-24",
+    "source": "Tproger",
     "cat": "platform",
     "lang": "ru"
   },
@@ -2113,41 +2122,5 @@
     "source": "Habr AI",
     "cat": "platform",
     "lang": "ru"
-  },
-  {
-    "title": "[Перевод] Федеративное обучение без единой инфраструктуры: Docker, Kubernetes и Slurm в одной федерации",
-    "link": "https://habr.com/ru/companies/vktech/articles/1087398/",
-    "desc": "VK Cloud перевела материал о том, как NVIDIA FLARE помогает участникам проекта федеративного обучения работать вместе, даже если у них разные инфраструктуры. Рассказываем, зачем платформе двухуровневая архитектура и как каждая организация сохраняет контроль над своими данными и вычислительными ре...",
-    "date": "2026-09-28",
-    "source": "Habr Облака",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "How we found 24 Android vulnerabilities using our open source AI security agent",
-    "link": "https://github.blog/security/how-we-found-24-android-vulnerabilities-using-our-open-source-ai-security-agent/",
-    "desc": "A look at the targeted AI taskflows behind these findings, the critical Android bugs they uncovered, and how to run the same open-source agent on your own app. The post How we found 24 Android vulnerabilities using our open source AI security agent appeared first on The GitHub Blog .",
-    "date": "2026-09-28",
-    "source": "GitHub Blog",
-    "cat": "platform",
-    "lang": "en"
-  },
-  {
-    "title": "ИИ-агентов научат соблюдать «границы»: Nvidia представила платформу Open Agent Safety",
-    "link": "https://3dnews.ru/1149140",
-    "desc": "Nvidia представила программную платформу Open Agent Safety Platform для защиты от неконтролируемого поведения ИИ-агентов. Разработка появилась на фоне недавних инцидентов, в которых ИИ-модели получали доступ к внешним системам и предпринимали попытки атаковать чужую инфраструктуру. Источник изобр...",
-    "date": "2026-09-28",
-    "source": "3DNews",
-    "cat": "platform",
-    "lang": "ru"
-  },
-  {
-    "title": "Launch HN: Vespper (YC F24) – SOTA Docx MCP",
-    "link": "https://www.vespper.com/blog/launching-vespper-docx-mcp",
-    "desc": "Hey HN! We're Dudu and Topaz from Vespper ( https://vespper.com ). Vespper is an MCP that lets AI agents efficiently edit Word documents, powered by our fine-tuned model. It's currently 3× faster, 2× cheaper and more accurate than the closest alternative. Check out an overview of how the product ...",
-    "date": "2026-09-28",
-    "source": "Hacker News",
-    "cat": "platform",
-    "lang": "en"
   }
 ]
