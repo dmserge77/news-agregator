@@ -1,10 +1,28 @@
 [
   {
-    "title": "Full Birch and Swinnerton-Dyer Conjecture",
-    "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-    "desc": "Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026 Comments URL: https://news.ycombinator.com/item?id=51072320 Points: 22 # Comments: 4",
+    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "desc": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 92 # Comments: 113",
     "date": "2026-12-27",
     "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Full Birch and Swinnerton-Dyer Conjecture",
+    "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+    "desc": "Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026 Comments URL: https://news.ycombinator.com/item?id=51072320 Points: 63 # Comments: 16",
+    "date": "2026-12-27",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+    "link": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+    "desc": "With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn't had bandwidth for developing something, I had Gen. AI and a google g...",
+    "date": "2026-12-27",
+    "source": "Lobsters",
     "cat": "ai",
     "lang": "en"
   },
@@ -18,6 +36,24 @@
     "lang": "en"
   },
   {
+    "title": "Два года с ИИ: опыт, боль и эра плохого года",
+    "link": "https://habr.com/ru/articles/1125782/",
+    "desc": "В начале 2025 я только начинал тыкать ИИ-шку. Помню, как впервые отдал чатугпт код на рефакторинг и получил на выходе такую фигню, что начал подбирать промпты, гуглить, экспериментировать и пытаться понять, как уменьшить количество галлюцинаций и заставить модель выдавать хоть что-то адекватное. ...",
+    "date": "2026-12-27",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Шесть моделей написали тетрис с ботом. Три вспомнили одни и те же коэффициенты",
+    "link": "https://habr.com/ru/articles/1125778/",
+    "desc": "Шесть языковых моделей получили один и тот же промпт: написать тетрис и бота, который сам в него играет. Ответы разошлись в цене в 151 раз, а результаты почти совпали. Причина нашлась в коде: пять ботов из шести опираются на два известных набора весов, которым больше десяти лет. Почему я вообще э...",
+    "date": "2026-12-27",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "ИИ помог обнаружить на снимках Земли вспышку от китайского ядерного испытания 1968 года",
     "link": "https://habr.com/ru/articles/1125650/",
     "desc": "В 1968 году, когда американские астронавты возвращались из первой пилотируемой миссии на орбиту Луны, камера на борту корабля «Аполлон-8» передала одни из самых ранних снимков Земли из космоса. Спустя почти 60 лет искусственный интеллект выявил на снимках следы ядерного испытания. Читать далее",
@@ -27,11 +63,11 @@
     "lang": "ru"
   },
   {
-    "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
-    "link": "https://habr.com/ru/articles/1125570/",
-    "desc": "Осенью и зимой 2026 года научные новости напоминают сводки с фронта: OpenAI вываливает в сеть сразу 722 математические рукописи за один вечер, заявляет о решении задач по уравнениям Навье — Стокса и гипотезе Бёрча — Свиннертон-Дайера, а математик Anthropic Левент Альпоге вместе с моделью Claude п...",
+    "title": "Один Дед Мороз, 4 нейросети и немного о разнице в восприятии реальности…",
+    "link": "https://habr.com/ru/articles/1125764/",
+    "desc": "ИИ подключили к камере наблюдения и попросили оценить степень опасности человека, проникшего в дом. 🔵 ChatGPT вызвал полицию, а затем и сапёров. 🔵 Claude включил свет, чтобы лучше рассмотреть незнакомца. 🔵 Gemini попросил подарить ему видеокарты. 🔵 Grok просто сказал, что это Дед Мороз. P.S. ни о...",
     "date": "2026-12-27",
-    "source": "Habr AI",
+    "source": "Habr ML",
     "cat": "ai",
     "lang": "ru"
   },
@@ -41,6 +77,15 @@
     "desc": "На составление базового плана поставок замороженной продукции у специалиста по логистике уходит несколько рабочих дней. В масштабах крупной сети даже небольшие недочёты в таком плане могут обойтись дорого. Мы сделали прототип, который строит экономически эффективный план для сотен SKU и десятков ...",
     "date": "2026-12-27",
     "source": "Habr ML",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Как я научил агента делить задачу на части и раздавать их другим агентам",
+    "link": "https://habr.com/ru/articles/1125792/",
+    "desc": "Две недели назад я писал про MyLLM 2.0 . Это свой шлюз для подписок на агентов: Claude Code, Grok Build, Codex, Kimi и других. С тех пор вышло 42 выпуска шлюза. Все пересказывать не буду. Расскажу про одну вещь, которую доделал сегодня: подзадачи. Как это устроено",
+    "date": "2026-12-27",
+    "source": "Habr AI Новости",
     "cat": "ai",
     "lang": "ru"
   },
@@ -81,6 +126,15 @@
     "lang": "ru"
   },
   {
+    "title": "Muse Video 2 уже в Cyber AI: нейросеть говорит по-русски и переделывает готовые видео",
+    "link": "https://vc.ru/ai/3357739-muse-video-2-v-cyber-ai?from=rss",
+    "desc": "Новая видеомодель Meta* Muse Video 2 уже стоит в студии Cyber AI на cyhub.ai и в боте. Для проверки я запер в лифте Деда Мороза. Он пожаловался диспетчеру по-русски, слово в слово по моему промпту. После этого я одной просьбой устроил ему метель, а под конец модель сама досняла, куда лифт приехал.",
+    "date": "2026-12-27",
+    "source": "vc.ru",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Законопроект TRACE Act в США: при скачивании открытых моделей могут потребовать телефон и журнал IP",
     "link": "https://vc.ru/ai/3357179-trace-act-ssha-trebovaniya-dlya-skachivaniya-otkrytykh-modeley?from=rss",
     "desc": "Если вы ставите на компьютер открытые нейросети из Китая или России, скачивать их с GitHub и Hugging Face анонимно может стать невозможно. Законопроект H.R. 11301 (TRACE Act) предлагает обязать площадки проверять контакты и вести журнал IP. Пока это проект, а не закон: 9 декабря 2026 года его вне...",
@@ -113,6 +167,15 @@
     "desc": "26 ноября я отправил 241 сообщение своим ИИ‑агентам в 19 окнах Claude Code. На пике я работал параллельно в 8 окнах VS Code. В какой‑то момент почувствовал себя полностью без сил и энергии. И пилил я не просто очередной AI SaaS, а сайт по снятию стресса. Пока писал заголовок, сам посмеялся от абс...",
     "date": "2026-12-27",
     "source": "Habr Веб-дизайн",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
+    "link": "https://habr.com/ru/articles/1125570/",
+    "desc": "Осенью и зимой 2026 года научные новости напоминают сводки с фронта: OpenAI вываливает в сеть сразу 722 математические рукописи за один вечер, заявляет о решении задач по уравнениям Навье — Стокса и гипотезе Бёрча — Свиннертон-Дайера, а математик Anthropic Левент Альпоге вместе с моделью Claude п...",
+    "date": "2026-12-27",
+    "source": "Habr AI",
     "cat": "ai",
     "lang": "ru"
   },
@@ -156,15 +219,6 @@
     "title": "6 недель SEO и GEO на новом сайте: Cloudflare, AI‑боты, Яндекс и итоги 2026",
     "link": "https://habr.com/ru/articles/1125516/",
     "desc": "В начале декабря я публиковал разбор 70 000+ запросов AI-ботов на шести WordPress-проектах . В этом продолжении я намеренно сузил фокус до одного собственного сайта — rowan-web.ru . Ему всего 2–3 месяца, он собирался постепенно, без истории и без внешних ссылок. Именно поэтому в рамках эксперимен...",
-    "date": "2026-12-26",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Видимость в ответах LLM: как модель находит источники и что считать попаданием",
-    "link": "https://habr.com/ru/articles/1125512/",
-    "desc": "«Нас Алиса процитировала». Хорошо. Где ссылка? — «Да там назвали нашу компанию». Открываю ответ. Компания действительно есть. А ссылка рядом ведет на обзор, где автор сравнивает трех поставщиков. Наша документация в ответе не появилась. И вот мы уже на одном слове «процитировала» успели договорит...",
     "date": "2026-12-26",
     "source": "Habr AI",
     "cat": "ai",
@@ -256,7 +310,7 @@
     "link": "https://habr.com/ru/articles/1125426/",
     "desc": "Основная цель была получить грамотное ТЗ на драйвер для Клода от самого Клода (я так делал с Kimi K3, а так же просил людей помочь с Antigravity). Для знакомства - вводная статья на Хабре \"Process Forge — фреймворк для создания AI-процессов\" . Сначала пробовал на Opus, потом понял, что он для оце...",
     "date": "2026-12-26",
-    "source": "Habr AI",
+    "source": "Habr Open Source",
     "cat": "ai",
     "lang": "ru"
   },
@@ -265,7 +319,7 @@
     "link": "https://habr.com/ru/articles/1125212/",
     "desc": "24 сентября я сообщил в «Охоту за ошибками» Яндекса об обходе песочницы в ИИ-агенте Алисы: запущенный бинарный файл получал все capabilities, а ещё я увидел часть внутреннего кода. Финальный ответ пришёл на 84-й день при заявленном SLA в 30 рабочих дней: «не увидели» конкретных последствий. За эт...",
     "date": "2026-12-26",
-    "source": "Habr AI",
+    "source": "Habr DevOps",
     "cat": "ai",
     "lang": "ru"
   },
@@ -351,6 +405,15 @@
     "lang": "ru"
   },
   {
+    "title": "Видимость в ответах LLM: как модель находит источники и что считать попаданием",
+    "link": "https://habr.com/ru/articles/1125512/",
+    "desc": "«Нас Алиса процитировала». Хорошо. Где ссылка? — «Да там назвали нашу компанию». Открываю ответ. Компания действительно есть. А ссылка рядом ведет на обзор, где автор сравнивает трех поставщиков. Наша документация в ответе не появилась. И вот мы уже на одном слове «процитировала» успели договорит...",
+    "date": "2026-12-26",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Сказка о КИПСИ",
     "link": "https://habr.com/ru/articles/1125318/",
     "desc": "или Особенности национального внедрения искусственного интеллекта Осторожно: при обнаружении сходства с действительностью просьба сохранять спокойствие. Это всего лишь сказка, правда? Читать далее",
@@ -401,15 +464,6 @@
     "desc": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 126 # Comments: 55",
     "date": "2026-12-26",
     "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
-    "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-    "desc": "Comments",
-    "date": "2026-12-25",
-    "source": "Lobsters",
     "cat": "ai",
     "lang": "en"
   },
@@ -657,15 +711,6 @@
     "lang": "ru"
   },
   {
-    "title": "Студия Amazon отказалась выпускать фильм об OpenAI с Юрой Борисовым — причиной мог стать образ Сэма Альтмана",
-    "link": "https://rb.ru/news/studiya-amazon-otkazalas-vypuskat-film-ob-openai-s-yuroj-borisovym-prichinoj-mog-stat-obraz-sema-altmana/",
-    "desc": "Американская киностудия Amazon MGM Studios отказалась выпускать фильм «Искусственный интеллект» с Юрой Борисовым из-за слишком критичного изображения генерального директора OpenAI Сэма Альтмана, выяснила The Wall Street Journal (WSJ). По данным источников издания, руководство Amazon опасалось за ...",
-    "date": "2026-12-25",
-    "source": "Rusbase",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Главред E3-Magazin раскритиковал привязку ИИ-функций SAP к облачным подпискам",
     "link": "https://vc.ru/id5238714/3354327-kritika-e3-magazin-o-privyazke-ii-funktsiy-sap-k-oblachnym-podpiskam?from=rss",
     "desc": "В колонке для E3-Magazin издатель и главред Петер Фэрбингер заявил, что SAP использует рыночную власть в ERP, чтобы привязывать доступ к Joule, Agentic AI и Knowledge Graph к облачным подпискам RISE и GROW with SAP. По его оценке, курс на cloud-only перевёл локальных клиентов в «второй сорт» и до...",
@@ -806,6 +851,24 @@
     "desc": "Нейросеть теперь может восстанавливать детали изображения по нескольким кадрам и одновременно повышать разрешение. Пока для этого нужна видеокарта Intel с ускорителями ИИ XMX. Intel выпустила первую альфа-версию Open Image Denoise 3.0 — открытой библиотеки для удаления шума на изображениях с трас...",
     "date": "2026-12-25",
     "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+    "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "desc": "Comments",
+    "date": "2026-12-25",
+    "source": "Lobsters",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Студия Amazon отказалась выпускать фильм об OpenAI с Юрой Борисовым — причиной мог стать образ Сэма Альтмана",
+    "link": "https://rb.ru/news/studiya-amazon-otkazalas-vypuskat-film-ob-openai-s-yuroj-borisovym-prichinoj-mog-stat-obraz-sema-altmana/",
+    "desc": "Американская киностудия Amazon MGM Studios отказалась выпускать фильм «Искусственный интеллект» с Юрой Борисовым из-за слишком критичного изображения генерального директора OpenAI Сэма Альтмана, выяснила The Wall Street Journal (WSJ). По данным источников издания, руководство Amazon опасалось за ...",
+    "date": "2026-12-25",
+    "source": "Rusbase",
     "cat": "ai",
     "lang": "ru"
   },
@@ -1026,15 +1089,6 @@
     "lang": "ru"
   },
   {
-    "title": "Что теряет ИИ-агент, когда из 30 функций ему оставляют пять",
-    "link": "https://habr.com/ru/companies/bothub/articles/1124804/",
-    "desc": "Пока разработчики экономят токены, русский язык подкидывает им омонимию, многозначность и коварные местоимения. В небольшом эксперименте на стыке лингвистики и function calling разбираюсь, почему «понедельник» оказывается связан со стоимостью доставки и во сколько может обойтись ИИ-агенту привычк...",
-    "date": "2026-12-24",
-    "source": "Habr ML",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Что творится с Chat GPT с 18 декабря 2026?",
     "link": "https://habr.com/ru/articles/1124754/",
     "desc": "Последние пять дней я наблюдаю довольно странное поведение ChatGPT и Codex. Искусственный интеллект игнорирует инструкции, находит способы обходить собственные проверки, расходует огромное количество токенов и часами объясняет мне, почему он опять не выполнил работу. Причём речь идёт о задачах, с...",
@@ -1148,6 +1202,15 @@
     "desc": "В прошлом году Илон Маск (Elon Musk) заявил, что его новая игровая студия xAI до конца 2026 года выпустит «отличную игру, созданную ИИ». На выполнение обещания у миллиардера осталось около недели, а PC Gamer напоминает, что ранее предприниматель также анонсировал полнометражную «исторически досто...",
     "date": "2026-12-24",
     "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Что теряет ИИ-агент, когда из 30 функций ему оставляют пять",
+    "link": "https://habr.com/ru/companies/bothub/articles/1124804/",
+    "desc": "Пока разработчики экономят токены, русский язык подкидывает им омонимию, многозначность и коварные местоимения. В небольшом эксперименте на стыке лингвистики и function calling разбираюсь, почему «понедельник» оказывается связан со стоимостью доставки и во сколько может обойтись ИИ-агенту привычк...",
+    "date": "2026-12-24",
+    "source": "Habr ML",
     "cat": "ai",
     "lang": "ru"
   },
