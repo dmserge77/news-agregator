@@ -1,5 +1,23 @@
 [
   {
+    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "desc": "Article URL: https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes Comments URL: https://news.ycombinator.com/item?id=51079731 Points: 38 # Comments: 11",
+    "date": "2026-12-28",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Домашняя генерация на Qwen4: ~23 ток/с. Рабочее место за 6 368 рублей",
+    "link": "https://habr.com/ru/articles/1125872/",
+    "desc": "Вместо вступления Куплено на Авито: Материнка Tyan S2932 с двумя CPU Opteron и 64 гб DDR2 - 3 868 руб. P104-100 8 гб, это майнинговая GTX 1070 - 2 500 руб. Итого: 6 368 руб. На Хабре постоянно выходят статьи про локальные нейросети. Почти всегда там рассказывают про барское железо, которое стоит ...",
+    "date": "2026-12-28",
+    "source": "Habr ML",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Sony разрешила себе обучать ИИ на персональных данных игроков PlayStation — отказаться нельзя",
     "link": "https://3dnews.ru/1153165/sony-razreshila-sebe-obuchat-ii-na-personalnih-dannih-igrokov-playstation-otkazatsya-nelzya",
     "desc": "Sony обновила политику конфиденциальности, согласно которой она теперь может использовать персональные данные игроков для обучения моделей искусственного интеллекта. При этом возможности отказаться от участия в обучении ИИ у пользователей в документе не предусмотрено. Источник изображения: Kerde ...",
@@ -7,6 +25,15 @@
     "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
+  },
+  {
+    "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+    "desc": "Article URL: https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/ Comments URL: https://news.ycombinator.com/item?id=51079145 Points: 10 # Comments: 0",
+    "date": "2026-12-27",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
   },
   {
     "title": "Rust’s LLM policy doesn’t work",
@@ -1098,20 +1125,11 @@
     "lang": "ru"
   },
   {
-    "title": "Как выжать из CatBoost максимум перед нейросетевым апгрейдом",
-    "link": "https://habr.com/ru/companies/vk/articles/1124822/",
-    "desc": "Привет, Хабр! Меня зовут Арслан Разин, я ML‑инженер в отделе качества поиска AI VK. В основе видеопоиска всегда лежали две задачи. Ролик должен отвечать на запрос, и человек должен захотеть его посмотреть. В ранней схеме видеопоиска VK обе задачи решала одна модель ранжирования и в свое время мы ...",
-    "date": "2026-12-24",
-    "source": "Habr ML",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Может ли модель BERT с 34M параметров быть лучше модели МТС 140M?",
     "link": "https://habr.com/ru/articles/1124814/",
     "desc": "Что если взять готовую нейросеть от МТС на 34 миллиона параметров и попробовать улучшить ее качественные показатели до уровня более старших моделей. Спустя множество экспериментов и итераций моделей, получилось улучшить качество семантического поиска на 60%, обогнать на отдельных задачах модель в...",
     "date": "2026-12-24",
-    "source": "Habr ML",
+    "source": "Habr NLP",
     "cat": "ai",
     "lang": "ru"
   },
@@ -1137,15 +1155,6 @@
     "title": "Как в ChatGPT Pro от $100 генерировать изображения без расхода основного лимита и активировать бесплатные API‑кредиты",
     "link": "https://habr.com/ru/articles/1124890/",
     "desc": "У меня ChatGPT Pro за $200 в месяц. Столько же за полный месяц можно получить на вызовы API. Покажу, где включить бонус и как в моем редакторе получить до четырех картинок по одному описанию. Для Codex и Claude Code оставил готовый промпт. Читать далее",
-    "date": "2026-12-24",
-    "source": "Habr Open Source",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Сказ о том, как я писала Telegram‑бота для семьи",
-    "link": "https://habr.com/ru/articles/1124762/",
-    "desc": "У нас с мужем в семейном чате живёт Элай. Это Telegram-бот, которого я написала с помощью Codex. Он ведёт наш общий список покупок, записывает расходы и напоминает, кому из нас что надо сделать. Вот, например, у сына заканчиваются подгузы. Пишу Элаю «Купить подгузы» — они появляются в общем списк...",
     "date": "2026-12-24",
     "source": "Habr Open Source",
     "cat": "ai",
@@ -1211,6 +1220,15 @@
     "desc": "В прошлом году Илон Маск (Elon Musk) заявил, что его новая игровая студия xAI до конца 2026 года выпустит «отличную игру, созданную ИИ». На выполнение обещания у миллиардера осталось около недели, а PC Gamer напоминает, что ранее предприниматель также анонсировал полнометражную «исторически досто...",
     "date": "2026-12-24",
     "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Как выжать из CatBoost максимум перед нейросетевым апгрейдом",
+    "link": "https://habr.com/ru/companies/vk/articles/1124822/",
+    "desc": "Привет, Хабр! Меня зовут Арслан Разин, я ML‑инженер в отделе качества поиска AI VK. В основе видеопоиска всегда лежали две задачи. Ролик должен отвечать на запрос, и человек должен захотеть его посмотреть. В ранней схеме видеопоиска VK обе задачи решала одна модель ранжирования и в свое время мы ...",
+    "date": "2026-12-24",
+    "source": "Habr ML",
     "cat": "ai",
     "lang": "ru"
   },
