@@ -1,8 +1,8 @@
 [
   {
-    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-    "link": "https://echo.ls/smb1-ace/",
-    "desc": "Article URL: https://echo.ls/smb1-ace/ Comments URL: https://news.ycombinator.com/item?id=51079811 Points: 92 # Comments: 28",
+    "title": "Geoffrey Hinton wants open weights banned",
+    "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+    "desc": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 201 # Comments: 283",
     "date": "2026-12-28",
     "source": "Hacker News",
     "cat": "misc",
@@ -10,13 +10,13 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "AI in 2050: Three obsessions and a utopia",
-    "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-    "desc": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 149 # Comments: 91",
+    "title": "Хардкорный кейс: почему 30,2% кэш-хитов оказались 96,8%",
+    "link": "https://habr.com/ru/articles/1126226/",
+    "desc": "В конце недели я открыл свою панель Insights и увидел в сводке кэш-хиты на уровне «где-то 30%». Картина вырисовывалась знакомая: префикс в промпте гуляет, провайдер кэширует плохо, пора что-то чинить. Я уже прикидывал, где менять порядок блоков в системном промпте и какие настройки трогать. Через...",
     "date": "2026-12-28",
-    "source": "Hacker News",
+    "source": "Habr AI",
     "cat": "misc",
-    "lang": "en",
+    "lang": "ru",
     "misc_type": "raznoe"
   },
   {
@@ -40,6 +40,26 @@
     "misc_type": "raznoe"
   },
   {
+    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+    "link": "https://echo.ls/smb1-ace/",
+    "desc": "Article URL: https://echo.ls/smb1-ace/ Comments URL: https://news.ycombinator.com/item?id=51079811 Points: 92 # Comments: 28",
+    "date": "2026-12-28",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "desc": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 149 # Comments: 91",
+    "date": "2026-12-28",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Abolish AI: There're many who reject the logic of the machine. You are not alone",
     "link": "https://abolish-ai.net/",
     "desc": "Article URL: https://abolish-ai.net/ Comments URL: https://news.ycombinator.com/item?id=51084437 Points: 3 # Comments: 0",
@@ -58,6 +78,36 @@
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
+  },
+  {
+    "title": "GamesVoice показала тизер русской озвучки «Баллад прошлого» для «Ведьмака 3»",
+    "link": "https://hi-tech.mail.ru/news/164777-gamesvoice-ozvuchila-na-russkom-tizer-dopolneniya-dlya-vedmaka-3/",
+    "desc": "Геральта озвучил Сергей Пономарев, который уже играл эту роль в русском дубляже сериала «Ведьмак» от Netflix. Ведьма говорит голосом Ксении Берелет. Студия локализации GamesVoice выпустила тизер дополнения «Баллады прошлого» для «Ведьмака 3» с русским дубляжом. В ролике Геральт говорит голосом Се...",
+    "date": "2026-12-28",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "В России предложили обязать предустанавливать ИИ-помощников на смартфоны",
+    "link": "https://hi-tech.mail.ru/news/164756-v-rossii-predlozhili-obyazat-predustanavlivat-ii-pomoschnikov-na/",
+    "desc": "Пользоваться российскими ИИ-помощниками можно будет по желанию. При включении смартфона владелец сможет выбрать и ассистента от производителя устройства или другого разработчика, в том числе иностранного. Минцифры России предложило включить отечественных ИИ-помощников в список программ, обязатель...",
+    "date": "2026-12-28",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "В TikTok назвали тренды маркетинга на 2027 год — брендам станет сложнее удерживать аудиторию вирусными роликами",
+    "link": "https://rb.ru/news/v-tiktok-nazvali-trendy-marketinga-na-2027-god-brendam-stanet-slozhnee-uderzhivat-auditoriyu-virusnymi-rolikami/",
+    "desc": "В TikTok представили ежегодный прогноз TikTok Next 2027 и выделили три ключевых тренда в маркетинге. Пользователи все чаще обращаются к платформе не только за развлечениями, но и для поиска товаров, новых увлечений и единомышленников. В борьбе за внимание потребителей компаниям предстоит сместить...",
+    "date": "2026-12-28",
+    "source": "Rusbase",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
   },
   {
     "title": "Яндекс спустя 84 дня отклонил отчёт об обходе песочницы «Алисы AI»",
@@ -425,6 +475,16 @@
     "desc": "В бесплатном приложении Send Him GTA Missions можно отметить магазин на карте, назначить награду в виде розовых сердечек и отправить партнеру ссылку на задание. Жительница Нью-Йорка Джесс Инь придумала, как отправлять своего парня за покупками в стиле GTA 6. Она создала бесплатное веб-приложение ...",
     "date": "2026-12-25",
     "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Как date-fns попала в ФНС: собираю каталог MCP-серверов для российских сервисов",
+    "link": "https://habr.com/ru/articles/1125306/",
+    "desc": "До 24 декабря в моём каталоге, в разделе «ФНС», лежал MCP-сервер с документацией date-fns . Это библиотека для работы с датами в JavaScript. К налогам она отношения не имеет, но буквы fns в названии есть, и сборщику этого хватило. Изначально я задумывал простой каталог: взять 158 российских серви...",
+    "date": "2026-12-25",
+    "source": "Habr Open Source",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -3260,16 +3320,6 @@
     "misc_type": "unfiltered"
   },
   {
-    "title": "Creative coding from algoraves to quantum computing",
-    "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-    "desc": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
-    "date": "2026-12-09",
-    "source": "GitHub Blog",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
     "title": "The State of Production AI in 2026",
     "link": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
     "desc": "",
@@ -3285,6 +3335,16 @@
     "desc": "",
     "date": "2026-12-09",
     "source": "Vercel",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Creative coding from algoraves to quantum computing",
+    "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "desc": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+    "date": "2026-12-09",
+    "source": "GitHub Blog",
     "cat": "misc",
     "lang": "en",
     "misc_type": "raznoe"
@@ -16575,266 +16635,6 @@
     "desc": "В работе с моделями важно не только знать их точность, скорость и цену, но и понимать, где им можно доверять, а где нужна дополнительная проверка. Многие ограничения обнаруживаются уже в процессе интеграции — и о них хотелось бы знать заранее. Тестирование Jev я проводил прежде всего для себя и к...",
     "date": "2026-10-01",
     "source": "Habr NLP",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "AI Gateway adds Browserbase Search and Fetch tools",
-    "link": "https://vercel.com/changelog/ai-gateway-adds-browserbase-search-and-fetch-tools",
-    "desc": "",
-    "date": "2026-09-30",
-    "source": "Vercel",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Voyage Rerank 3 and Rerank 3 Lite are now available on AI Gateway",
-    "link": "https://vercel.com/changelog/voyage-rerank-3-and-rerank-3-lite-are-now-available-on-ai-gateway",
-    "desc": "",
-    "date": "2026-09-30",
-    "source": "Vercel",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Ling 3.1 Flash is now available on AI Gateway",
-    "link": "https://vercel.com/changelog/ling-3-1-flash-is-now-available-on-ai-gateway",
-    "desc": "",
-    "date": "2026-09-30",
-    "source": "Vercel",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Headless AI will make every product a platform. Here’s what to consider when designing for this.",
-    "link": "https://uxdesign.cc/headless-ai-will-make-every-product-a-platform-heres-what-to-consider-when-designing-for-this-f219c33245c7?source=rss----138adf9c44c---4",
-    "desc": "",
-    "date": "2026-09-30",
-    "source": "UX Collective",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "What the Bible got wrong about AI",
-    "link": "https://uxdesign.cc/what-the-bible-got-wrong-about-ai-83634e21ecff?source=rss----138adf9c44c---4",
-    "desc": "",
-    "date": "2026-09-30",
-    "source": "UX Collective",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "The economics of attention in the age of AI",
-    "link": "https://uxdesign.cc/the-economics-of-attention-in-the-age-of-ai-5f92e7e0fb49?source=rss----138adf9c44c---4",
-    "desc": "",
-    "date": "2026-09-30",
-    "source": "UX Collective",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "The AI Pascal’s Wager",
-    "link": "https://ploum.net/2026-10-01-pascal_wager.html",
-    "desc": "Comments",
-    "date": "2026-09-30",
-    "source": "Lobsters",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "В США запустили единый портал для госуслуг — America.gov",
-    "link": "https://habr.com/ru/news/1088428/",
-    "desc": "Президент США Дональд Трамп подписал указ о создании единого портала для государственных услуг — America.gov . Сайт предлагает чат‑бота на базе искусственного интеллекта, созданного в партнёрстве с Google и SpaceXAI. ИИ‑инструмент утверждает, что президентские выборы 2020 года выиграл Джо Байден,...",
-    "date": "2026-09-30",
-    "source": "Habr AI Новости",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "CS240 AI Cheating Retrospective",
-    "link": "https://turkeyland.net/thoughts/ai.php",
-    "desc": "Article URL: https://turkeyland.net/thoughts/ai.php Comments URL: https://news.ycombinator.com/item?id=49913458 Points: 90 # Comments: 67",
-    "date": "2026-09-30",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Bild AI (YC W25) Is Hiring a Founding Product Engineer",
-    "link": "https://www.ycombinator.com/companies/bild-ai/jobs/dAbC3Gd-founding-product-engineer",
-    "desc": "Article URL: https://www.ycombinator.com/companies/bild-ai/jobs/dAbC3Gd-founding-product-engineer Comments URL: https://news.ycombinator.com/item?id=49911531 Points: 0 # Comments: 0",
-    "date": "2026-09-30",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "The AI Race Just Got Awkward",
-    "link": "https://insufferable.dev/posts/the-ai-race-just-got-awkward/",
-    "desc": "Article URL: https://insufferable.dev/posts/the-ai-race-just-got-awkward/ Comments URL: https://news.ycombinator.com/item?id=49910553 Points: 103 # Comments: 35",
-    "date": "2026-09-30",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "FBS без иллюзий: кому модель принесёт прибыль, а кому — лишние расходы",
-    "link": "https://rb.ru/columns/fbs-pribyl-unit-ekonomika/",
-    "desc": "Модель FBS кажется логичным шагом для продавца, который хочет держать остатки под рукой и контролировать качество упаковки. Свободный доступ к товару, возможность лично проверить каждую позицию перед отправкой, отсутствие необходимости заранее распределять партию по складам маркетплейса — на бума...",
-    "date": "2026-09-30",
-    "source": "Rusbase",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Apple при Тернусе ускорит выпуск продуктов",
-    "link": "https://hi-tech.mail.ru/news/156665-apple-pri-ternuse-uskorit-vypusk-produktov/",
-    "desc": "Новый гендиректор Apple Джон Тернус хочет выпускать устройства чаще и без привязки к весне и осени, а заодно убрать лишние уровни управления. Apple хочет разрабатывать и выпускать продукты быстрее и чаще, сообщает Bloomberg со ссылкой на журналиста Марка Гурмана. Как пишет MacRumors, перемены зап...",
-    "date": "2026-09-30",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Американцы показали свои «Госуслуги» и удивили мир",
-    "link": "https://hi-tech.mail.ru/news/156645-amerikancy-pokazali-svoi-gosuslugi-i-udivili-mir/",
-    "desc": "В США запустили госсайт America.gov, который работает на базе ИИ и оформлен в стиле Apple. В нем можно будет запросить выдачу паспорта — документ привезут курьером в «яблочной» коробке. 29 сентября Белый дом запустил America.gov, единую «входную дверь» в федеральное правительство. Вместо лабиринт...",
-    "date": "2026-09-30",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Итоги конференции IT Elements 2026: чем живет ИТ в России",
-    "link": "https://hi-tech.mail.ru/articles/156641-itogi-konferencii-it-elements-2026/",
-    "desc": "9–10 сентября в Москве прошла конференция IT Elements 2026, объединившая ИТ- и ИБ-руководителей, архитекторов и инженеров. Участники обсудили строительство, защиту и развитие ИТ в России. Главной темой мероприятия была объявлена «Непрерывность бизнеса 2.0. Новая надежда». Эксперты обсуждали подхо...",
-    "date": "2026-09-30",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Актер Генри Кавилл разрабатывает видеоигру на ноутбуке Googlebook",
-    "link": "https://hi-tech.mail.ru/news/156697-genri-kavill-sozdast-videoigru-na-googlebook/",
-    "desc": "Google привлекла актера Генри Кавилла к продвижению ноутбуков Googlebook. Он будет делать видеоигру на устройстве, а ход работы покажут в ноябре, незадолго до запуска самих ноутбуков. Google объявила о партнерстве с британским актером Генри Кавиллом («Лига справедливости», «Ведьмак»). Как говорит...",
-    "date": "2026-09-30",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Монтаж видео (для всех)",
-    "link": "https://www.fl.ru/projects/5523898/montaj-video.html",
-    "desc": "Видео 11 минут. Монтаж медицинского видео с \"говорящей головой\". Вид с одной камеры. Монтаж со сменой планов. Поверх вставляем иллюстрации, видео, инфографику и анмацию текста. Иллюстраци и видео предоставляются. Необходимо сделать цветокоррекцию и коррекцию звука. Шрифты Days One и Nunito (вспом...",
-    "date": "2026-09-30",
-    "source": "FL.ru",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Apple покажет умный домашний хаб 13 октября вместе с HomePod mini и Apple TV",
-    "link": "https://hi-tech.mail.ru/news/156734-apple-pokazhet-umnyi-domashnii-hab-13-oktyabrya/",
-    "desc": "Ожидается, что хаб будет называться HomePad Apple 13 октября представит сразу три устройства для умного дома, сообщает Bloomberg со ссылкой на осведомленных людей. Главным устройством станет хаб с внутренним кодовым названием J490, которого ждут давно. В прессе его называют HomePad. По данным Blo...",
-    "date": "2026-09-30",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "В McDonald's заработал ИИ, который манипулирует ценами на бургеры",
-    "link": "https://hi-tech.mail.ru/news/156733-v-mcdonalds-zarabotal-ii-kotoryj-manipuliruet-cenami-na-burgery/",
-    "desc": "Алгоритм анализирует миллионы заказов и цены конкурентов, чтобы рассчитать рекомендуемую стоимость блюд для каждого заведения. McDonald's использует ИИ-систему динамического ценообразования, которая рассчитывает рекомендуемую стоимость блюд для отдельных ресторанов в США. Алгоритм анализирует дан...",
-    "date": "2026-09-30",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Samsung представила SmartTag 3: трекер стал меньше и заработал с iPhone",
-    "link": "https://hi-tech.mail.ru/news/156723-samsung-smarttag-3-preview/",
-    "desc": "Третье поколение трекера Samsung на 35% меньше и на 33% легче предшественника, держит заряд до 790 дней и впервые работает с iPhone. В США комплект из одной метки стоит 29,99 доллара. Samsung представила третье поколение трекера Galaxy SmartTag 3, пишет The Verge. Новинка стала на 35% меньше по о...",
-    "date": "2026-09-30",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Samsung представила планшеты Galaxy Tab S12 с ультратонкими корпусами и увеличенной производительностью",
-    "link": "https://hi-tech.mail.ru/news/156652-samsung-galaxy-tab-s12-preview/",
-    "desc": "Новинки получили процессор MediaTek Dimensity 9500, дисплеи Dynamic AMOLED 2X и перо S Pen в комплекте. Samsung анонсировала серию планшетов Galaxy Tab S12, в которую вошли модели Galaxy Tab S12 Ultra и Galaxy Tab S12+. Компания называет их самыми функциональными и универсальными планшетами в сво...",
-    "date": "2026-09-30",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Apple представит домашний смарт-дисплей HomePad уже 13 октября",
-    "link": "https://3dnews.ru/1149277",
-    "desc": "Презентация центра управления умным домом от Apple — известного под неофициальным названием HomePad — состоится 13 октября, сообщил аналитик Bloomberg Марк Гурман (Mark Gurman). Совместно с умным дисплеем компания представит новую умную колонку HomePod mini, а также обновлённый вариант телеприста...",
-    "date": "2026-09-30",
-    "source": "3DNews",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Китайцы придумали, как сделать из Луны якорь для автономной навигации GPS-спутников Земли",
-    "link": "https://3dnews.ru/1149270",
-    "desc": "Сегодня автономная навигация спутников невозможна и требует коррекции со стороны наземных станций. Китайские учёные нашли решение проблемы и даже обещают на этой основе создать платформу для навигации у Луны и на её поверхности. Забавно, что в этом помогла сама Луна, которую превратили в своеобра...",
-    "date": "2026-09-30",
-    "source": "3DNews",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Greenplum как расширение PostgreSQL 19",
-    "link": "https://habr.com/ru/articles/1088264/",
-    "desc": "С 2017 года я слежу за экосистемой вокруг PostgreSQL для выполнения аналитических запросов и использования ее в качестве хранилища данных. И раньше в своей работе использовал AWS Redshift со всем его недостатками и неудобствами для разработчика как форка старой версии PostgreSQL. По моему мнению ...",
-    "date": "2026-09-30",
-    "source": "Habr Open Source",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Подарок брату до $70 к пятнице — как я собрал помощника магазина на локальной 9B-модели",
-    "link": "https://habr.com/ru/articles/1088266/",
-    "desc": "Покупатель пишет в чат магазина «подарок брату, ему 30, любит настолки, до $70». Помощник спрашивает, когда у брата день рождения. Покупатель отвечает, что в пятницу. До пятницы 5 рабочих дней, а по правилам магазина в этом случае на заказ дается скидка 20%. Поэтому в $70 влезли три подарка на $8...",
-    "date": "2026-09-30",
-    "source": "Habr Open Source",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
-    "title": "Вышло обновление Ideogram 4.5; модель теперь точнее редактирует изображения",
-    "link": "https://habr.com/ru/news/1088766/",
-    "desc": "Команда Ideogram выпустила обновлённую модель для генерации и редактирования изображений. В версии 4.5 акцент сделали на последовательных правках. Теперь модель лучше сохраняет детали, цвета и текстуру, когда пользователь несколько раз редактирует картинку. Читать далее",
-    "date": "2026-09-30",
-    "source": "Habr ML Новости",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
