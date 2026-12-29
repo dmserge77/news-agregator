@@ -1,16 +1,6 @@
 [
   {
-    "title": "Geoffrey Hinton wants open weights banned",
-    "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-    "desc": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 201 # Comments: 283",
-    "date": "2026-12-28",
-    "source": "Hacker News",
-    "cat": "misc",
-    "lang": "en",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "Хардкорный кейс: почему 30,2% кэш-хитов оказались 96,8%",
+    "title": "Хардкорный кейс: почему 30,2% кэш‑хитов оказались 96,8%",
     "link": "https://habr.com/ru/articles/1126226/",
     "desc": "В конце недели я открыл свою панель Insights и увидел в сводке кэш-хиты на уровне «где-то 30%». Картина вырисовывалась знакомая: префикс в промпте гуляет, провайдер кэширует плохо, пора что-то чинить. Я уже прикидывал, где менять порядок блоков в системном промпте и какие настройки трогать. Через...",
     "date": "2026-12-28",
@@ -37,6 +27,16 @@
     "source": "3DNews",
     "cat": "misc",
     "lang": "ru",
+    "misc_type": "raznoe"
+  },
+  {
+    "title": "Geoffrey Hinton wants open weights banned",
+    "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+    "desc": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 201 # Comments: 283",
+    "date": "2026-12-28",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
     "misc_type": "raznoe"
   },
   {
@@ -80,16 +80,6 @@
     "misc_type": "raznoe"
   },
   {
-    "title": "GamesVoice показала тизер русской озвучки «Баллад прошлого» для «Ведьмака 3»",
-    "link": "https://hi-tech.mail.ru/news/164777-gamesvoice-ozvuchila-na-russkom-tizer-dopolneniya-dlya-vedmaka-3/",
-    "desc": "Геральта озвучил Сергей Пономарев, который уже играл эту роль в русском дубляже сериала «Ведьмак» от Netflix. Ведьма говорит голосом Ксении Берелет. Студия локализации GamesVoice выпустила тизер дополнения «Баллады прошлого» для «Ведьмака 3» с русским дубляжом. В ролике Геральт говорит голосом Се...",
-    "date": "2026-12-28",
-    "source": "Hi-Tech Mail",
-    "cat": "misc",
-    "lang": "ru",
-    "misc_type": "unfiltered"
-  },
-  {
     "title": "В России предложили обязать предустанавливать ИИ-помощников на смартфоны",
     "link": "https://hi-tech.mail.ru/news/164756-v-rossii-predlozhili-obyazat-predustanavlivat-ii-pomoschnikov-na/",
     "desc": "Пользоваться российскими ИИ-помощниками можно будет по желанию. При включении смартфона владелец сможет выбрать и ассистента от производителя устройства или другого разработчика, в том числе иностранного. Минцифры России предложило включить отечественных ИИ-помощников в список программ, обязатель...",
@@ -105,6 +95,46 @@
     "desc": "В TikTok представили ежегодный прогноз TikTok Next 2027 и выделили три ключевых тренда в маркетинге. Пользователи все чаще обращаются к платформе не только за развлечениями, но и для поиска товаров, новых увлечений и единомышленников. В борьбе за внимание потребителей компаниям предстоит сместить...",
     "date": "2026-12-28",
     "source": "Rusbase",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Loop engineering: как строить агентные циклы, которые не разваливаются",
+    "link": "https://habr.com/ru/companies/bothub/articles/1126186/",
+    "desc": "Возьмите обычный агентный цикл — строк этак тридцать на каком-нибудь Python. while True , вызов модели, два-три инструмента, всё как у людей. На демо он безупречен как слеза младенца. Всего пять шагов, нужный файл найден, отчёт собран, все довольны. Но стоит попробовать дать ему настоящую работу…...",
+    "date": "2026-12-28",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "В России запустили аналог TikTok с научно-популярными играми",
+    "link": "https://hi-tech.mail.ru/news/164831-v-rossii-zapustili-plair-analog-tiktok-s-igrami/",
+    "desc": "Платформу Plair сделали в Университете Иннополис. В бета-версии собраны короткие научно-популярные, образовательные и развлекательные игры, а авторы могут загружать собственные проекты. Сотрудники Центра разработки игр Университета Иннополис запустили платформу Plair — ленту коротких образователь...",
+    "date": "2026-12-28",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Глава Microsoft усомнился, что ИИ действительно сделает жизнь людей лучше",
+    "link": "https://hi-tech.mail.ru/news/164826-satya-nadella-usomnilsya-v-polze-ii-dlya-lyudej/",
+    "desc": "Глава Microsoft опубликовал эссе «Золотой век для живых», где сравнил бум ИИ с Ренессансом и написал, что не уверен, принесет ли технология пользу обычным людям. Гендиректор Microsoft Сатья Наделла опубликовал в X эссе A Golden Age for the Living («Золотой век для живых»), в котором усомнился, чт...",
+    "date": "2026-12-28",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Настроить и запустить рекламу на маркетплейсах Яндекс.Маркет и Wildberries (для всех)",
+    "link": "https://www.fl.ru/projects/5533632/nastroit-i-zapustit-reklamu-na-marketpleysah-yandeksmarket-i-wildberries.html",
+    "desc": "Требуется настроить и запустить рекламу для товаров на маркетплейсах Яндекс.Маркет и Wildberries. ----- Задачи: - Запуск и проведение рекламных кампаний на маркетплейсах; - Сбор показателей, аналитика и улучшение результатов кампаний (количество показов, CTR, стоимость клика, стоимость лида, стои...",
+    "date": "2026-12-28",
+    "source": "FL.ru",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
