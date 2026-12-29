@@ -1,5 +1,14 @@
 [
   {
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "desc": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub...",
+    "date": "2026-12-29",
+    "source": "GitHub Blog",
+    "cat": "agent",
+    "lang": "en"
+  },
+  {
     "title": "Как я проверял MCP для SSH и получил 21 запись на 20 серверах",
     "link": "https://habr.com/ru/articles/1126304/",
     "desc": "Чуть больше года я занимался администрированием VPN-сервисов, на пике у меня под управлением было более 150 серверов. Сейчас я активно экспериментирую с делегированием части своей работы ИИ-агентам. Для этого встроил MCP-сервер в собственный SSH-клиент на Rust. В процессе решил проверить довольно...",
@@ -581,24 +590,6 @@
     "desc": "Learn to direct AI agents, critically review their output, and keep technical judgment at the center of your workflow. The post AI is changing developer work. Here are three skills to strengthen. appeared first on The GitHub Blog .",
     "date": "2026-10-02",
     "source": "GitHub Blog",
-    "cat": "agent",
-    "lang": "en"
-  },
-  {
-    "title": "Aweb – Communication for AI Agents",
-    "link": "https://aweb.ai",
-    "desc": "Article URL: https://aweb.ai Comments URL: https://news.ycombinator.com/item?id=49927587 Points: 16 # Comments: 11",
-    "date": "2026-10-01",
-    "source": "Hacker News",
-    "cat": "agent",
-    "lang": "en"
-  },
-  {
-    "title": "Identity Management for Agentic AI [pdf] (2025)",
-    "link": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
-    "desc": "Article URL: https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf Comments URL: https://news.ycombinator.com/item?id=49922736 Points: 66 # Comments: 22",
-    "date": "2026-10-01",
-    "source": "Hacker News",
     "cat": "agent",
     "lang": "en"
   }
