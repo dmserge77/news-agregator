@@ -1,48 +1,30 @@
 [
   {
-    "title": "Trust in Claude Is Eroding",
-    "link": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
-    "desc": "Article URL: https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding Comments URL: https://news.ycombinator.com/item?id=51109718 Points: 39 # Comments: 4",
-    "date": "2026-12-29",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Why Anthropic is a bad company",
-    "link": "https://osano.ai/words/anthropic-is-evil",
-    "desc": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 446 # Comments: 192",
-    "date": "2026-12-29",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
     "link": "https://github.com/simeronAI/marlin",
-    "desc": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 364 # Comments: 96",
+    "desc": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 418 # Comments: 111",
     "date": "2026-12-29",
     "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
   },
   {
-    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-    "link": "https://kantiai.com/",
-    "desc": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still...",
-    "date": "2026-12-29",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "title": "Unauthorized exfiltration from a testing environment",
     "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "desc": "Comments",
+    "desc": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1463 # Comments: 739",
     "date": "2026-12-29",
-    "source": "Lobsters",
+    "source": "Hacker News",
     "cat": "ai",
     "lang": "en"
+  },
+  {
+    "title": "Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик",
+    "link": "https://habr.com/ru/articles/1126854/",
+    "desc": "После переноса DOSBox 0.50 на Windows NT 3.1 возник закономерный вопрос: а можно ли с помощью ИИ поставить такие бэкпорты на поток и поэтапно спустить на платформу 1993 года более свежую версию — DOSBox 0.63 ? За 15 часов на выходных в обычном браузерном чате с DeepSeek я прошёл этот путь по ступ...",
+    "date": "2026-12-29",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
   },
   {
     "title": "Насколько Astra 6.3 дороже Sol 6.2 по подписке?",
@@ -81,18 +63,9 @@
     "lang": "ru"
   },
   {
-    "title": "Смерть инди-геймдева (+видеоверсия статьи)",
+    "title": "Смерть инди‑геймдева (+видеоверсия статьи)",
     "link": "https://habr.com/ru/articles/1126742/",
     "desc": "Что является главным фактором того, что разрабатываемая тобою игра станет успешной или, хотя бы, оправдает вложенные в неё силы и средства? Не секрет, что уже довольно давно качество твоей игры имеет вторичное значение. Какой бы хорошей ни была твоя игра, но если о ней никто не знает, то это равн...",
-    "date": "2026-12-29",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "«Золотой гусь будущего» Масаёси Сон: так просил себя человек, которому мир обязан расцветом Alibaba",
-    "link": "https://habr.com/ru/articles/1126708/",
-    "desc": "Его инвестиционная компания SoftBank недавно обошла Тойоту и стала самой дорогой в стране. Но амбиции Масаёси Сона только растут: в возрасте 68 лет он отказался от планов уйти на покой. Напротив, он открыто признаётся, что «стал слишком жадным до будущего» и намерен руководить SoftBank ещё 10–15 ...",
     "date": "2026-12-29",
     "source": "Habr AI",
     "cat": "ai",
@@ -243,7 +216,7 @@
     "lang": "ru"
   },
   {
-    "title": "Как мы обучили NER-детектор чувствительных данных на синтетике",
+    "title": "Как мы обучили NER‑детектор чувствительных данных на синтетике",
     "link": "https://habr.com/ru/companies/tbank/articles/1126738/",
     "desc": "Привет! Меня зовут Давид Хачиков, я ML-инженер в центре разработки и интеграции ML-решений в информационной безопасности Т-Банка. У проверок безопасности есть неприятное свойство: они занимают время. Если проверять данные перед отправкой запроса к языковой модели, пользователь будет ждать не толь...",
     "date": "2026-12-29",
@@ -511,6 +484,87 @@
     "source": "3DNews",
     "cat": "ai",
     "lang": "ru"
+  },
+  {
+    "title": "В фанатский ремастер Max Payne добавили пятую главу",
+    "link": "https://hi-tech.mail.ru/news/165002-v-fanatskii-remaster-max-payne-dobavili-pyatuyu-glavu/",
+    "desc": "В бесплатной демоверсии теперь можно пройти с обновленной графикой шесть из 25 уровней игры. Выход полной версии автор пока планирует на 2028 год. Моддер Neo_minigan выпустил на ModDB версию 0.6 Max Payne RTX Remix — неофициального ремастера первой Max Payne от студии Remedy Entertainment. На это...",
+    "date": "2026-12-29",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Google добавила в Gemini офлайн-режим с локальной моделью Gemma 4",
+    "link": "https://hi-tech.mail.ru/news/164971-google-mozhet-dobavit-v-gemini-oflajn-rezhim/",
+    "desc": "Общаться с нейросетью можно будет без сети. Android Authority изучила APK-файл приложения Google для Android версии 17.88.13.sa.arm64 и нашла следы функции офлайн-общения в выборе модели Gemini. Эксперты вручную вызвали интерфейс: в списке появилась модель Gemma 4, которую предлагается скачать на...",
+    "date": "2026-12-29",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Робот NEO пять минут бежал по солончаку в ровном темпе (видео)",
+    "link": "https://hi-tech.mail.ru/news/164958-robot-neo-pyat-minut-bezhal-po-solonchaku-v-rovnom-tempe/",
+    "desc": "По словам главы 1X Бернта Берниха, пробежка прошла в сильную жару, а поверхность солончака была скользкой и неровной. Человекоподобный робот NEO от компании 1X непрерывно бежал в течение пяти минут по солончаку Бонневиль в американском штате Юта. Расширенную запись испытания 28 декабря опубликова...",
+    "date": "2026-12-29",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Infinix представила свой первый мини-ПК Mini X1 с поддержкой локального ИИ",
+    "link": "https://hi-tech.mail.ru/news/164956-infinix-mini-x-preview/",
+    "desc": "Компания Infinix представила Mini X1 — свой первый мини-ПК с поддержкой локального ИИ. Устройство размером с ладонь работает на Intel Core H-серии 13-го поколения и поддерживает до трех 4K-мониторов. Infinix представила Mini X1 — свой первый мини-ПК. Компьютер размером с ладонь подходит для офисн...",
+    "date": "2026-12-29",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "TSMC планирует поднять цены на кремниевые пластины для передовых чипов",
+    "link": "https://hi-tech.mail.ru/news/164940-tsmc-planiruet-podnyat-tseny-na-kremnievye-plastiny-dlya/",
+    "desc": "По оценкам участников рынка, с первого квартала 2027 года цены вырастут на 5-10%. Размер прибавки может зависеть от техпроцесса и объема заказа. Тайваньский производитель чипов TSMC планирует с первого квартала 2027 года поднять цены на кремниевые пластины, на которых выпускает микросхемы по пере...",
+    "date": "2026-12-29",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Сбер и НСПК провели первую оплату по биометрии с подтверждением возраста",
+    "link": "https://hi-tech.mail.ru/news/164932-sber-i-nspk-oplata-po-biometrii-s-proverkoj-vozrasta/",
+    "desc": "Сбер, НСПК, Центр биометрических технологий и Минцифры протестировали покупку товаров с возрастными ограничениями в вендинговом аппарате по биометрии. Система позволяет купить, например, энергетик без паспорта и кассира. Сбер, Национальная система платежных карт (НСПК), Центр биометрических техно...",
+    "date": "2026-12-29",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Дешевый доступ к Claude может обернуться продажей переписок для обучения ИИ",
+    "link": "https://hi-tech.mail.ru/news/164915-deshevyj-dostup-k-claude-mozhet-obernutsya-prodazhej-perepisok/",
+    "desc": "Неофициальные продавцы доступа к Claude зарабатывают не только на перепродаже подписок, но и на продаже переписок пользователей для обучения чужих ИИ-моделей. Поэтому доступ стоит на 50–95% дешевле официальных тарифов. Неофициальные поставщики доступа к Claude и другим зарубежным нейросетям могут...",
+    "date": "2026-12-29",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Trust in Claude Is Eroding",
+    "link": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+    "desc": "Article URL: https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding Comments URL: https://news.ycombinator.com/item?id=51109718 Points: 39 # Comments: 4",
+    "date": "2026-12-29",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Why Anthropic is a bad company",
+    "link": "https://osano.ai/words/anthropic-is-evil",
+    "desc": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 446 # Comments: 192",
+    "date": "2026-12-29",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
   },
   {
     "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
@@ -1044,6 +1098,15 @@
     "lang": "ru"
   },
   {
+    "title": "Microsoft опровергает использование ИИ при создании новых обоев в стиле Bliss из Windows XP",
+    "link": "https://habr.com/ru/articles/1125892/",
+    "desc": "Исполнительный вице‑президент Microsoft по направлению Windows и устройств Паван Давулури сообщил, что компания подготовила новые обои, вдохновлённые легендарным изображением «Безмятежность» (Bliss) из Windows XP. Их можно скачать бесплатно. На фоне критики в адрес «искусства», созданного с помощ...",
+    "date": "2026-12-28",
+    "source": "Habr Дизайн",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "ИИ-стратег предупредил, что в 2027 году нейросети станут дороже",
     "link": "https://hi-tech.mail.ru/news/164739-ii-strateg-predupredil-chto-v-godu-nejroseti-stanut-dorozhe/",
     "desc": "ИИ-стратег WMT AI Андрей Майнгардт считает, что в 2027 году новейшие модели нейросетей перестанут быть бесплатными. За доступностью ИИ стоят огромные инвестиции, и разработчикам придется перейти к прибыльной модели. Сегодня с помощью нейросетей можно бесплатно написать текст, подготовить презента...",
@@ -1058,24 +1121,6 @@
     "desc": "Инженер Anthropic Майкл Грачик считает, что нейросети Claude в некоторых случаях следует разрешать убивать людей. Такое заявление он сделал в X в ходе обсуждения обновленной «конституции» Claude, после чего удалил пост. Инженер Anthropic Майкл Грачик считает, что нейросети Claude в некоторых случ...",
     "date": "2026-12-28",
     "source": "Hi-Tech Mail",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Что происходит с интернетом в Москве сегодня, 28 декабря",
-    "link": "https://hi-tech.mail.ru/news/144029-sboi-interneta-v-moskve/",
-    "desc": "28 декабря в Москве и области наблюдаются проблемы с мобильным интернетом. Разбираемся, в чем причина и в каких районах города связь работает хуже всего. Какие сервисы сейчас не работают в Москве и Московской области По данным системы мониторинга detector404, жалобы в регионе поступают на работу ...",
-    "date": "2026-12-28",
-    "source": "Hi-Tech Mail",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Microsoft опровергает использование ИИ при создании новых обоев в стиле Bliss из Windows XP",
-    "link": "https://habr.com/ru/articles/1125892/",
-    "desc": "Исполнительный вице‑президент Microsoft по направлению Windows и устройств Паван Давулури сообщил, что компания подготовила новые обои, вдохновлённые легендарным изображением «Безмятежность» (Bliss) из Windows XP. Их можно скачать бесплатно. На фоне критики в адрес «искусства», созданного с помощ...",
-    "date": "2026-12-28",
-    "source": "Habr Дизайн",
     "cat": "ai",
     "lang": "ru"
   },
@@ -1544,24 +1589,6 @@
     "desc": "Две недели назад я писал про MyLLM 2.0 . Это свой шлюз для подписок на агентов: Claude Code, Grok Build, Codex, Kimi и других. С тех пор вышло 42 выпуска шлюза. Все пересказывать не буду. Расскажу про одну вещь, которую доделал сегодня: подзадачи. Как это устроено",
     "date": "2026-12-27",
     "source": "Habr Open Source",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "В России заработал технологический сбор с производителей и импортеров электроники",
-    "link": "https://3dnews.ru/1153160/v-rossii-zarabotal-tehnologicheskiy-sbor-s-proizvoditeley-i-importerov-elektroniki",
-    "desc": "Сегодня, 27 декабря, в России начали взимать технологический сбор с производителей и импортёров электроники. На первом этапе новый неналоговый платёж распространяется на смартфоны, ноутбуки и другие телефонные аппараты. За каждый смартфон компаниям придётся заплатить от 250 до 496 рублей, а за но...",
-    "date": "2026-12-27",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "«Обслуживание вашего номера прекращается»: как работает хитрая схема обмана с «угоном» аккаунта на Госуслугах",
-    "link": "https://hi-tech.mail.ru/news/114890-obsluzhivanie-vashego-nomera-prekrashaetsya-novaya-shema-obmana-v-rossii/",
-    "desc": "Звонок«оператора связи» с сообщением о скором снятии номера с обслуживания — один из самых опасных сценариев телефонного мошенничества. Разбираемся, что будет, если вы согласитесь «продлить» срок обслуживания вашего номера. Схема проста до цинизма: звонок, угроза отключения номера и предложение «...",
-    "date": "2026-12-27",
-    "source": "Hi-Tech Mail",
     "cat": "ai",
     "lang": "ru"
   },
