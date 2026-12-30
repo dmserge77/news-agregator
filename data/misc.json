@@ -1,8 +1,18 @@
 [
   {
+    "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+    "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+    "desc": "Article URL: https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ Comments URL: https://news.ycombinator.com/item?id=51120164 Points: 40 # Comments: 22",
+    "date": "2026-12-30",
+    "source": "Hacker News",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Beating Neural Nets with Code",
     "link": "https://trinkle23897.github.io/beating-neural-nets/",
-    "desc": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 103 # Comments: 30",
+    "desc": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 259 # Comments: 85",
     "date": "2026-12-30",
     "source": "Hacker News",
     "cat": "misc",
@@ -30,6 +40,56 @@
     "misc_type": "raznoe"
   },
   {
+    "title": "Qwen4 написала Sega, но чтобы эмулятор нормально заработал, мне пришлось вспомнить ассемблер",
+    "link": "https://habr.com/ru/articles/1126870/",
+    "desc": "Сейчас мне для игры в Соника нужно открыть в Chrome локальный index.html и выбрать картридж. Но чтобы дойти до этого состояния, ушло несколько дней работы, два интерпретатора процессоров и изрядное количество сообщений \"Продолжай\" в OpenCode. Ещё мне пришлось объяснять локальной Qwen4-35B-A3B, ка...",
+    "date": "2026-12-30",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Часть 2. Невидимый налог на разработку: как мы перестали его платить с Coder",
+    "link": "https://habr.com/ru/articles/1107142/",
+    "desc": "Часть 2 для технарей: как мы собрали Coder в Kubernetes и какие грабли нашли по дороге Это вторая часть истории про облачные среды разработки на open-source Coder . В первой части — простым языком о том, что это такое и зачем. Здесь — для тех, кто будет это собирать: конфиги, образы, шаблон, SSO,...",
+    "date": "2026-12-30",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Часть 1. Невидимый налог на разработку: как мы перестали его платить с Coder",
+    "link": "https://habr.com/ru/articles/1107104/",
+    "desc": "Невидимый налог на разработку: как мы перестали его платить с Coder Часть 1: что такое облачные среды разработки и почему руководителю стоит о них знать Понедельник, первый рабочий день нового разработчика. — Когда сможешь взяться за задачу? — Как только подниму окружение. Дня через два, если пов...",
+    "date": "2026-12-30",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Поиск контактов в продуктовых сетях и алкомаркетах (Бюджет: 50 000 ₽, для всех)",
+    "link": "https://www.fl.ru/projects/5530431/poisk-kontaktov-v-produktovyih-setyah-i-alkomarketah.html",
+    "desc": "для России и Казахстана Задача: Нужно вывести наш продукт (запатентованные цифровые видеошелфстопперы) на ЛПР в продуктовом ритейле (федеральные и местные сети) и алкомаркетах. • Форматы для сетей: продажа оборудования или бесплатная установка за наш счет (разделение рекламного дохода). Кого ищем...",
+    "date": "2026-12-30",
+    "source": "FL.ru",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "I wrote my own AI syllabus. Here’s what the second half taught me.",
+    "link": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+    "desc": "",
+    "date": "2026-12-29",
+    "source": "UX Collective",
+    "cat": "misc",
+    "lang": "en",
+    "misc_type": "raznoe"
+  },
+  {
     "title": "Объём сбережений россиян может вырасти на 10% в 2027 году — вклады останутся основным инструментом накоплений",
     "link": "https://rb.ru/news/obyom-sberezhenij-rossiyan-mozhet-vyrasti-na-10-v-2027-godu-vklady-ostanutsya-osnovnym-instrumentom-nakoplenij/",
     "desc": "Объём финансовых сбережений россиян в 2027 году может увеличиться примерно на 10%, указывается в прогнозах аналитиков финансового маркетплейса «Сравни», с которыми ознакомился Russian Business. Прирост будет обеспечен преимущественно за счёт процентных доходов по ранее размещённым средствам. Осно...",
@@ -47,16 +107,6 @@
     "source": "Rusbase",
     "cat": "misc",
     "lang": "ru",
-    "misc_type": "raznoe"
-  },
-  {
-    "title": "I wrote my own AI syllabus. Here’s what the second half taught me.",
-    "link": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
-    "desc": "",
-    "date": "2026-12-29",
-    "source": "UX Collective",
-    "cat": "misc",
-    "lang": "en",
     "misc_type": "raznoe"
   },
   {
@@ -205,6 +255,26 @@
     "desc": "Узнайте больше о характеристиках. На российском рынке появился неттоп Acer Gadget e10 ETBox M10H EMPCT5. Это компактный компьютер на мобильных процессорах Intel Core i5-12450H и Intel Core i5-13500H. В базовой версии — 16 ГБ оперативной памяти DDR4 и твердотельный накопитель M.2 PCIe 4.0 NVMe на ...",
     "date": "2026-12-29",
     "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Смерть инди‑геймдева (+видеоверсия статьи)",
+    "link": "https://habr.com/ru/articles/1126742/",
+    "desc": "Что является главным фактором того, что разрабатываемая тобою игра станет успешной или, хотя бы, оправдает вложенные в неё силы и средства? Не секрет, что уже довольно давно качество твоей игры имеет вторичное значение. Какой бы хорошей ни была твоя игра, но если о ней никто не знает, то это равн...",
+    "date": "2026-12-29",
+    "source": "Habr AI",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Китайская видеокарта MTT S180 бросила вызов RTX 5080 — в одном из ИИ-тестов она оказалась в семь раз быстрее",
+    "link": "https://3dnews.ru/1153216/kitayskaya-videokarta-mtt-s180-brosila-vizov-rtx-5080-v-odnom-iz-iitestov-ona-okazalas-v-sem-raz-bistree",
+    "desc": "На конференции разработчиков MUSA 2026 (MDC 2026) в Пекине китайская компания Moore Threads официально представила новую флагманскую потребительскую видеокарту MTT S180. Новинка получила 96 Гбайт видеопамяти и позиционируется как универсальное решение для современных AAA-игр, профессионального 3D...",
+    "date": "2026-12-29",
+    "source": "3DNews",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
@@ -450,6 +520,26 @@
     "misc_type": "unfiltered"
   },
   {
+    "title": "Гуманоидные роботы: когда они появятся в каждом доме?",
+    "link": "https://habr.com/ru/companies/ruvds/articles/1123560/",
+    "desc": "Рабство было частью жизни многих обществ на протяжении тысячелетий. Казалось бы, в современном мире ему давно не должно быть места, но это не так. Например, в Бразилии тысячи людей до сих пор работают в чужих домах практически в положении рабов. Ещё детьми их забирали из бедных сельских семей , о...",
+    "date": "2026-12-28",
+    "source": "Habr ML",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "Что происходит с интернетом в Москве сегодня, 28 декабря",
+    "link": "https://hi-tech.mail.ru/news/144029-sboi-interneta-v-moskve/",
+    "desc": "28 декабря в Москве и области наблюдаются проблемы с мобильным интернетом. Разбираемся, в чем причина и в каких районах города связь работает хуже всего. Какие сервисы сейчас не работают в Москве и Московской области По данным системы мониторинга detector404, жалобы в регионе поступают на работу ...",
+    "date": "2026-12-28",
+    "source": "Hi-Tech Mail",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
     "title": "Яндекс спустя 84 дня отклонил отчёт об обходе песочницы «Алисы AI»",
     "link": "https://tproger.ru/news/yandeks-spustya-84-dnya-otklonil-otchyot-ob-obhode-pesochnicy-alisy-a",
     "desc": "Исследователь заявил об обходе песочницы в режиме «Исследовать» «Алисы AI» и доступе примерно к 500 строкам внутреннего кода. Яндекс отказал в выплате через 84 дня. — Читать дальше « Яндекс спустя 84 дня отклонил отчёт об обходе песочницы «Алисы AI» »",
@@ -545,6 +635,16 @@
     "desc": "Сегодня, 27 декабря, в России начали взимать технологический сбор с производителей и импортёров электроники. На первом этапе новый неналоговый платёж распространяется на смартфоны, ноутбуки и другие телефонные аппараты. За каждый смартфон компаниям придётся заплатить от 250 до 496 рублей, а за но...",
     "date": "2026-12-27",
     "source": "3DNews",
+    "cat": "misc",
+    "lang": "ru",
+    "misc_type": "unfiltered"
+  },
+  {
+    "title": "«Обслуживание вашего номера прекращается»: как работает хитрая схема обмана с «угоном» аккаунта на Госуслугах",
+    "link": "https://hi-tech.mail.ru/news/114890-obsluzhivanie-vashego-nomera-prekrashaetsya-novaya-shema-obmana-v-rossii/",
+    "desc": "Звонок«оператора связи» с сообщением о скором снятии номера с обслуживания — один из самых опасных сценариев телефонного мошенничества. Разбираемся, что будет, если вы согласитесь «продлить» срок обслуживания вашего номера. Схема проста до цинизма: звонок, угроза отключения номера и предложение «...",
+    "date": "2026-12-27",
+    "source": "Hi-Tech Mail",
     "cat": "misc",
     "lang": "ru",
     "misc_type": "unfiltered"
