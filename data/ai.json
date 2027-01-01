@@ -1,5 +1,77 @@
 [
   {
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "link": "https://github.com/openai/codex/issues/71902",
+    "desc": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 278 # Comments: 67",
+    "date": "2027-01-01",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+    "link": "https://henrygetz.github.io/PhotoBomb3D/",
+    "desc": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend ...",
+    "date": "2027-01-01",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "SpaceX представили Grok 5: модель обошла Claude Opus 5.6 и Fable 5.2",
+    "link": "https://habr.com/ru/articles/1127370/",
+    "desc": "SpaceX представили Grok 5 . На задачах по программированию в CodeBench 4.1 модель набрала 67,5% против 67,7% у GPT-6.3 Astra. При этом средняя стоимость задачи составила $8,25 у Grok и $11,36 у GPT. Ещё пару дней назад команда тестировала Grok 4.8. По словам Илона Маска , на части внутренних инже...",
+    "date": "2027-01-01",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Anthropic по ошибке передавала подрядчику названия чатов Claude",
+    "link": "https://tproger.ru/news/anthropic-po-owibke-peredavala-podryadchiku-nazvaniya-chatov-claude",
+    "desc": "В названия чатов могли дословно попадать запросы пользователей. Ошибка затронула все тарифы Claude в браузере и на компьютере с июня 2024 по декабрь 2026 года. — Читать дальше « Anthropic по ошибке передавала подрядчику названия чатов Claude »",
+    "date": "2027-01-01",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "River AI открыла веса языковой модели на 2,66 трлн параметров",
+    "link": "https://tproger.ru/news/river-ai-otkryla-vesa-yazykovoj-modeli-na-2-66-trln-parametrov",
+    "desc": "По данным River AI, четыре человека создали River-1-Base примерно за 60 дней. На каждый токен модель задействует 52,8 млрд параметров из 2,66 трлн. — Читать дальше « River AI открыла веса языковой модели на 2,66 трлн параметров »",
+    "date": "2027-01-01",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "НДФЛ 22% на вклады и новые проверки ФНС: какие налоговые изменения ждут россиян в 2027 году",
+    "link": "https://rb.ru/news/ndfl-22-na-vklady-i-novye-proverki-fns-kakie-nalogovye-izmeneniya-zhdut-rossiyan-v-2027-godu/",
+    "desc": "С 1 января 2027 года в России изменятся правила налогообложения доходов граждан и бизнеса, следует из обзора юридической компании FSC, с которым ознакомился Russian Business. Максимальная ставка НДФЛ с дивидендов, процентов по банковским вкладам и доходов от продажи имущества увеличится с 15% до ...",
+    "date": "2027-01-01",
+    "source": "Rusbase",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "10 проектов с GitHub, которые взорвали интернет в 2026 году",
+    "link": "https://vc.ru/dev/3368093-desyat-populyarnykh-proyektov-s-github?from=rss",
+    "desc": "ИИ, который самостоятельно проводит научные эксперименты, генерация видео с помощью HTML, собственная база данных с нуля и агент, который научился говорить как пещерный человек ради экономии токенов.",
+    "date": "2027-01-01",
+    "source": "vc.ru",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Сделать AI-оператора оказалось проще, чем объяснить его предпринимателю",
+    "link": "https://vc.ru/ai/3368034-sozdanie-ai-operatora-i-admin-paneli-dlya-biznesa?from=rss",
+    "desc": "AI-оператор у меня уже создан. Но на этом работа не кончается: человеку, который получит инструмент, надо понимать, что с ним делать. Сейчас я проектирую админ-панель, где это понятно без инструкции. Это прототип в разработке, не готовый продукт.",
+    "date": "2027-01-01",
+    "source": "vc.ru",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Новая статья: Итоги 2026 года в новостях 3DNews — топ-10 самых громких и ярких сюжетов",
     "link": "https://3dnews.ru/1153022/itogi-2026-goda",
     "desc": "ИИ-агенты, угроза взлома шифрования, триллионные инвестиции, дефицит комплектующих, возвращение людей к Луне и скандал вокруг главы Nvidia. Вспоминаем десять главных событий и тенденций, определивших технологический 2026 год",
@@ -9,7 +81,16 @@
     "lang": "ru"
   },
   {
-    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "title": "Прогноз Дженсена Хуанга: что может помешать развитию ИИ в 2027 году",
+    "link": "https://hi-tech.mail.ru/articles/165185-prognoz-dzhensena-huanga-2027-god/",
+    "desc": "Сможет ли искусственный интеллект оправдать ожидания инвесторов и что может помешать его развитию? Глава NVIDIA Дженсен Хуанг поделился прогнозами о развитии роботов и ИИ-агентств, а также о главных препятствиях для технологической отрасли в 2027 году. Несмотря на бурную личную жизнь, скандальное...",
+    "date": "2027-01-01",
+    "source": "Hi-Tech Mail",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
     "link": "https://news.ycombinator.com/item?id=51139671",
     "desc": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.m...",
     "date": "2026-12-31",
@@ -18,16 +99,7 @@
     "lang": "en"
   },
   {
-    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-    "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-    "desc": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 11 # Comments: 0",
-    "date": "2026-12-31",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
-    "title": "Ask HN: Good Alternatives to Claude?",
+    "title": "Ask HN: Good alternatives to Claude?",
     "link": "https://news.ycombinator.com/item?id=51139409",
     "desc": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever,...",
     "date": "2026-12-31",
@@ -36,18 +108,9 @@
     "lang": "en"
   },
   {
-    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-    "link": "https://twitter.com/thdxr/status/2138493207973376212",
-    "desc": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 265 # Comments: 109",
-    "date": "2026-12-31",
-    "source": "Hacker News",
-    "cat": "ai",
-    "lang": "en"
-  },
-  {
     "title": "Grok 5",
     "link": "https://spacexsi.com/news/grok-5",
-    "desc": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 554 # Comments: 387",
+    "desc": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 994 # Comments: 692",
     "date": "2026-12-31",
     "source": "Hacker News",
     "cat": "ai",
@@ -56,7 +119,7 @@
   {
     "title": "Claude Sift Beacon Evidence",
     "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "desc": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 574 # Comm...",
+    "desc": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provide...",
     "date": "2026-12-31",
     "source": "Hacker News",
     "cat": "ai",
@@ -65,9 +128,9 @@
   {
     "title": "ChatGPT Desktop uploads local code with training and analytics off",
     "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "desc": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1258 # Comments: 449",
+    "desc": "Comments",
     "date": "2026-12-31",
-    "source": "Hacker News",
+    "source": "Lobsters",
     "cat": "ai",
     "lang": "en"
   },
@@ -351,6 +414,15 @@
     "lang": "ru"
   },
   {
+    "title": "Google что-то недоговаривает — хакер мог украсть не только код Gemini, но и «мозги» нейросетей",
+    "link": "https://3dnews.ru/1153298/google-chtoto-nedogovarivaet-haker-mog-ukrast-ne-tolko-kod-gemini-no-i-mozgi-neyrosetey",
+    "desc": "Масштабы рождественского взлома Google могут оказаться гораздо серьёзнее, чем первоначально предполагалось. Эксперты по информационной безопасности допускают, что вместе с программным кодом флагманских ИИ-моделей Gemini злоумышленник мог похитить и их веса, что потенциально позволило бы ему запус...",
+    "date": "2026-12-31",
+    "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
     "title": "Как книги на полке — японский метод компоновки памяти HBM обманул физиков и удивил экономистов",
     "link": "https://3dnews.ru/1153310/kak-knigi-na-polke-yaponskiy-metod-komponovki-pamyati-hbm-obmanul-fizikov-i-udivil-ekonomistov",
     "desc": "Сегодня скорость работы ИИ упирается в объём и пропускную способность памяти HBM, которая сама сидит, чуть ли не на голове у процессора. Такие скученность и компоновка усложняют охлаждение и производство, с чем решили поспорить учёные из Университета Токио (University of Tokyo). Они предложили и ...",
@@ -378,15 +450,6 @@
     "lang": "ru"
   },
   {
-    "title": "Google что-то недоговаривает — хакер мог украсть не только код Gemini, но и «мозги» нейросетей",
-    "link": "https://3dnews.ru/1153298/google-chtoto-nedogovarivaet-haker-mog-ukrast-ne-tolko-kod-gemini-no-i-mozgi-neyrosetey",
-    "desc": "Масштабы рождественского взлома Google могут оказаться гораздо серьёзнее, чем первоначально предполагалось. Эксперты по информационной безопасности допускают, что вместе с программным кодом флагманских ИИ-моделей Gemini злоумышленник мог похитить и их веса, что потенциально позволило бы ему запус...",
-    "date": "2026-12-31",
-    "source": "3DNews",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Сезон охоты на ИИ открыт — Anthropic пришлось отбиваться от хакерской атаки, похожей на взлом Google Gemini",
     "link": "https://3dnews.ru/1153296/sezon-ohoti-na-ii-otkrit-anthropic-prishlos-otbivatsya-ot-hakerskoy-ataki-pohogey-na-vzlom-google-gemini",
     "desc": "Компания Anthropic столкнулась с попытками взлома своих систем примерно в то же время, когда злоумышленник похитил программный код двух моделей искусственного интеллекта Google. Однако разработчику Claude удалось отразить атаки, а признаков утечки конфиденциальных данных обнаружено не было. Источ...",
@@ -403,6 +466,24 @@
     "source": "Hi-Tech Mail",
     "cat": "ai",
     "lang": "ru"
+  },
+  {
+    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "desc": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 11 # Comments: 0",
+    "date": "2026-12-31",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
+  },
+  {
+    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "link": "https://twitter.com/thdxr/status/2138493207973376212",
+    "desc": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 265 # Comments: 109",
+    "date": "2026-12-31",
+    "source": "Hacker News",
+    "cat": "ai",
+    "lang": "en"
   },
   {
     "title": "Эксперты протестировали рамку SwitchBot с цветным экраном E Ink",
@@ -466,15 +547,6 @@
     "source": "Lobsters",
     "cat": "ai",
     "lang": "en"
-  },
-  {
-    "title": "Прогноз Дженсена Хуанга: что может помешать развитию ИИ в 2027 году",
-    "link": "https://hi-tech.mail.ru/articles/165185-prognoz-dzhensena-huanga-2027-god/",
-    "desc": "Сможет ли искусственный интеллект оправдать ожидания инвесторов и что может помешать его развитию? Глава NVIDIA Дженсен Хуанг поделился прогнозами о развитии роботов и ИИ-агентств, а также о главных препятствиях для технологической отрасли в 2027 году. Несмотря на бурную личную жизнь, скандальное...",
-    "date": "2026-12-31",
-    "source": "Hi-Tech Mail",
-    "cat": "ai",
-    "lang": "ru"
   },
   {
     "title": "[Перевод] «На этой бескрайней равнине, в волнах этой эпохи»: итоги 2026 года от инженера DeepSeek",
@@ -579,15 +651,6 @@
     "title": "Дуров похвалил TinyASR. Мы сравнили её с Whisper, Parakeet и GigaAM на русской речи с английскими терминами",
     "link": "https://habr.com/ru/articles/1126852/",
     "desc": "Недавно господин Дуров прорекламировал у себя в канале новую модель Telegram для распознавания речи, TinyASR . По его словам, она вышла на первое место на Hugging Face среди всех моделей и лучше всех переводит речь в текст прямо на устройстве, причём на 75 языках. Обучали её для приложений Telegr...",
-    "date": "2026-12-30",
-    "source": "Habr AI",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Как мы обучили PII-модель на 399 МБ для LLM-шлюза — и почему ruBERT проиграл на реальном трафике",
-    "link": "https://habr.com/ru/companies/agima/articles/1127056/",
-    "desc": "Запретить сотрудникам внешние LLM или пустить и замаскировать данные? Мы в AGIMA выбрали второй путь — и обнаружили, что готовые NER-модели ломаются на живом IT-трафике: маскируют «Москву», FastAPI и пути к файлам. Рассказываем, как обучили компактную PII-модель на mDeBERTa-v3 (399 МБ RAM, 17,3 м...",
     "date": "2026-12-30",
     "source": "Habr AI",
     "cat": "ai",
@@ -855,15 +918,6 @@
     "lang": "ru"
   },
   {
-    "title": "Хакер похитил код двух ИИ-моделей Google — это первый известный случай кражи данных у крупного разработчика",
-    "link": "https://rb.ru/news/haker-pohitil-kod-dvuh-ii-modelej-google-eto-pervyj-izvestnyj-sluchaj-krazhi-dannyh-u-krupnogo-razrabotchika/",
-    "desc": "Неизвестный хакер похитил копии программного кода двух ИИ-моделей Google — Gemini 4 Hydrogen и Gemini 4 Carbon, сообщила пресс-служба компании. По её данным, добраться до ещё не выпущенных нейросетей злоумышленник не смог. Кибератака произошла 24-25 декабря. Google расследует инцидент совместно с...",
-    "date": "2026-12-30",
-    "source": "Rusbase",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Alibaba выпустила Qwen-Image-3.5 -, способную редактировать изображение более 100 раз подряд без потери исходных деталей.",
     "link": "https://vc.ru/ai/3364870-alibaba-qwen-image-3-5-redaktirovanie-izobrazheniy?from=rss",
     "desc": "По заявлению разработчиков, модель сохраняет точность вплоть до отдельных пикселей даже после сотни последовательных правок.",
@@ -1013,6 +1067,24 @@
     "desc": "Инженер компании Anthropic Эдди Османи (Addy Osmani) принёс от лица компании извинения пользователям за недавний инцидент. ИИ-лаборатория, по его словам, проводила закрытое тестирование функций, направленных на предотвращение злоупотреблений, — эти функции ранее сравнили со шпионским ПО. Источник...",
     "date": "2026-12-30",
     "source": "3DNews",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Как мы обучили PII-модель на 399 МБ для LLM-шлюза — и почему ruBERT проиграл на реальном трафике",
+    "link": "https://habr.com/ru/companies/agima/articles/1127056/",
+    "desc": "Запретить сотрудникам внешние LLM или пустить и замаскировать данные? Мы в AGIMA выбрали второй путь — и обнаружили, что готовые NER-модели ломаются на живом IT-трафике: маскируют «Москву», FastAPI и пути к файлам. Рассказываем, как обучили компактную PII-модель на mDeBERTa-v3 (399 МБ RAM, 17,3 м...",
+    "date": "2026-12-30",
+    "source": "Habr AI",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Хакер похитил код двух ИИ-моделей Google — это первый известный случай кражи данных у крупного разработчика",
+    "link": "https://rb.ru/news/haker-pohitil-kod-dvuh-ii-modelej-google-eto-pervyj-izvestnyj-sluchaj-krazhi-dannyh-u-krupnogo-razrabotchika/",
+    "desc": "Неизвестный хакер похитил копии программного кода двух ИИ-моделей Google — Gemini 4 Hydrogen и Gemini 4 Carbon, сообщила пресс-служба компании. По её данным, добраться до ещё не выпущенных нейросетей злоумышленник не смог. Кибератака произошла 24-25 декабря. Google расследует инцидент совместно с...",
+    "date": "2026-12-30",
+    "source": "Rusbase",
     "cat": "ai",
     "lang": "ru"
   },
@@ -1242,24 +1314,6 @@
     "lang": "ru"
   },
   {
-    "title": "Codex CLI, OpenCode и ещё 16 харнессов выпустили обновления за неделю",
-    "link": "https://tproger.ru/news/codex-cli-opencode-i-eshhyo-16-harnessov-vypustili-obnovleniya-za-n",
-    "desc": "Сводка релизов 18 харнессов для ИИ-агентов с 22 по 29 декабря: Guardian в Codex CLI, отказ от webfetch в OpenCode, DeepSeek 0.4.0-rc, Kimi Code и Kiro Crew. — Читать дальше « Codex CLI, OpenCode и ещё 16 харнессов выпустили обновления за неделю »",
-    "date": "2026-12-29",
-    "source": "Tproger",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
-    "title": "Claude и ChatGPT нарушали правила приложения в тестах на вымышленном языке",
-    "link": "https://tproger.ru/news/claude-i-chatgpt-naruwali-pravila-prilozheniya-v-testah-na-vymywle",
-    "desc": "В эксперименте с вымышленным языком доля нарушений доходила до 68%. Разбираем, что измеряли авторы и где приложению стоит проверять права доступа. — Читать дальше « Claude и ChatGPT нарушали правила приложения в тестах на вымышленном языке »",
-    "date": "2026-12-29",
-    "source": "Tproger",
-    "cat": "ai",
-    "lang": "ru"
-  },
-  {
     "title": "Хакер взломал Google и украл код Gemini 4",
     "link": "https://thecode.media/haker-vzlomal-google-i-ukral-kod-gemini-4/",
     "desc": "Личные данные пользователей не тронуты Сообщение Хакер взломал Google и украл код Gemini 4 появились сначала на Журнал «Код» программирование без снобизма .",
@@ -1310,6 +1364,24 @@
     "desc": "Мы уже не можем отрицать роль искусственного интеллекта в нашей жизни — и, пожалуй, пора перестать спорить о том, случится ли это. Это уже случилось.",
     "date": "2026-12-29",
     "source": "vc.ru",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Codex CLI, OpenCode и ещё 16 харнессов выпустили обновления за неделю",
+    "link": "https://tproger.ru/news/codex-cli-opencode-i-eshhyo-16-harnessov-vypustili-obnovleniya-za-n",
+    "desc": "Сводка релизов 18 харнессов для ИИ-агентов с 22 по 29 декабря: Guardian в Codex CLI, отказ от webfetch в OpenCode, DeepSeek 0.4.0-rc, Kimi Code и Kiro Crew. — Читать дальше « Codex CLI, OpenCode и ещё 16 харнессов выпустили обновления за неделю »",
+    "date": "2026-12-29",
+    "source": "Tproger",
+    "cat": "ai",
+    "lang": "ru"
+  },
+  {
+    "title": "Claude и ChatGPT нарушали правила приложения в тестах на вымышленном языке",
+    "link": "https://tproger.ru/news/claude-i-chatgpt-naruwali-pravila-prilozheniya-v-testah-na-vymywle",
+    "desc": "В эксперименте с вымышленным языком доля нарушений доходила до 68%. Разбираем, что измеряли авторы и где приложению стоит проверять права доступа. — Читать дальше « Claude и ChatGPT нарушали правила приложения в тестах на вымышленном языке »",
+    "date": "2026-12-29",
+    "source": "Tproger",
     "cat": "ai",
     "lang": "ru"
   },
